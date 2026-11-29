@@ -4229,3 +4229,7 @@ GPT Image 2.6 Sunburst leads AA-Image-T2I v2.1 (Elo 1259) and AA-Image-Editing v
 ## [2026-11-10] daily | _report — 6 topics, 14 sources, 23 pages
 
 All 6 topic PRs merged: game-music (#1115, 0 sources), agentic-coding (#1116, 2 sources), frontier-models (#1118, 2 sources), ai-in-game-dev (#1119, 1 source), games-of-note (#1120, 2 sources), generative-media-models (#1121, 7 sources). Creator tooling changes: [[elevenlabs]] arena_rank updated (#1 Eleven v4 Turbo Elo 1155, #2 Eleven v4 Elo 1154), [[gpt-image]] arena_rank updated (T2I Elo 1259 → was 1196, Editing Elo 1209 → was 1199), [[nano-banana-2-1]] pricing confirmed ($0.04–0.13/image on fal). New tools: [[cartesia]] (voice/TTS), [[seedream]] (image), [[stable-audio]] (music).
+
+## [2026-11-29] health | weekly sweep — 0 disputes filed
+
+6 candidate sets scanned, 0 disputes found. 87 stale pages, 10 orphans. GitHub token invalid — PR creation skipped.
