@@ -15,4 +15,10 @@ url: https://www.gamedeveloper.com/audio/grand-theft-auto-vi-the-album-debuts-at
 
 ## Excerpts
 
-> Grand Theft Auto VI: The Album debuts at number one on the Billboard Top 200, the first video game soundtrack to ever do so
+> Grand Theft Auto VI's soundtrack, titled Grand Theft Auto VI: The Album, debuted at number one on the Billboard Top 200. It is the first video game soundtrack to ever reach the top spot, the first to reach the top ten, and one of the few to ever reach the top 50.
+
+> The album consists of 34 songs made up of previously unreleased tracks created for the game by artists including Lana Del Rey, JENNIE, Dua Lipa, and Burna Boy.
+
+> Its first-week figure was the equivalent of 165,000 units sold in the United States for the week ending November 26, counting streams and album sales, including the 11 vinyl variants.
+
+> Carly Rae Jepsen's "Run Away With Me" also entered the Billboard Top 100 after failing to chart when it was first released in 2015.
