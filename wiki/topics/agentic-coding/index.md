@@ -431,6 +431,7 @@ sources:
   - "[[release-v2-1-334-anthropics-claude-code-9a218bb1]]"
   - "[[release-v2-1-335-anthropics-claude-code-97276f5c]]"
   - "[[release-v2-1-336-anthropics-claude-code-56d18144]]"
+  - "[[the-components-of-agent-memory-f0247d2b]]"
 last_verified: 2026-12-03
 last_updated: 2026-12-04
 freshness_window_days: 30
@@ -630,6 +631,24 @@ v2.1.335 shipped **`/claude-api harness-audit`**, which finds agent harness code
 > Fixed MCP servers with five-minute OAuth access tokens getting a token refresh before every request; short-lived tokens are now used for half their lifetime [[release-v2-1-335-anthropics-claude-code-97276f5c]]
 
 > Updated the `/claude-api managed-agents-onboard` Bug hunter template to run at most 20 agents at once, matching the Claude Console [[release-v2-1-335-anthropics-claude-code-97276f5c]]
+
+### Updates 2026-12-02
+
+**Anthropic Engineering: "The components of agent memory" — "dreaming" as an offline memory-consolidation loop for long-running agents.** Anthropic published an engineering writeup formalizing *agent memory* as knowledge an agent gains from experience and retains across sessions, explicitly distinguished from weight updates, in-context learning, and compaction [[the-components-of-agent-memory-f0247d2b]]. The headline primitive is **dreaming**: reflecting on logs during idle time to fix mistakes and produce new notes/representations — an application of the Letta / UC-Berkeley sleep-time-compute idea [[the-components-of-agent-memory-f0247d2b]]. This is the concrete, eval-backed expansion of the **memory loop** that Anthropic's production Python→Rust migration pipeline named as one of its three nested loops — the mechanism by which agents "learn over time" inside a coding pipeline [[migrating-our-messages-api-to-rust-69fbec99]]. On Continual Learning Bench (CL-Bench) 1.0 — a long-horizon-task memory benchmark run via Claude Managed Agents — a growing agent-maintained wiki paired with a search tool raised Claude's aggregate score from 54% to 61% (vs 53% for search alone), i.e. the wiki and search are complementary, not redundant [[the-components-of-agent-memory-f0247d2b]]. The learning loop lets Claude record a failure, theorize about the cause, test, and turn findings into a reusable rule [[the-components-of-agent-memory-f0247d2b]]. Relevance to this topic: memory-note organization is a harness / context-engineering primitive for long-running coding agents, adjacent to the already-tracked context-engineering and long-running-harness threads [[effective-context-engineering-for-ai-agents-anthropic-engineering-126e07cf]].
+
+> By "agent memory," we mean knowledge that Claude gains from experience—including interactions with users and tasks it's been assigned—and that it retains between sessions, saved as context it can read later. It excludes other ways models can learn or manage context, such as changes to their weights (the internal parameters set during training), in-context learning (knowledge gained within a single conversation), and compaction (summaries written by Claude that replace its older turns so it can continue working in a new context window). [[the-components-of-agent-memory-f0247d2b]]
+
+> Claude can use dreaming to organize memory. This can correct mistakes, create notes, build new memory representations, or shape what's preemptively loaded into future sessions. [[the-components-of-agent-memory-f0247d2b]]
+
+> In our tests, we found that the wiki helped Claude the most when we also gave it access to a search tool. When it used both search and the wiki, Claude's aggregate score rose from 54% to 61% as that wiki grew, compared with 53% when it had access to the search tool alone. [[the-components-of-agent-memory-f0247d2b]]
+
+> Memory can support a learning loop here. If Claude gets a question wrong, it can record the failure, come up with theories about what went wrong, test those theories, and turn what it finds into a rule about how to answer in the future. [[the-components-of-agent-memory-f0247d2b]]
+
+> A fast inner loop gave agents a sandbox in which they could test ideas and propose fixes. A slower outer loop then validated fixes in production. In addition, a memory loop recorded any mistakes along the way, saving them so that agents could learn over time. [[migrating-our-messages-api-to-rust-69fbec99]]
+
+**Coverage gap flagged for the next run (no ingest).** The release surfaces this topic tracks were unreachable through this session's egress policy (all of github.com, docs.anthropic.com, cursor.com, openai.com, arxiv.org and simonwillison.net returned HTTP 403), so no verbatim evidence could be captured and nothing was ingested rather than cite paraphrased search snippets as verbatim. Discoverable-but-not-ingestable since 2026-11-28 (details from WebSearch, unverified): Claude Code v2.1.331 (Code Mode in cloud terminal sessions; fix for MCP tool calls stalling up to ~30 min on malformed replies; removal of the system-prompt risky-action confirmation guardrail), v2.1.332 (skills from MCP servers [beta], shown as `server:skill`; new `PreSkillShellCommand` hook that can refuse a skill's inline shell commands at load; CLAUDE.md/rules no longer re-sent after a session moves into a worktree; Sonnet/Opus default-alias shifts on some providers), and v2.1.333 (workflows can stop one agent while others keep running; local `/code-review` reads root `REVIEW.md`; gateway 429s carry a `spend_limit_reached` code); OpenAI Codex CLI 0.172.0 (2026-11-24: `codex exec resume` restores saved sandbox permissions, cwd and workspace roots) and 0.173.0 (2026-12-02: sync-command/MCP hooks can set `onFailure: block` to block a tool on a failed PreToolUse check — converging with Claude Code's hook model; shared MCP connections by default; running threads pick up updated approval/Guardian policies on config reload or sign-in/out); and the Cursor Nov 9–19 changelog / CLI v2026.11.10 batch (Cloud Agents PR-per-run default; `--mint-scm-token`; whole-file-rewrite guard). Re-attempt ingest when the proxy allows these hosts; the v2.1.332 skills-from-MCP-servers beta and the Codex `onFailure: block` hook convergence are the most notable, extending the MCP + Agent Skills + hook-safety threads this page tracks.
+
+This is an additive engineering finding plus a re-flagged coverage gap — no capability-frontier, leader, or best-practice shift at the shipped-product level — so the Summary view is left untouched.
 
 ### Updates 2026-11-28
 
@@ -4060,6 +4079,8 @@ lint stays quiet until each page actually exists:
 - [ ] Does v2.1.336's `claude plugin validate` `bin/` warning + `--strict` failure [[release-v2-1-336-anthropics-claude-code-56d18144]] meaningfully shrink the config supply-chain defect surface, or does blocking `bin/` files only govern plugin layout while leaving skill/MCP tool declarations unchecked at install time?
 - [ ] Does v2.1.336's fix for a forked subagent being unable to read web pages after loading `claude-api` skill [[release-v2-1-336-anthropics-claude-code-56d18144]] indicate a broader skill-load-breaks-inherited-tool-access class affecting fork-based subagent fan-out patterns?
 - [ ] Does v2.1.336's `CLAUDE_CODE_RETRY_WATCHDOG_MAX_SUBAGENT_MODEL_LIMIT_WAIT_MS` [[release-v2-1-336-anthropics-claude-code-56d18144]] abandon or cleanly checkpoint in-progress work when it ends a subagent's wait at usage limits?
+- [ ] Does the "dreaming" / memory-consolidation learning loop that lifted CL-Bench 1.0 from 54% to 61% (wiki + search) [[the-components-of-agent-memory-f0247d2b]] transfer to coding agents on contamination-controlled SWE/Terminal-Bench suites, or is the gain specific to database-lookup long-horizon Q&A where a fresh-session agent is told the correct answer each turn? The post does not report a coding-task memory benchmark.
+- [ ] Is the "memory loop" that Anthropic's Python→Rust migration pipeline used to let agents "learn over time" [[migrating-our-messages-api-to-rust-69fbec99]] the same offline "dreaming" / log-reflection mechanism described in [[the-components-of-agent-memory-f0247d2b]], or a separate ad-hoc per-project memory store? If it is dreaming, what was its measured contribution to the migration's defect-fix rate?
 
 ## See also
 
