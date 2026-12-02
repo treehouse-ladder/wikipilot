@@ -1,0 +1,58 @@
+---
+title: "Mirelo SFX"
+kind: entity
+aliases: ["Mirelo SFX 2.0", "SFX2.0", "mirelo-ai/sfx2.0"]
+sources:
+  - "[[mirelo-sfx-now-available-on-fal-63330b23]]"
+  - "[[mirelo-sfx2-0-video-to-video-api-on-fal-09523d7a]]"
+last_updated: 2026-12-02
+last_verified: 2026-12-02
+freshness_window_days: 30
+profile: tool
+modality: sfx
+tasks: ["video-to-audio", "text-to-audio", "sfx-generation"]
+vendor: "Mirelo AI"
+model_ids: ["mirelo-ai/sfx2.0/video-to-video"]
+access: ["fal"]
+open_weights_license: unknown
+hardware_floor: unknown
+pricing: "$0.015/s (introductory pricing through 2026-12-13; standard $0.015/s from 2026-12-14); billed per second of generated audio, per sample (2026-12-02)"
+pricing_source: "[[mirelo-sfx2-0-video-to-video-api-on-fal-09523d7a]]"
+commercial_use: unknown
+commercial_use_source: null
+status: active
+status_source: "[[mirelo-sfx-now-available-on-fal-63330b23]]"
+last_release: 2026-12-02
+arena_rank: []
+arena_rank_source: []
+---
+
+# Mirelo SFX
+
+## Summary
+
+Mirelo SFX 2.0 adds synchronized sound effects to video from a text prompt, with speech preserved by default; it also supports a video-to-audio variant (returns soundtrack as separate audio files) and a text-to-audio-only mode [[mirelo-sfx-now-available-on-fal-63330b23]]. Available on fal under `mirelo-ai/sfx2.0/video-to-video` [[mirelo-sfx2-0-video-to-video-api-on-fal-09523d7a]].
+
+Accepted input formats: mp4, mov, webm, m4v, gif. The request can return 1–4 audio variations and defaults to 2 [[mirelo-sfx2-0-video-to-video-api-on-fal-09523d7a]]. Standard pricing is $0.015/s, billed per second of generated audio, per sample; introductory pricing runs through December 13, 2026, with standard rates resuming December 14 [[mirelo-sfx2-0-video-to-video-api-on-fal-09523d7a]].
+
+> Mirelo SFX is now available on fal. SFX2.0 adds synchronized sound effects to video from a text prompt or generates sound from a prompt alone. [[mirelo-sfx-now-available-on-fal-63330b23]]
+
+> Mirelo SFX2.0 adds synchronized sound effects to a video and returns the video with the sound mixed in. Speech is preserved by default, with text prompts for off-screen sounds and ambience. [[mirelo-sfx2-0-video-to-video-api-on-fal-09523d7a]]
+
+> Price: $0.015/s. Billed per second of generated audio, per sample. [[mirelo-sfx2-0-video-to-video-api-on-fal-09523d7a]]
+
+## Disputes
+
+_no contradictions or gaps known yet (last reviewed: 2026-12-02)_
+
+## Open questions
+
+- [ ] Does Mirelo SFX 2.0 hold any Artificial Analysis audio arena placement, and how does its sound-effects quality compare to [[elevenlabs-sfx]] (ElevenLabs SFX v3)? No arena score has been ingested for Mirelo SFX [[mirelo-sfx-now-available-on-fal-63330b23]].
+- [ ] What are the commercial-use terms for sound effects generated via Mirelo SFX 2.0 on fal — does the license permit commercial distribution in a shipped game? [[mirelo-sfx2-0-video-to-video-api-on-fal-09523d7a]]
+- [ ] What pricing does Mirelo charge for the December 14 "standard" rate — will $0.015/s remain or change? [[mirelo-sfx2-0-video-to-video-api-on-fal-09523d7a]]
+
+## See also
+
+- [[generative-media-models]] — parent topic
+- [[audio-tools]] — per-modality comparison
+- [[elevenlabs-sfx]] — another SFX generation tool
