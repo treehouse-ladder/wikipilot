@@ -2290,3 +2290,33 @@ _none_
 ### New pages
 
 _none_
+
+## 2026-12-02
+
+### New entities
+- [[gemini-omni-flash]]
+- [[seed-audio]]
+- [[mirelo-sfx]]
+- [[magi-2]]
+- [[amazon-ergo]]
+
+### New sources
+- [[grand-theft-auto-vi-the-album-debuts-at-number-one-on-the-billboard-top-200-the-first-video-game-soundtrack-to-ever-do-so-0e6fa2f8]]
+- [[amazon-ergo-intelligence-performance-price-analysis-97d112a7]]
+- [[meshy-api-changelog-1bbdbb3c]]
+- [[meshy-relief-api-ef501246]]
+- [[meshy-relief-on-fal-ai-7981b7de]]
+- [[dawn-of-war-iv-has-finally-given-me-the-figure-painter-mode-i-ve-craved-in-a-warhammer-game-edbec8b1]]
+- [[report-xbox-is-close-to-finalizing-a-sale-of-arkane-lyon-971d0188]]
+- [[the-deal-to-save-arkane-and-blade-keeps-sounding-more-complicated-and-uncertain-bf55936e]]
+- [[warhammer-40-000-dawn-of-war-iv-looks-to-right-the-wrongs-of-its-predecessor-33e55319]]
+- [[xbox-close-to-selling-off-arkane-lyon-and-blade-isn-t-dead-report-513c1d86]]
+- [[the-components-of-agent-memory-f0247d2b]]
+- [[seedance-2-5-api-mcp-ai-video-generator-48e78313]]
+- [[gemini-omni-1-2-flash-15-second-video-and-lower-pricing-485654c1]]
+- [[gemini-omni-flash-1-2-image-to-video-api-on-fal-a2828850]]
+- [[mirelo-sfx-now-available-on-fal-63330b23]]
+- [[mirelo-sfx2-0-video-to-video-api-on-fal-09523d7a]]
+- [[introducing-seed-audio-1-5-audio-creation-for-professional-production-10c49621]]
+- [[seed-audio-1-5-ai-audio-generation-dubbing-and-video-translation-73d40df5]]
+- [[magi-2-preview-326020b4]]

@@ -58,6 +58,34 @@ Quasar 1.2 358B (AA Index 60, $0/output at 1M tokens/day free tier, Apache-2.0).
 
 GTA VI: The Album debuts at Billboard 200 #1 (165K units first week); Carly Rae Jepsen effect cited.
 
+## [2026-12-02] daily | _report — 6 topics, 19 sources, 14 pages
+
+All 6 topic PRs created (pending merge via Conflict Resolver; auto-merge blocked in session): game-music (#1230, 1 source), frontier-models (#1231, 1 source), ai-in-game-dev (#1232, 3 sources), games-of-note (#1233, 5 sources), agentic-coding (#1234, 1 source), generative-media-models (#1235, 8 sources). Key findings: GTA VI: The Album debuts #1 Billboard Top 200 (first game soundtrack ever); Amazon Ergo (1.1T/55B MoE, AA Index 38, open-weights); Meshy Relief API + CLI; Arkane Lyon sold to Xbox buyer (Blade → 2028); Dawn of War IV confirmed; Anthropic agent memory paper (CL-Bench 54%→61%); Seedance 2.5 Flash tier (~60% cheaper than US tier); Gemini Omni Flash 1.2 (15s video, −30%); Mirelo SFX 2.0 (synchronized SFX); Seed Audio 1.5 (ByteDance, 30-language dubbing); MAGI-2 (114B MoE, Apache-2.0). Creator tooling changes: 4 new tool entities (gemini-omni-flash, seed-audio, mirelo-sfx, magi-2) + seedance pricing updated (Flash tier) — pending merge of #1235. See wiki/reports/2026-12-02.md.
+
+## [2026-12-02] daily | generative-media-models — 8 sources, 6 pages
+
+Seedance 2.5 Flash tier (2026-11-12) adds ~60%-cheaper option at $0.014/1K tokens (~$0.1345/s 480p, ~$0.3024/s 720p) with MCP support; Seedance remains #1 on AA-Video-I2V v2.1 (Elo 1152). Gemini Omni Flash 1.2: up to 15s clips with native audio, 30% price cut to $0.07/s (720p), on fal at $0.0819/s. Mirelo SFX 2.0: synchronized sound effects from text prompt at $0.015/s on fal. Seed Audio 1.5 (ByteDance): text-to-audio (6-min), video dubbing, 30-language translation, stem separation on fal at $0.15–$0.90/min. MAGI-2 (Sand AI): 114B-param MoE Apache-2.0 audio-video generation, 307 GB open weights. Sources: [[seedance-2-5-api-mcp-ai-video-generator-48e78313]], [[gemini-omni-1-2-flash-15-second-video-and-lower-pricing-485654c1]], [[gemini-omni-flash-1-2-image-to-video-api-on-fal-a2828850]], [[mirelo-sfx-now-available-on-fal-63330b23]], [[mirelo-sfx2-0-video-to-video-api-on-fal-09523d7a]], [[introducing-seed-audio-1-5-audio-creation-for-professional-production-10c49621]], [[seed-audio-1-5-ai-audio-generation-dubbing-and-video-translation-73d40df5]], [[magi-2-preview-326020b4]].
+
+## [2026-12-02] daily | agentic-coding — 1 source, 1 page
+
+Anthropic "dreaming" / agent memory paper: agents using wiki + search scored 61% on CL-Bench 1.0 vs 54% baseline (no memory); wiki alone drove most of the gain. Covers episodic memory design patterns. Source: [[the-components-of-agent-memory-f0247d2b]].
+
+## [2026-12-02] daily | games-of-note — 5 sources, 2 pages
+
+Arkane Lyon sale: Xbox marketing to undisclosed buyer (Ubisoft bid dropped after Q2 2027 exclusivity window); Blade shifted to 2028 and may ship without multiplayer. Dawn of War IV announced by Relic. Sources: [[arkane-sale-ubisoft-bid-dropped-6e1b4d0d]] and others.
+
+## [2026-12-02] daily | ai-in-game-dev — 3 sources, 3 pages
+
+Meshy Relief API (depth-to-mesh from heightmaps) and CLI tool launched; macOS plugin (2026-10-14). Sources: [[meshy-relief-api-depth-maps-heightmaps-to-3d-meshes-32f7f3a2]] and others.
+
+## [2026-12-02] daily | frontier-models — 1 source, 3 pages
+
+Amazon Ergo (2026-12-01): 1.1T-total / 55B-active MoE, 1M-token context, AA Intelligence Index 38, open-weights (Amazon Ergo Open Weight License, commercial use with restrictions), on Hugging Face and Amazon Bedrock. Source: [[amazon-ergo-intelligence-performance-price-analysis-97d112a7]].
+
+## [2026-12-02] daily | game-music — 1 source, 2 pages
+
+GTA VI: The Album debuted #1 on Billboard Top 200 (week ending 2026-11-26) — first game soundtrack ever to top the chart; first-week equivalent of 165,000 US units across streams and 11 vinyl variants. Source: [[grand-theft-auto-vi-the-album-debuts-at-number-one-on-the-billboard-top-200-the-first-video-game-soundtrack-to-ever-do-so-0e6fa2f8]].
+
 ## [2026-11-28] daily | _report — 6 topics, 7 sources, 9 pages
 
 All 6 topic PRs merged: game-music (#1218, 0 sources), frontier-models (#1219, 1 source), generative-media-models (#1220, 1 source), games-of-note (#1221, 3 sources), ai-in-game-dev (#1223, 1 source), agentic-coding (#1224, 1 source). Key findings: Baidu ERNIE 5.5 Flash Preview (280B/14B-active MoE, AA Index 31, Apache-2.0); MBZUAI PAN 2 video world model (29B, action-conditioned simulation, Apache-2.0); Rockstar IWGB union vote rejected 75% No; GTA 6 vibe-coding DMCA (3,007+ repos); Meshy 7.5 (Low-Poly mode, UV algorithm); Anthropic Messages API Rust migration ("verification is the new bottleneck"). Creator tooling changes: Meshy 7.5 — `last_release` bumped to 2026-11-27, `model_ids` extended with `meshy-7.5`, `status_source` updated. See wiki/reports/2026-11-28.md.
