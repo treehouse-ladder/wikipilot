@@ -2,6 +2,34 @@
 
 Chronological, append-only record of every routine run. Parseable with `grep "^## \[" wiki/log.md`.
 
+## [2026-12-03] daily | _report — 6 topics, 15 sources, 15 pages
+
+All 6 topic PRs opened, CI pending: game-music (#1238, 1 source), frontier-models (#1239, 1 source), ai-in-game-dev (#1240, 4 sources), games-of-note (#1241, 0 sources), agentic-coding (#1242, 5 sources), generative-media-models (#1243, 2 sources). Key findings: GTA VI: The Album debuts Billboard 200 #1 (165K units); Quasar 1.2 358B frontier open-weights (AA Index 60); Tripo API USD display goes live 2026-12-01; Ubisoft Motherbrain cloud-budget AI + SceneAgent/GTA scene-gen research; Claude Code v2.1.331-335 (Code Mode on all cloud providers, Skills×MCP beta, PreSkillShellCommand hook, single-agent workflow stop, 400K auto-compact, /claude-api harness-audit, 5-min OAuth fix, 20-agent cap); Ming-Image-0.2-Design overtakes MiniMax H3-Image as open-weights image #1 on AA-Image-T2I v2.1; ZONOS3-Mini (100M active params, Apache-2.0, TTS, runs in-browser). Creator tooling changes: Tripo pricing field updated (USD display live 2026-12-01). See wiki/reports/2026-12-03.md.
+
+## [2026-12-03] daily | generative-media-models — 2 sources, 3 pages
+
+Ming-Image-0.2-Design (MIT, 6B DiT) is new open-weights #1 on AA-Image-T2I v2.1 (2026-11-25); ZONOS3-Mini (Apache-2.0, 100M params, browser TTS) added.
+
+## [2026-12-03] daily | agentic-coding — 5 sources, 1 page
+
+Claude Code v2.1.331-335: Code Mode on all cloud providers, Skills×MCP beta, PreSkillShellCommand hook, single-agent workflow stop, 400K auto-compact default, /claude-api harness-audit, 5-min OAuth fix, 20-agent cap.
+
+## [2026-12-03] daily | games-of-note — 0 sources, 1 page
+
+Quiet day (qmd-search CONNECT_TIMEOUT); no new game-of-note events found.
+
+## [2026-12-03] daily | ai-in-game-dev — 4 sources, 2 pages
+
+Tripo USD pricing live 2026-12-01; Ubisoft Motherbrain cloud-budget AI; SceneAgent universal scene gen; GTA generative world tower research.
+
+## [2026-12-03] daily | frontier-models — 1 source, 1 page
+
+Quasar 1.2 358B (AA Index 60, $0/output at 1M tokens/day free tier, Apache-2.0).
+
+## [2026-12-03] daily | game-music — 1 source, 1 page
+
+GTA VI: The Album debuts at Billboard 200 #1 (165K units first week); Carly Rae Jepsen effect cited.
+
 ## [2026-11-28] daily | _report — 6 topics, 7 sources, 9 pages
 
 All 6 topic PRs merged: game-music (#1218, 0 sources), frontier-models (#1219, 1 source), generative-media-models (#1220, 1 source), games-of-note (#1221, 3 sources), ai-in-game-dev (#1223, 1 source), agentic-coding (#1224, 1 source). Key findings: Baidu ERNIE 5.5 Flash Preview (280B/14B-active MoE, AA Index 31, Apache-2.0); MBZUAI PAN 2 video world model (29B, action-conditioned simulation, Apache-2.0); Rockstar IWGB union vote rejected 75% No; GTA 6 vibe-coding DMCA (3,007+ repos); Meshy 7.5 (Low-Poly mode, UV algorithm); Anthropic Messages API Rust migration ("verification is the new bottleneck"). Creator tooling changes: Meshy 7.5 — `last_release` bumped to 2026-11-27, `model_ids` extended with `meshy-7.5`, `status_source` updated. See wiki/reports/2026-11-28.md.
