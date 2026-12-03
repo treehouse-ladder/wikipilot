@@ -1,7 +1,7 @@
 ---
 title: Agentic coding tools and harnesses
 kind: topic
-last_updated: 2026-11-28
+last_updated: 2026-12-03
 sources:
   - "[[donating-agent-skills-to-the-agentic-ai-foundation-bdc7b775]]"
   - "[[introducing-gemini-4-neon-fd9bebbf]]"
@@ -425,8 +425,13 @@ sources:
   - "[[claude-code-changelog-v2-1-317-and-v2-1-318-ea47242b]]"
   - "[[build-live-apps-in-cursor-c30b3225]]"
   - "[[migrating-our-messages-api-to-rust-69fbec99]]"
-last_verified: 2026-11-20
-last_updated: 2026-11-20
+  - "[[release-v2-1-331-anthropics-claude-code-a9972b90]]"
+  - "[[release-v2-1-332-anthropics-claude-code-d1a8a8c3]]"
+  - "[[release-v2-1-333-anthropics-claude-code-97174fff]]"
+  - "[[release-v2-1-334-anthropics-claude-code-9a218bb1]]"
+  - "[[release-v2-1-335-anthropics-claude-code-97276f5c]]"
+last_verified: 2026-12-03
+last_updated: 2026-12-03
 freshness_window_days: 30
 ---
 
@@ -572,6 +577,36 @@ The agentic-coding category reached visible convergence in mid-2026 and has sinc
 > Restrictions on a shared capability can block legitimate work as well as malicious work, and allowed tools can leave unauthorized operations reachable through other execution paths. [[harnesssecurity-bench-do-security-mechanisms-really-protect-coding-agent-harnesses-22562821]]
 
 ## Recent updates
+
+### Updates 2026-12-03
+
+**Claude Code v2.1.331–335: cloud-provider parity, Skills×MCP beta, workflow stop-one-agent, 400K auto-compact default, harness-audit tooling, and security tightening.** Five releases shipped in the week of 2026-12-03, extending Code Mode across every cloud provider and tightening several agentic-workflow and security edges.
+
+v2.1.331 filled the last cloud-provider gap: Code Mode now runs in terminal sessions on Amazon Bedrock, Google Cloud's Agent Platform, Microsoft Foundry, and Claude Platform on AWS [[release-v2-1-331-anthropics-claude-code-a9972b90]]. The same release added an API connectivity diagnostic to `claude doctor`, fixed a resume-rewind data-loss edge case, and noted that managed `extraKnownMarketplaces` entries will auto-update by default on or after 2026-11-30 [[release-v2-1-331-anthropics-claude-code-a9972b90]].
+
+> Added Code Mode support in terminal sessions on Amazon Bedrock, Google Cloud's Agent Platform, Microsoft Foundry and Claude Platform on AWS [[release-v2-1-331-anthropics-claude-code-a9972b90]]
+
+v2.1.332 shipped **Skills×MCP beta**: skills from MCP servers now surface in the `/` menu as `server:skill` entries, and a new `PreSkillShellCommand` hook event lets operators refuse a skill or command's inline shell commands as it loads — giving the same shell-vetting control over skills that existing hooks give over Bash [[release-v2-1-332-anthropics-claude-code-d1a8a8c3]]. Cloud-provider sessions on Bedrock Mantle, Agent Platform, and Foundry were also moved to auto mode as the default when no mode is set [[release-v2-1-332-anthropics-claude-code-d1a8a8c3]].
+
+> Added skills from MCP servers (beta). They show as `server:skill` in the `/` menu; other skills keep their names [[release-v2-1-332-anthropics-claude-code-d1a8a8c3]]
+
+> Added a `PreSkillShellCommand` hook event that can refuse a skill or command's inline shell commands as it loads [[release-v2-1-332-anthropics-claude-code-d1a8a8c3]]
+
+v2.1.333 added the ability to **stop one running agent of a workflow while the others continue** — a surgical interruption primitive for long-running parallel orchestrations [[release-v2-1-333-anthropics-claude-code-97174fff]]. It also added REVIEW.md support to `/code-review` (local reviews now follow the root REVIEW.md on the repo's default branch) [[release-v2-1-333-anthropics-claude-code-97174fff]].
+
+> Added the ability for Claude to stop one running agent of a workflow while the others continue [[release-v2-1-333-anthropics-claude-code-97174fff]]
+
+v2.1.334 raised **auto-compact's per-model default to near 400K on most current 1M models**, applying to `-p` and SDK runs as well (rolling out; on now with third-party providers or telemetry off) [[release-v2-1-334-anthropics-claude-code-9a218bb1]]. It fixed a skills cache-leak where sessions with more than 4,096 skills were resending the skill list on every resume, losing prompt cache [[release-v2-1-334-anthropics-claude-code-9a218bb1]]. Pricing fields for 5-min and 1-hour cache writes were also added to `modelPricing` / gateway overrides [[release-v2-1-334-anthropics-claude-code-9a218bb1]].
+
+> Changed auto-compact's per-model auto setting to near 400K on most current 1M models, `-p` and SDK runs too [[release-v2-1-334-anthropics-claude-code-9a218bb1]]
+
+v2.1.335 shipped **`/claude-api harness-audit`**, which finds agent harness code written for older models (loop limits, sub-agent patterns, context management, injected reminders, session-start code) and proposes fixes as a diff [[release-v2-1-335-anthropics-claude-code-97276f5c]]. Security tightening: MCP servers with 5-minute OAuth access tokens no longer refresh before every request (short-lived tokens now used for half their lifetime), and the `/claude-api managed-agents-onboard` Bug hunter template was updated to run at most 20 agents at once, matching the Claude Console [[release-v2-1-335-anthropics-claude-code-97276f5c]]. A new `Interrupt` hook event fires when a turn is interrupted, distinguishing person/session/system stops [[release-v2-1-335-anthropics-claude-code-97276f5c]].
+
+> Added `/claude-api harness-audit` to find agent harness code written for older models (loop limits, sub-agents, context management, injected reminders, session-start code) and propose fixes as a diff [[release-v2-1-335-anthropics-claude-code-97276f5c]]
+
+> Fixed MCP servers with five-minute OAuth access tokens getting a token refresh before every request; short-lived tokens are now used for half their lifetime [[release-v2-1-335-anthropics-claude-code-97276f5c]]
+
+> Updated the `/claude-api managed-agents-onboard` Bug hunter template to run at most 20 agents at once, matching the Claude Console [[release-v2-1-335-anthropics-claude-code-97276f5c]]
 
 ### Updates 2026-11-28
 
@@ -3650,6 +3685,11 @@ lint stays quiet until each page actually exists:
 - [ ] When is a context-inheriting `/subtask` fork the right choice vs. a fresh-context subagent for a coding delegation? SwarmResearch found fresh context deliberately improves high-level exploration [[swarmresearch-orchestrating-coding-agents-for-open-ended-discovery-1803ced8]], while Claude Code now offers full-context inheritance via `/subtask` [[claude-code-what-s-new-week-29-july-1317-2026-0a54e162]] — no head-to-head data on which wins for which task shape.
 - [ ] How do Agent Skills compose with MCP servers in practice? [[claude-skills-are-awesome-maybe-a-bigger-deal-than-mcp-simon-willison-7efc395e]] frames Skills as 'maybe a bigger deal than MCP' but does not show whether a Skill can wrap or call into an MCP server, or whether the two patterns address overlapping problems.
 - [ ] Does the harnessed-agentic-RL gain (Agent Lightning: +14.6pp on SWE-bench Verified for Qwen3.5-9B) hold on contamination-free, hand-verified benchmarks like DeepSWE, or is it partly an artifact of the SWE-bench Verified set OpenAI just retired as unreliable? [[agent-lightning-v1-0-towards-harnessed-agentic-rl-9d6bd7a9]]
+- [ ] Does `/claude-api harness-audit` [[release-v2-1-335-anthropics-claude-code-97276f5c]] detect harness patterns that emerged post-Skills (i.e., skill-loop, PreSkillShellCommand-gate patterns) or only the older sub-agent and context-management patterns its announcement text lists — and does its diff-proposal path handle cross-file refactors or only single-file rewrites?
+- [ ] Does the `PreSkillShellCommand` hook from v2.1.332 [[release-v2-1-332-anthropics-claude-code-d1a8a8c3]] apply to shell commands embedded in MCP-server-sourced skills only, or also to skills loaded from local settings files — and what is the security model when a skill's inline shell is refused: does the skill fail closed, or does it fall back to prompting the user?
+- [ ] Does v2.1.333's stop-one-agent-in-workflow primitive [[release-v2-1-333-anthropics-claude-code-97174fff]] propagate the stop signal to any sub-agents the targeted agent itself spawned, or does it only stop the top-level workflow agent while sub-subagents continue running and consuming tokens?
+- [ ] Does raising auto-compact's default threshold to ~400K tokens [[release-v2-1-334-anthropics-claude-code-9a218bb1]] materially shift the cache-hit rate profile relative to the original threshold — specifically, does the wider compact window mean more prompts land in the 5-min cache band (write cost $0.25/Mtoken) vs. the 1-hour band ($1.00/Mtoken), and was the 400K breakpoint chosen empirically or analytically?
+- [ ] Does the 20-agent concurrency cap in the Bug hunter template [[release-v2-1-335-anthropics-claude-code-97276f5c]] represent a platform limit imposed by the Claude Console or a conservative best-practice recommendation — and does the same cap apply when agents are launched via SDK Managed Agents rather than through the Console UI?
 - [ ] The AA Coding Agent Index was rebased onto Terminal-Bench 4.1 (from 4.0) in 2026-11-23, with Gemini 4 Neon (in Antigravity CLI, xhigh) now leading at 59, ahead of Claude Code + Fable 5.2 (58) and Codex + GPT-6.2 Astra (Max, 53). The rebase moved absolute scores down significantly from the prior 62-basis read (Fable 5.1 = GPT-6 Astra tied at 62 on Terminal-Bench 4.0), and the new 59/58/55/53 figures are NOT like-for-like with the prior basis. Should this topic track Coding Agent Index leadership changes systematically given their direct impact on tool selection for agentic workflows, or defer to [[frontier-models]] as the single-sourced leaderboard tracker? [[antigravity-cli-coding-agent-index-score-performance-price-a0d47cb6]]
 - [ ] Is externalized verified task-state (LongHorizon-Harness's Manage-Execute-Audit loop) composable with fork-based parallel-subagent orchestration, or does the read-only auditor / fresh-context executor pattern serialize what the products parallelize? [[longhorizon-harness-advancing-long-horizon-agents-for-real-world-tasks-7b19f9de]]
 - [ ] Does code-execution-with-MCP's 'tools as code on a filesystem' design [[code-execution-with-mcp-building-more-efficient-ai-agents-9b88bfec]] break prompt caching when the agent edits the tool definitions mid-session?
