@@ -9,8 +9,9 @@ sources:
   - "[[3d-assets-license-guide-scale-game-dev-with-tripo-ai-a3638764]]"
   - "[[tripo-agentic-canvas-the-ai-agent-that-gets-your-3d-work-done-93f2bd5a]]"
   - "[[changelog-tripo-developers-fe455299]]"
-last_updated: 2026-11-20
-last_verified: 2026-11-20
+  - "[[tripo-api-now-displays-prices-in-usd-your-balance-and-usage-costs-stay-the-same-d55d2ac8]]"
+last_updated: 2026-12-03
+last_verified: 2026-12-03
 freshness_window_days: 30
 profile: tool
 modality: 3d
@@ -20,7 +21,7 @@ model_ids: ["tripo-p1.0", "tripo-p2.0"]
 access: ["web"]
 open_weights_license: unknown
 hardware_floor: unknown
-pricing: "free 300 credits/mo (non-commercial); Pro $19.90/mo (3,000 credits); API v3.0 priced by topology (35 credits triangle mesh / 40 credits quad mesh); API billing switches to USD display at 1 credit = $0.01 effective 2026-12-01 (2026-11-05)"
+pricing: "free 300 credits/mo (non-commercial); Pro $19.90/mo (3,000 credits); API v3.0 priced by topology (35 credits = $0.35 triangle / 40 credits = $0.40 quad mesh); API console now displays prices in USD at fixed 1 credit = $0.01 — live 2026-12-01 (e.g. 20-credit Text-to-3D = $0.20) (2026-12-03)"
 pricing_source: "[[changelog-tripo-developers-fe455299]]"
 commercial_use: "free tier non-commercial; commercial licence permanently attached to assets generated on paid (Pro+) tiers (2026-10-26)"
 commercial_use_source: "[[3d-assets-license-guide-scale-game-dev-with-tripo-ai-a3638764]]"
