@@ -110,6 +110,8 @@ This file is **LLM-write, human-read**. Do not hand-edit; routines maintain it.
 - [[muse-ember]]
 - [[minimax-h3-image]]
 - [[pan-2]]
+- [[ming-image]]
+- [[zonos3-mini]]
 
 ## Comparisons
 
@@ -1162,6 +1164,19 @@ This file is **LLM-write, human-read**. Do not hand-edit; routines maintain it.
 - [[grand-theft-auto-vi-is-the-biggest-video-game-launch-of-all-time-34871891]]
 - [[gta-6-s-astonishing-4-billion-day-one-includes-32-5-million-copies-sold-a109c5a2]]
 - [[gta-6-owner-take-two-s-stock-adds-billions-after-rave-reviews-but-it-s-not-all-good-news-66ddf309]]
+- [[grand-theft-auto-vi-the-album-debuts-at-number-one-on-the-billboard-200-0e6fa2f8]]
+- [[quasar-1-2-358b-intelligence-performance-price-analysis-fe2b7c91]]
+- [[tripo-api-now-displays-prices-in-usd-your-balance-and-usage-costs-stay-the-same-d55d2ac8]]
+- [[ubisoft-misses-forecast-motherbrain-cloud-budget-ai-for-npc-and-level-generation-99d93261]]
+- [[sceneagent-universal-scene-generation-via-spatial-primitive-based-reasoning-cfe97e53]]
+- [[gta-generative-tower-defense-with-procedural-scene-generation-8382dacf]]
+- [[ming-image-0-2-design-9cc617c7]]
+- [[zonos3-mini-25b62986]]
+- [[release-v2-1-331-anthropics-claude-code-a9972b90]]
+- [[release-v2-1-332-anthropics-claude-code-d1a8a8c3]]
+- [[release-v2-1-333-anthropics-claude-code-97174fff]]
+- [[release-v2-1-334-anthropics-claude-code-9a218bb1]]
+- [[release-v2-1-335-anthropics-claude-code-97276f5c]]
 
 ## Answers
 
@@ -1610,6 +1625,7 @@ This file is **LLM-write, human-read**. Do not hand-edit; routines maintain it.
 
 ## Reports
 
+- [[2026-12-03]]
 - [[2026-11-28]]
 - [[2026-11-26]]
 - [[2026-11-23]]
