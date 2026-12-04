@@ -14,8 +14,11 @@ sources:
   - "[[meshy-n1-cleanest-and-fastest-ai-texturing-c7deb738]]"
   - "[[meshy-rigging-api-engine-targeted-skeleton-templates-and-finger-bones-182d1bf5]]"
   - "[[meshy-7-5-automated-low-poly-low-distortion-uvs-readable-text-1a0c9e8d]]"
-last_updated: 2026-11-28
-last_verified: 2026-11-28
+  - "[[meshy-relief-api-ef501246]]"
+  - "[[meshy-api-changelog-1bbdbb3c]]"
+  - "[[meshy-relief-on-fal-ai-7981b7de]]"
+last_updated: 2026-12-02
+last_verified: 2026-12-02
 freshness_window_days: 30
 profile: tool
 modality: 3d
@@ -95,6 +98,10 @@ On the product side, Meshy 3D Agent Beta (a chat-based, multi-step ideation-to-a
 > Our new UV unwrapping algorithm achieves the lowest angle and area distortion compared to Hi3D 3.0 and Tripo 3.1 across a 33-object test set, while utilizing more texture space. [[meshy-7-5-automated-low-poly-low-distortion-uvs-readable-text-1a0c9e8d]]
 
 > Meshy 7.5 achieves 99.9% text recovery accuracy on a 42-object multilingual test, encompassing Latin, Cyrillic, and CJK scripts, evaluated using VLM-based transcription scoring. [[meshy-7-5-automated-low-poly-low-distortion-uvs-readable-text-1a0c9e8d]]
+
+**Relief API and Meshy CLI added 2026-11-13; quadruped rigging shipped in the API 2026-11-18.** Meshy's November API changelog adds a **Relief API** (one photo → bas-relief GLB+STL + 16-bit grayscale depth map; `high`/`low` carving variants; depth-map-only mode at the same price), listed at **$0.80/generation on fal.ai** [[meshy-relief-api-ef501246]] [[meshy-relief-on-fal-ai-7981b7de]] [[meshy-api-changelog-1bbdbb3c]], plus a new **Meshy CLI** documentation page for headless/agentic use [[meshy-api-changelog-1bbdbb3c]]. The changelog also confirms quadruped rigging shipped (2026-11-18), `meshy-t2.5` as the current Smart Topology model, `meshy-5` now returning 400, and `meshy-n1` in Retexture + Text-to-3D refine [[meshy-api-changelog-1bbdbb3c]].
+
+> Nov 18, 2026 — Rigging gained quadruped support. Added quadruped rigging to Rigging. [[meshy-api-changelog-1bbdbb3c]]
 
 ## Disputes
 
