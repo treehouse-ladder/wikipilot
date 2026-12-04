@@ -11,9 +11,10 @@ comparison_of:
 - minimax-h3
 - flux-3-max
 - sora
+- gemini-omni-flash
 freshness_window_days: 30
 kind: comparison
-last_updated: 2026-11-28
+last_updated: 2026-12-04
 last_verified: 2026-10-25
 sources: []
 title: Video generation tools
