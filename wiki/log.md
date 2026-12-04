@@ -2,6 +2,34 @@
 
 Chronological, append-only record of every routine run. Parseable with `grep "^## \[" wiki/log.md`.
 
+## [2026-12-04] daily | _report — 6 topics, 14 sources, 20 pages
+
+All 6 topic PRs merged: game-music (#1245, 0 sources), frontier-models (#1246, 3 sources), agentic-coding (#1247, 1 source), games-of-note (#1248, 6 sources), generative-media-models (#1249, 3 sources), ai-in-game-dev (#1250, 1 source; summary fixup #1251). Key findings: FLUX 3.1 Image launches (Fast $0.015/image, Quality $0.030/image); Gemini Omni 1.2 Flash GA (15s video, lowered pricing); Valve cancels Steam Next Fest Feb 2027 due to AI submission surge; Google Labs Pillowfort (second prompt-to-game canvas, no Unity dependency); Qwen 4 35B-A3B MoE on-device model; MindSeye/Build A Rocket Boy suing YouTuber; Xbox close to Arkane Lyon sale. New tool entities: [[gemini-omni-flash]], [[magi-2]], [[mirelo-sfx]], [[seed-audio]]. Creator tooling changes: [[flux]] pricing updated ($0.015–$0.030/image for FLUX 3.1); [[seedance]] pricing updated (Seedance 2.5 Flash on fal ~$0.1345/s 480p). See wiki/reports/2026-12-04.md.
+
+## [2026-12-04] daily | ai-in-game-dev — 1 source, 1 page
+
+Google Labs launched Pillowfort, an experimental web-based canvas for building, iterating on, and exporting playable 2D and 3D games; Ustwo Studios among early builders; distinct from Playground + Unity Spark stack.
+
+## [2026-12-04] daily | generative-media-models — 3 sources, 5 pages
+
+FLUX 3.1 Image launches with Fast ($0.015/image) and Quality ($0.030/image) tiers. Gemini Omni 1.2 Flash GA adds 15-second video and lower pricing. New entities: [[gemini-omni-flash]], [[magi-2]], [[mirelo-sfx]], [[seed-audio]].
+
+## [2026-12-04] daily | games-of-note — 6 sources, 8 pages
+
+Valve cancels Steam Next Fest Feb 2027 citing AI submission surge. Xbox close to finalizing Arkane Lyon sale. MindSeye / Build A Rocket Boy sues YouTuber for alleged sabotage. Seedance 2.5 API + MCP AI video generator announced.
+
+## [2026-12-04] daily | agentic-coding — 1 source, 2 pages
+
+Claude Code v2.1.336 changelog.
+
+## [2026-12-04] daily | frontier-models — 3 sources, 4 pages
+
+Qwen 4 35B-A3B (MoE, on-device capable). Tencent HY4-Flash intelligence/price analysis. Claude Code v2.1.336.
+
+## [2026-12-04] daily | game-music — 0 sources, 1 page
+
+No new game music sources today; minor page updates.
+
 ## [2026-12-03] daily | _report — 6 topics, 15 sources, 15 pages
 
 All 6 topic PRs opened, CI pending: game-music (#1238, 1 source), frontier-models (#1239, 1 source), ai-in-game-dev (#1240, 4 sources), games-of-note (#1241, 0 sources), agentic-coding (#1242, 5 sources), generative-media-models (#1243, 2 sources). Key findings: GTA VI: The Album debuts Billboard 200 #1 (165K units); Quasar 1.2 358B frontier open-weights (AA Index 60); Tripo API USD display goes live 2026-12-01; Ubisoft Motherbrain cloud-budget AI + SceneAgent/GTA scene-gen research; Claude Code v2.1.331-335 (Code Mode on all cloud providers, Skills×MCP beta, PreSkillShellCommand hook, single-agent workflow stop, 400K auto-compact, /claude-api harness-audit, 5-min OAuth fix, 20-agent cap); Ming-Image-0.2-Design overtakes MiniMax H3-Image as open-weights image #1 on AA-Image-T2I v2.1; ZONOS3-Mini (100M active params, Apache-2.0, TTS, runs in-browser). Creator tooling changes: Tripo pricing field updated (USD display live 2026-12-01). See wiki/reports/2026-12-03.md.
