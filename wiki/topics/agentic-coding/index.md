@@ -430,8 +430,9 @@ sources:
   - "[[release-v2-1-333-anthropics-claude-code-97174fff]]"
   - "[[release-v2-1-334-anthropics-claude-code-9a218bb1]]"
   - "[[release-v2-1-335-anthropics-claude-code-97276f5c]]"
+  - "[[release-v2-1-336-anthropics-claude-code-56d18144]]"
 last_verified: 2026-12-03
-last_updated: 2026-12-03
+last_updated: 2026-12-04
 freshness_window_days: 30
 ---
 
@@ -577,6 +578,28 @@ The agentic-coding category reached visible convergence in mid-2026 and has sinc
 > Restrictions on a shared capability can block legitimate work as well as malicious work, and allowed tools can leave unauthorized operations reachable through other execution paths. [[harnesssecurity-bench-do-security-mechanisms-really-protect-coding-agent-harnesses-22562821]]
 
 ## Recent updates
+
+### Updates 2026-12-04
+
+**Claude Code v2.1.336 — incremental hardening: Enterprise Admin Console managed hooks/status-line, plugin `bin/` supply-chain validation, unattended-retry and background-timeout knobs, mods long-lived processes.** The next stable after v2.1.335 (published 2026-12-03) continues the governance + hardening cadence this page tracks [[release-v2-1-336-anthropics-claude-code-56d18144]]. Organization governance deepens: hooks and a status line can now be pushed from an org managed in Anthropic's Enterprise Admin Console (including hooks already saved there), and base-URL support was added for Amazon Bedrock, Mantle, Google Cloud's Agent Platform and Microsoft Foundry connections in such orgs, alongside a new `allowedAdminConsoleOrgUUIDs` managed setting that applies the org's settings after sign-in while (unlike `forceLoginOrgUUID`) still allowing API keys and tokens [[release-v2-1-336-anthropics-claude-code-56d18144]].
+
+> Added hooks and a status line to the settings that Claude Code applies from an organization managed in Anthropic's Enterprise Admin Console, including hooks already saved in the console [[release-v2-1-336-anthropics-claude-code-56d18144]]
+
+> Added the `allowedAdminConsoleOrgUUIDs` managed setting: it applies an Enterprise Admin Console organization's settings after sign-in and, unlike `forceLoginOrgUUID`, still allows API keys and tokens [[release-v2-1-336-anthropics-claude-code-56d18144]]
+
+Plugin supply-chain tightening lands directly on the config-defect surface the page tracks: `claude plugin validate` now warns about a plugin carrying files in its `bin/` folder (which claude.ai refuses), and `--strict` fails on such a plugin [[release-v2-1-336-anthropics-claude-code-56d18144]]. Unattended/long-running operation gets two new knobs — `CLAUDE_CODE_RETRY_WATCHDOG_MAX_SUBAGENT_MODEL_LIMIT_WAIT_MS` lets unattended retry mode end a subagent's wait at some usage limits instead of sleeping until reset, and `BASH_DEFAULT_BACKGROUND_TIMEOUT_MS` lengthens the default background-shell time limit in Agent SDK and cloud sessions (foreground timeouts unchanged) [[release-v2-1-336-anthropics-claude-code-56d18144]]. Mods gained `$.process.open` (hold a long-lived child process) and `view.isScrolledBack` [[release-v2-1-336-anthropics-claude-code-56d18144]]. Two fixes touch the fork/skill surface and unattended stability: a forked subagent could no longer read web pages after it loaded the `claude-api` skill (now fixed), and a Windows endless loop in Claude Desktop Code sessions that filled memory within hours when the temp path is a junction/symlink was fixed [[release-v2-1-336-anthropics-claude-code-56d18144]].
+
+> Added a `claude plugin validate` warning for a plugin with files in its `bin/` folder, which claude.ai refuses; `--strict` now fails on such a plugin [[release-v2-1-336-anthropics-claude-code-56d18144]]
+
+> Added `CLAUDE_CODE_RETRY_WATCHDOG_MAX_SUBAGENT_MODEL_LIMIT_WAIT_MS` so unattended retry mode can end a subagent's wait at some usage limits instead of sleeping until they reset [[release-v2-1-336-anthropics-claude-code-56d18144]]
+
+> Fixed a forked subagent being unable to read web pages after it loaded the `claude-api` skill [[release-v2-1-336-anthropics-claude-code-56d18144]]
+
+This is an incremental release — no capability-frontier, leader, or best-practice shift — so the Summary view is left untouched.
+
+**Coverage gaps flagged for the next run (no ingest).** Four in-window, in-scope developments were confirmed via WebSearch but could not be ingested with verbatim evidence: (1) OpenAI Codex CLI 0.173.0 adds synchronous PreToolUse hook with onFailure:block; (2) Cursor CLI whole-file-rewrite guard; (3) Simon Willison 2026-11-18 Daniel Stenberg counterpoint quote; (4) METR Q4 2026 capability update (metr.org not on allowlist).
+
+_no contradictions or gaps known yet (last reviewed: 2026-12-04)_
 
 ### Updates 2026-12-03
 
@@ -4034,6 +4057,9 @@ lint stays quiet until each page actually exists:
 - [ ] Does v2.1.321's `--settings <file>` for `claude remote-control` (one settings file applied to every spawned session) [[release-v2-1-321-anthropics-claude-code-ace31f3b]] materially shrink the agentic-coding attack surface for fleets of remote-control sessions, or does it only govern which settings load while leaving the runtime tool-output trust-level confusion unaddressed — mirroring the open enterprise-managed-settings-vs-runtime-injection question?
 - [ ] Does the external-sandbox localhost API (Willison's three servers) converge toward a de-facto standard that Claude Code / Codex / Cursor adopt natively, or stay a bespoke bring-your-own-sandbox integration?
 - [ ] SWE-Recreation's 0.530 weighted-fidelity ceiling is pixels-only with no source access — how much of the gap is exploration/evidence vs implementation, and does it track SWE-bench-style source-available resolve rates at all?
+- [ ] Does v2.1.336's `claude plugin validate` `bin/` warning + `--strict` failure [[release-v2-1-336-anthropics-claude-code-56d18144]] meaningfully shrink the config supply-chain defect surface, or does blocking `bin/` files only govern plugin layout while leaving skill/MCP tool declarations unchecked at install time?
+- [ ] Does v2.1.336's fix for a forked subagent being unable to read web pages after loading `claude-api` skill [[release-v2-1-336-anthropics-claude-code-56d18144]] indicate a broader skill-load-breaks-inherited-tool-access class affecting fork-based subagent fan-out patterns?
+- [ ] Does v2.1.336's `CLAUDE_CODE_RETRY_WATCHDOG_MAX_SUBAGENT_MODEL_LIMIT_WAIT_MS` [[release-v2-1-336-anthropics-claude-code-56d18144]] abandon or cleanly checkpoint in-progress work when it ends a subagent's wait at usage limits?
 
 ## See also
 
