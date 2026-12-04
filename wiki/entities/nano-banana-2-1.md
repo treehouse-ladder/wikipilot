@@ -5,7 +5,8 @@ aliases: ["Nano Banana 2.1", "nano-banana-2.1", "Gemini 3.6 Flash Image"]
 sources:
   - "[[nano-banana-2-1-model-card-google-deepmind-2783cdec]]"
   - "[[nano-banana-2-1-text-to-image-api-on-fal-76f8d675]]"
-last_updated: 2026-11-18
+  - "[[introducing-flux-3-1-image-797f46c0]]"
+last_updated: 2026-12-04
 last_verified: 2026-11-10
 freshness_window_days: 30
 profile: tool
@@ -41,6 +42,10 @@ Nano Banana 2.1 is Google DeepMind's image generation + editing model "based on 
 
 > It outperforms previous Nano Banana models to deliver better visual design, mask-based editing, subject consistency, and more natural-looking images. [[nano-banana-2-1-model-card-google-deepmind-2783cdec]]
 
+**Ranked below FLUX 3.1 Image (2026-12-04).** Black Forest Labs reports that its new [[flux]] FLUX 3.1 Image scores above Nano Banana 2.1 in third-party Elo rankings (the specific board and snapshot are not named in the source) [[introducing-flux-3-1-image-797f46c0]].
+
+> In third-party Elo rankings, FLUX 3.1 Image moves up 14 places from FLUX 3 Image and scores above Nano Banana 2.1. [[introducing-flux-3-1-image-797f46c0]]
+
 ## Disputes
 
 _no contradictions or gaps known yet (last reviewed: 2026-11-10)_
@@ -58,3 +63,4 @@ _no contradictions or gaps known yet (last reviewed: 2026-11-10)_
 - [[nano-banana]]
 - [[nano-banana-pro]]
 - [[gpt-image]]
+- [[flux]]
