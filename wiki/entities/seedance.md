@@ -8,8 +8,9 @@ sources:
   - "[[introducing-seedance-2-5-78d1ddb7]]"
   - "[[seedance-2-5-us-image-to-video-api-on-fal-f520e761]]"
   - "[[aa-video-i2v-v2-1-leaderboard-top-ai-video-models-7458c112]]"
-last_updated: 2026-11-23
-last_verified: 2026-11-23
+  - "[[seedance-2-5-api-mcp-ai-video-generator-48e78313]]"
+last_updated: 2026-12-02
+last_verified: 2026-12-02
 freshness_window_days: 30
 profile: tool
 modality: video
@@ -19,8 +20,8 @@ model_ids: ["seedance"]
 access: ["api", "fal"]
 open_weights_license: unknown
 hardware_floor: unknown
-pricing: "Seedance 2.5 on fal (bytedance/seedance-2.5/us), billed by output tokens: ~$0.2205/s (480p), ~$0.4730/s (720p), ~$1.164/s (1080p), $0.0214/1K tokens 480p-720p (2026-10-28); Seedance 2.0 AA-measured $9.07-$22.45/min"
-pricing_source: "[[seedance-2-5-us-image-to-video-api-on-fal-f520e761]]"
+pricing: "Seedance 2.5 Flash on fal: ~$0.1345/s (480p), ~$0.3024/s (720p), $0.014/1K tokens (2026-11-12); Seedance 2.5 US on fal: ~$0.2205/s (480p), ~$0.4730/s (720p), ~$1.164/s (1080p), $0.0214/1K tokens (2026-10-28); Seedance 2.0 AA-measured $9.07-$22.45/min"
+pricing_source: "[[seedance-2-5-api-mcp-ai-video-generator-48e78313]]"
 commercial_use: unknown
 commercial_use_source: null
 status: active
@@ -41,6 +42,12 @@ arena_rank_source:
 Seedance is ByteDance's video generation model, supporting image-to-video and text-to-video with synchronized audio output [[seedance-wins-artificial-analysis-image-to-video-with-audio-output-benchmark-1-a7869d54]]. As of October 26, 2026, Seedance 2.0 720p ranks #1 on the Artificial Analysis Image-to-Video audio-output board (Elo 1197, AA-measured $9.07/min) and Seedance 2.0 is listed at $22.45/min on the AA-Video-I2V v1.1 (no-audio) board [[aa-video-i2v-v1-1-leaderboard-top-ai-video-models-d50415cf]]. Seedance 2.5 (announced 2026-10-26) generates 30-second audio-video clips in a single pass with multi-round extension and up to 50 reference inputs [[introducing-seedance-2-5-78d1ddb7]].
 
 Seedance 2.5 is now live on fal under `bytedance/seedance-2.5/us`, billed by output tokens at $0.0214/1K tokens for 480p/720p, yielding roughly $0.2205/s (480p), $0.4730/s (720p), and $1.164/s (1080p) — no subscription or minimum required [[seedance-2-5-us-image-to-video-api-on-fal-f520e761]].
+
+**Seedance 2.5 Flash tier (released 2026-11-12) adds a faster, cheaper option at $0.014/1K tokens.** The Flash tier costs approximately $0.1345/s at 480p and $0.3024/s at 720p — roughly 60% less than the US tier — and targets 4–30 seconds of video at 480p or 720p with native audio [[seedance-2-5-api-mcp-ai-video-generator-48e78313]]. Flash model IDs on fal: `bytedance/seedance-2.5/flash/text-to-video`, `bytedance/seedance-2.5/flash/image-to-video`, `bytedance/seedance-2.5/flash/reference-to-video`. The Flash endpoint also supports MCP, allowing coding agents to trigger Seedance 2.5 video generation directly [[seedance-2-5-api-mcp-ai-video-generator-48e78313]].
+
+> Seedance 2.5 Flash is the fast tier of Seedance 2.5, released on November 12, 2026, generating 4 to 30 seconds of video with native audio at 480p or 720p. [[seedance-2-5-api-mcp-ai-video-generator-48e78313]]
+
+> On fal, Seedance 2.5 Flash costs about $0.1345 per second at 480p and $0.3024 per second at 720p, billed at $0.014 per 1,000 tokens. [[seedance-2-5-api-mcp-ai-video-generator-48e78313]]
 
 > Seedance by ByteDance ranks first on the Artificial Analysis Image-to-Video (audio output) benchmark as of October 25, 2026. Available via the Seedance API. Supports image-to-video and text-to-video with synchronized audio output.
 
