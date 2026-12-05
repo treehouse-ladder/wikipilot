@@ -16,7 +16,7 @@ comparison_of:
 - assetgen
 freshness_window_days: 30
 kind: comparison
-last_updated: 2026-12-04
+last_updated: 2026-12-05
 last_verified: 2026-10-24
 sources: []
 title: 3D generation tools
