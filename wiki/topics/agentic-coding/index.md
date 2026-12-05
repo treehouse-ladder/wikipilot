@@ -432,8 +432,12 @@ sources:
   - "[[release-v2-1-335-anthropics-claude-code-97276f5c]]"
   - "[[release-v2-1-336-anthropics-claude-code-56d18144]]"
   - "[[the-components-of-agent-memory-f0247d2b]]"
+  - "[[release-v2-1-337-anthropics-claude-code-638751a4]]"
+  - "[[release-0-174-0-openai-codex-50a7e58e]]"
+  - "[[can-coding-agent-leaderboards-tell-whether-a-harness-advantage-is-model-specific-an-audit-of-terminal-bench-and-swe-bench-665df56d]]"
+  - "[[swe-team-bench-benchmarking-coding-agent-teams-over-personal-workspaces-1d06f7db]]"
 last_verified: 2026-12-03
-last_updated: 2026-12-04
+last_updated: 2026-12-05
 freshness_window_days: 30
 ---
 
@@ -579,6 +583,32 @@ The agentic-coding category reached visible convergence in mid-2026 and has sinc
 > Restrictions on a shared capability can block legitimate work as well as malicious work, and allowed tools can leave unauthorized operations reachable through other execution paths. [[harnesssecurity-bench-do-security-mechanisms-really-protect-coding-agent-harnesses-22562821]]
 
 ## Recent updates
+
+### Updates 2026-12-05
+
+**Claude Code v2.1.337 and Codex CLI 0.174.0 — incremental harness/cloud iteration; two new eval papers sharpen the model-vs-harness and SWE-bench-overestimation threads.** Two December releases land on top of the v2.1.336 / 0.171.0 the page already tracks, and two new arXiv evals extend existing dispute clusters without moving the current-state picture — so the Summary view is left untouched.
+
+**Claude Code v2.1.337** continues the incremental cadence. Skills gained a background-execution primitive: a running skill can now continue in Desktop, cloud, and Remote Control sessions without blocking the conversation, with `background: false` frontmatter opting a skill back into the conversation [[release-v2-1-337-anthropics-claude-code-638751a4]]. Terminal `/plugin install` became a one-step install-and-activate from a git address, https link, or owner/repo name [[release-v2-1-337-anthropics-claude-code-638751a4]], and an artifact-publish visibility bug (items marked private when others could open them) was fixed [[release-v2-1-337-anthropics-claude-code-638751a4]].
+
+> Added "Run in background" for a running skill in Desktop, cloud and Remote Control sessions, except on third-party providers; background: false in its frontmatter keeps it in the conversation [[release-v2-1-337-anthropics-claude-code-638751a4]]
+
+> Terminal /plugin install accepts git@, https:// or owner/repo to install and activate a plugin in one step [[release-v2-1-337-anthropics-claude-code-638751a4]]
+
+**Codex CLI 0.174.0** (2026-12-04) brings the cloud harness directly into the terminal: a cloud chat can be started with `codex --cloud` (or reopened with `codex resume --cloud`), with `--env <ENV_ID>` selecting an environment the terminal then remembers per project [[release-0-174-0-openai-codex-50a7e58e]]. `/status` now opens a tabbed report with live usage, rate limits, and the active chat's confirmed permissions [[release-0-174-0-openai-codex-50a7e58e]], and `codex exec` now honors configured approvals [[release-0-174-0-openai-codex-50a7e58e]] — extending (and superseding) the 0.173.0 synchronous-PreToolUse-hook item flagged as a coverage gap on 2026-12-04.
+
+> Start a Cloud chat with codex --cloud, or reopen one with codex resume --cloud. Use --env <ENV_ID> to choose an environment for a new chat. The terminal also remembers the environment you select for each project. [[release-0-174-0-openai-codex-50a7e58e]]
+
+> /status opens a tabbed report with live usage, rate limits, and the active chat's confirmed permissions. Copy an individual field or the whole report. [[release-0-174-0-openai-codex-50a7e58e]]
+
+**Evals.** A new leaderboard audit escalates the model-vs-harness debate from "leaderboard order is statistically indeterminate" to "public records cannot even certify whether a given harness advantage is model-specific": the model-specific harness effect is a difference-of-differences over four cells (two models x two harnesses), and no top-20 entry on either Terminal-Bench 2.0 or SWE-bench Verified has the complete, time-and-version-matched square needed to compute it [[can-coding-agent-leaderboards-tell-whether-a-harness-advantage-is-model-specific-an-audit-of-terminal-bench-and-swe-bench-665df56d]]. The gap is worst for the newest entries — none of the six recent single-model Terminal-Bench top-20 entries has a square, versus 9 of 11 older ones [[can-coding-agent-leaderboards-tell-whether-a-harness-advantage-is-model-specific-an-audit-of-terminal-bench-and-swe-bench-665df56d]].
+
+> A complete four-cell comparison exists for 9 of 17 single-model Terminal-Bench 2.0 top-20 entries and for 8 of 13 on SWE-bench Verified, but none of these entries has a square whose four submissions fall within 30 days and record matching harness versions. [[can-coding-agent-leaderboards-tell-whether-a-harness-advantage-is-model-specific-an-audit-of-terminal-bench-and-swe-bench-665df56d]]
+
+SWE-Team-Bench opens a new distributed-ownership eval axis: it recasts 250 SWE-bench / SWE-bench Lite issues as team tasks where four or five agents act for different owners, each holding private evidence and partial ship authority, scored on three separate axes (official-harness resolution, workflow completion, owner-constraint satisfaction) [[swe-team-bench-benchmarking-coding-agent-teams-over-personal-workspaces-1d06f7db]]. The strongest frontier team resolves only 35.2% of scenarios, and 63-81% of each frontier team's workflow-complete runs ship a patch the official harness does not resolve — a workflow-passes-but-tests-fail gap single-agent benchmarks cannot observe [[swe-team-bench-benchmarking-coding-agent-teams-over-personal-workspaces-1d06f7db]].
+
+> The strongest frontier team resolves 35.2% of the scenarios, and 63-81% of each frontier team's workflow-complete runs ship a patch that the harness does not resolve. [[swe-team-bench-benchmarking-coding-agent-teams-over-personal-workspaces-1d06f7db]]
+
+This is an incremental run — no capability-frontier, leader, or best-practice shift — so the Summary view is left untouched.
 
 ### Updates 2026-12-04
 
@@ -3696,6 +3726,8 @@ lint stays quiet until each page actually exists:
 - [[verifying-coordination-in-parallel-coding-agents-np-bench-and-a-scheduling-planner-d4e3b3d8]] argues parallel-agent coordination should be solved proactively by pre-execution scope partitioning (planner-first); prior wiki entries track write-time CRDT (AgentRoom) and worktree isolation (Cursor) as the shipping designs. Status: unresolved — three competing coordination designs with no head-to-head comparison across all three.
 - [[release-v2-1-319-anthropics-claude-code-7cf21137]] fixes a sed command that could skip the permission check in accept-edits and auto mode (alongside a Bash permission bypass via a crafted environment prefix and a worktree sandbox escape), demonstrating that auto mode shipped with concrete, exploitable permission-bypass paths; [[auto-mode-is-now-the-default-in-claude-code-for-pro-max-and-team-plans-756be989]] offers the 0/720 Trajectory Labs indirect-prompt-injection result as evidence that shipping auto mode as the default is safe. The patched sed/Bash bypasses are implementation-level holes the frozen static-scenario eval did not surface, reinforcing the adaptive-attacker gap rather than closing it. Status: unresolved
 - [[release-v2-1-321-anthropics-claude-code-ace31f3b]] ships yet another batch of permission/sandbox-bypass fixes — a read-only Bash command running outside the sandbox with no prompt, permission checks judging a file write from the wrong folder, deny/protected-file prompts not covering a `cp`/`mv` destination, and MCP OAuth refresh-token secrets sent to another host on redirect; [[auto-mode-is-now-the-default-in-claude-code-for-pro-max-and-team-plans-756be989]] offers the 0/720 Trajectory Labs indirect-prompt-injection result as evidence that shipping auto mode as the default is safe. These are implementation-level holes the frozen static-scenario eval did not surface, extending the same pattern already filed for the v2.1.319 sed/Bash bypasses and reinforcing the adaptive-attacker gap rather than closing it. Status: unresolved
+- [[can-coding-agent-leaderboards-tell-whether-a-harness-advantage-is-model-specific-an-audit-of-terminal-bench-and-swe-bench-665df56d]] finds that neither Terminal-Bench 2.0 nor SWE-bench Verified public records can certify, for any top-20 entry, whether a harness advantage is model-specific (the required two-model x two-harness difference-of-differences square is absent); [[what-does-multi-harness-rl-learn-credit-assignment-and-portability-in-coding-agents-c6c7d0db]] reports the harness moves solve rate 4.3x vs 1.16x for the training recipe and [[harness-or-model-isolating-the-harness-effect-in-agentic-coding-with-a-contamination-controlled-private-suite-dfa08e5e]] finds no reliable harness advantage (plus or minus 1.25pp) — both drawing directional model-vs-harness conclusions the audit argues the public leaderboards structurally cannot support. Status: unresolved — escalates the existing leaderboard-indeterminacy dispute from 'cannot order top entries' to 'cannot even attribute a harness advantage to model vs harness'.
+- [[swe-team-bench-benchmarking-coding-agent-teams-over-personal-workspaces-1d06f7db]] reports the strongest frontier agent team resolves only 35.2% of distributed-ownership team scenarios and that 63-81% of workflow-complete runs ship a patch the official harness does not resolve; [[swe-bench-verified-overview-and-bash-only-methodology-52afb0a4]] presents single-agent, single-owner test-patch resolution as the human-filtered gold standard for coding-agent capability. Status: unresolved — same overestimation direction as FeatureBench/SWE-EVO/SWE-Bench-Mobile but on a distributed-ownership/private-evidence team axis single-agent leaderboards structurally cannot observe.
 
 ## Open questions
 
@@ -4081,6 +4113,9 @@ lint stays quiet until each page actually exists:
 - [ ] Does v2.1.336's `CLAUDE_CODE_RETRY_WATCHDOG_MAX_SUBAGENT_MODEL_LIMIT_WAIT_MS` [[release-v2-1-336-anthropics-claude-code-56d18144]] abandon or cleanly checkpoint in-progress work when it ends a subagent's wait at usage limits?
 - [ ] Does the "dreaming" / memory-consolidation learning loop that lifted CL-Bench 1.0 from 54% to 61% (wiki + search) [[the-components-of-agent-memory-f0247d2b]] transfer to coding agents on contamination-controlled SWE/Terminal-Bench suites, or is the gain specific to database-lookup long-horizon Q&A where a fresh-session agent is told the correct answer each turn? The post does not report a coding-task memory benchmark.
 - [ ] Is the "memory loop" that Anthropic's Python→Rust migration pipeline used to let agents "learn over time" [[migrating-our-messages-api-to-rust-69fbec99]] the same offline "dreaming" / log-reflection mechanism described in [[the-components-of-agent-memory-f0247d2b]], or a separate ad-hoc per-project memory store? If it is dreaming, what was its measured contribution to the migration's defect-fix rate?
+- [ ] Does Codex 0.174.0's in-terminal cloud chat (`codex --cloud` / `codex resume --cloud`, `--env <ENV_ID>`) [[release-0-174-0-openai-codex-50a7e58e]] run the agent in the same sandbox/permission tier as a local Codex session, and what is the prompt-cache behavior across the per-project remembered environment — does switching `--env` reset the cache the way the wiki's open worktree/cloud-dispatch cache questions suspect?
+- [ ] Does v2.1.337's background-skill execution [[release-v2-1-337-anthropics-claude-code-638751a4]] interact with the v2.1.332 `PreSkillShellCommand` shell-vetting hook [[release-v2-1-332-anthropics-claude-code-d1a8a8c3]] — i.e. is a skill's inline shell still gated once it detaches to the background, and does `background: false` become the de-facto required setting for any skill with an in-conversation approval gate?
+- [ ] Does the harness-audit's certification bar (four submissions within 30 days with matching harness versions) [[can-coding-agent-leaderboards-tell-whether-a-harness-advantage-is-model-specific-an-audit-of-terminal-bench-and-swe-bench-665df56d]] compose with the infrastructure-noise finding [[quantifying-infrastructure-noise-in-agentic-coding-evals-anthropic-engineering-c78d84ac]] — i.e. even a complete time/version-matched square may remain confounded if resource configuration was not pinned across the four cells, so is the proposed 28-run / 20-run remediation sufficient for a genuinely clean comparison?
 
 ## See also
 
