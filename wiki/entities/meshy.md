@@ -17,8 +17,10 @@ sources:
   - "[[meshy-relief-api-ef501246]]"
   - "[[meshy-api-changelog-1bbdbb3c]]"
   - "[[meshy-relief-on-fal-ai-7981b7de]]"
-last_updated: 2026-12-02
-last_verified: 2026-12-02
+  - "[[meshy-edit-edit-your-3d-model-with-words-4aacd3b9]]"
+  - "[[meshy-api-deprecations-v2-migration-and-meshy-7-retirement-52d8fc9a]]"
+last_updated: 2026-12-05
+last_verified: 2026-12-05
 freshness_window_days: 30
 profile: tool
 modality: 3d
@@ -33,7 +35,7 @@ pricing_source: "[[meshy-pricing-credits-plans-and-usage-62da5fc3]]"
 commercial_use: "free tier CC BY 4.0 (commercial with attribution); all paid plans full private commercial, no attribution (2026-10-26)"
 commercial_use_source: "[[can-i-use-meshy-assets-commercially-license-copyright-explained-f2a86115]]"
 status: active
-status_source: "[[meshy-7-5-automated-low-poly-low-distortion-uvs-readable-text-1a0c9e8d]]"
+status_source: "[[meshy-api-deprecations-v2-migration-and-meshy-7-retirement-52d8fc9a]]"
 last_release: 2026-11-27
 arena_rank: []
 arena_rank_source: []
