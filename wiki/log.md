@@ -2,6 +2,34 @@
 
 Chronological, append-only record of every routine run. Parseable with `grep "^## \[" wiki/log.md`.
 
+## [2026-12-05] daily | _report — 6 topics, 12 sources, 11 pages
+
+All 6 topic PRs: game-music (#1253, 0 sources), frontier-models (#1254, 2 sources), ai-in-game-dev (#1255, 3 sources), generative-media-models (#1256, 0 sources, pending), agentic-coding (#1257, 4 sources), games-of-note (#1258, 3 sources). Key findings: Methodical Games acquires Halo leadership; Yager insolvency after 27 years; Tripo H3.5 Preview; Meshy Edit; SWE-Team-Bench; coding leaderboard audit; MiniMax M4 and GLM-5.4 AA analysis. See wiki/reports/2026-12-05.md.
+
+## [2026-12-05] daily | games-of-note — 3 sources, 1 page
+
+Activision acquires Methodical Games to lead next Halo; Halo Studios becomes support team. Yager Development files for insolvency after 27 years under Tencent ownership.
+
+## [2026-12-05] daily | agentic-coding — 4 sources, 1 page
+
+Claude Code v2.1.337 and Codex 0.174.0 changelog updates. Leaderboard audit (arXiv 2612.00693) examines harness advantages. SWE-Team-Bench introduces multi-agent team benchmarking.
+
+## [2026-12-05] daily | generative-media-models — 0 sources, 1 page
+
+No new sources; 6 open questions added from roster sweep covering arena rank gaps for recent tool entities.
+
+## [2026-12-05] daily | ai-in-game-dev — 3 sources, 3 pages
+
+Meshy Edit launched (text-driven 3D mesh editing). Meshy V2 API and Meshy-7 deprecated. Tripo H3.5 Preview shows improved fidelity and 3D-printability.
+
+## [2026-12-05] daily | frontier-models — 2 sources, 1 page
+
+MiniMax M4 and GLM-5.4 AA performance/price analysis added. No benchmark leader changes.
+
+## [2026-12-05] daily | game-music — 0 sources, 1 page
+
+No new sources; roster sweep re-confirmed tracked fields.
+
 ## [2026-12-04] daily | _report — 6 topics, 14 sources, 20 pages
 
 All 6 topic PRs merged: game-music (#1245, 0 sources), frontier-models (#1246, 3 sources), agentic-coding (#1247, 1 source), games-of-note (#1248, 6 sources), generative-media-models (#1249, 3 sources), ai-in-game-dev (#1250, 1 source; summary fixup #1251). Key findings: FLUX 3.1 Image launches (Fast $0.015/image, Quality $0.030/image); Gemini Omni 1.2 Flash GA (15s video, lowered pricing); Valve cancels Steam Next Fest Feb 2027 due to AI submission surge; Google Labs Pillowfort (second prompt-to-game canvas, no Unity dependency); Qwen 4 35B-A3B MoE on-device model; MindSeye/Build A Rocket Boy suing YouTuber; Xbox close to Arkane Lyon sale. New tool entities: [[gemini-omni-flash]], [[magi-2]], [[mirelo-sfx]], [[seed-audio]]. Creator tooling changes: [[flux]] pricing updated ($0.015–$0.030/image for FLUX 3.1); [[seedance]] pricing updated (Seedance 2.5 Flash on fal ~$0.1345/s 480p). See wiki/reports/2026-12-04.md.

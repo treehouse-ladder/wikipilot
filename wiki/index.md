@@ -2320,3 +2320,22 @@ _none_
 - [[introducing-seed-audio-1-5-audio-creation-for-professional-production-10c49621]]
 - [[seed-audio-1-5-ai-audio-generation-dubbing-and-video-translation-73d40df5]]
 - [[magi-2-preview-326020b4]]
+
+## 2026-12-05
+
+### New sources
+- [[minimax-m4-intelligence-performance-price-analysis-b48e79ea]]
+- [[glm-5-4-intelligence-performance-price-analysis-eb68137c]]
+- [[meshy-edit-edit-your-3d-model-with-words-4aacd3b9]]
+- [[meshy-api-deprecations-v2-migration-and-meshy-7-retirement-52d8fc9a]]
+- [[tripo-h3-5-preview-a-new-standard-for-true-fidelity-and-3d-printability-c5bd4825]]
+- [[release-v2-1-337-anthropics-claude-code-638751a4]]
+- [[release-0-174-0-openai-codex-50a7e58e]]
+- [[can-coding-agent-leaderboards-tell-whether-a-harness-advantage-is-model-specific-an-audit-of-terminal-bench-and-swe-bench-665df56d]]
+- [[swe-team-bench-benchmarking-coding-agent-teams-over-personal-workspaces-1d06f7db]]
+- [[activision-acquires-methodical-games-to-develop-next-halo-title-f2fc1bad]]
+- [[activision-reveals-who-s-making-the-next-halo-game-25c97320]]
+- [[german-studio-yager-files-for-bankruptcy-after-a-quarter-century-818f2fe1]]
+
+### New reports
+- [[2026-12-05]]
