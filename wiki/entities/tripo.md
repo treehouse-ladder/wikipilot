@@ -10,8 +10,9 @@ sources:
   - "[[tripo-agentic-canvas-the-ai-agent-that-gets-your-3d-work-done-93f2bd5a]]"
   - "[[changelog-tripo-developers-fe455299]]"
   - "[[tripo-api-now-displays-prices-in-usd-your-balance-and-usage-costs-stay-the-same-d55d2ac8]]"
-last_updated: 2026-12-03
-last_verified: 2026-12-03
+  - "[[tripo-h3-5-preview-a-new-standard-for-true-fidelity-and-3d-printability-c5bd4825]]"
+last_updated: 2026-12-05
+last_verified: 2026-12-05
 freshness_window_days: 30
 profile: tool
 modality: 3d
@@ -26,7 +27,7 @@ pricing_source: "[[changelog-tripo-developers-fe455299]]"
 commercial_use: "free tier non-commercial; commercial licence permanently attached to assets generated on paid (Pro+) tiers (2026-10-26)"
 commercial_use_source: "[[3d-assets-license-guide-scale-game-dev-with-tripo-ai-a3638764]]"
 status: active
-status_source: "[[changelog-tripo-developers-fe455299]]"
+status_source: "[[tripo-h3-5-preview-a-new-standard-for-true-fidelity-and-3d-printability-c5bd4825]]"
 last_release: unknown
 arena_rank: []
 arena_rank_source: []
