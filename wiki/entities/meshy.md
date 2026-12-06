@@ -19,12 +19,13 @@ sources:
   - "[[meshy-relief-on-fal-ai-7981b7de]]"
   - "[[meshy-edit-edit-your-3d-model-with-words-4aacd3b9]]"
   - "[[meshy-api-deprecations-v2-migration-and-meshy-7-retirement-52d8fc9a]]"
+  - "[[meshy-api-pricing-9bbe364e]]"
 last_updated: 2026-12-06
-last_verified: 2026-12-05
+last_verified: 2026-12-06
 freshness_window_days: 30
 profile: tool
 modality: 3d
-tasks: ["text-to-3d", "image-to-3d", "multi-image-to-3d", "retexture", "low-poly-mode", "rigging"]
+tasks: ["text-to-3d", "image-to-3d", "multi-image-to-3d", "retexture", "low-poly-mode", "rigging", "video-to-motion"]
 vendor: "Meshy"
 model_ids: ["meshy-6", "meshy-7", "meshy-7.1", "meshy-7.5", "meshy-t2.5"]
 access: ["web", "api"]
@@ -104,6 +105,10 @@ On the product side, Meshy 3D Agent Beta (a chat-based, multi-step ideation-to-a
 **Relief API and Meshy CLI added 2026-11-13; quadruped rigging shipped in the API 2026-11-18.** Meshy's November API changelog adds a **Relief API** (one photo → bas-relief GLB+STL + 16-bit grayscale depth map; `high`/`low` carving variants; depth-map-only mode at the same price), listed at **$0.80/generation on fal.ai** [[meshy-relief-api-ef501246]] [[meshy-relief-on-fal-ai-7981b7de]] [[meshy-api-changelog-1bbdbb3c]], plus a new **Meshy CLI** documentation page for headless/agentic use [[meshy-api-changelog-1bbdbb3c]]. The changelog also confirms quadruped rigging shipped (2026-11-18), `meshy-t2.5` as the current Smart Topology model, `meshy-5` now returning 400, and `meshy-n1` in Retexture + Text-to-3D refine [[meshy-api-changelog-1bbdbb3c]].
 
 > Nov 18, 2026 — Rigging gained quadruped support. Added quadruped rigging to Rigging. [[meshy-api-changelog-1bbdbb3c]]
+
+Meshy expanded beyond mesh generation into motion: a **Video to Motion API** (Dec 2026) takes a single video of a person moving and returns a GLB motion clip of that movement, billed at 5 credits for each second of video (2–60s, rounded to the nearest credit) [[meshy-api-pricing-9bbe364e]]. This is Meshy's first API-accessible video-mocap path, complementing its text/image-to-3D, retexture, rigging and animation endpoints.
+
+> Video to Motion takes a video of a person moving and returns a GLB motion clip of that movement. [[meshy-api-pricing-9bbe364e]]
 
 ## Disputes
 
