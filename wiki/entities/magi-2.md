@@ -4,6 +4,7 @@ kind: entity
 aliases: ["MAGI-2-preview", "sand-ai/MAGI-2-preview", "MAGI2"]
 sources:
   - "[[magi-2-preview-326020b4]]"
+  - "[[aa-video-i2v-v2-1-leaderboard-top-ai-video-models-a11b5311]]"
 last_updated: 2026-12-06
 last_verified: 2026-12-02
 freshness_window_days: 30
@@ -53,9 +54,12 @@ _no contradictions or gaps known yet (last reviewed: 2026-12-02)_
 - [ ] What is the hardware floor to run MAGI-2-preview (single-GPU minimum, BF16 vs quantization options), given that the 307 GB weights far exceed a single consumer GPU? No VRAM floor is stated in the HuggingFace model card [[magi-2-preview-326020b4]].
 - [ ] Does MAGI-2 hold any Artificial Analysis video arena placement (AA-Video-T2V or AA-Video-I2V), and what is its quality relative to [[seedance]] (I2V #1), [[wan-3]] (T2V leader) and other video models? No arena score has been ingested [[magi-2-preview-326020b4]].
 - [ ] What are the latency and throughput characteristics of MAGI-2-preview on modern GPU clusters — does the MoE architecture (6B active/114B total) make it cheaper to serve per token than a dense model of similar quality? [[magi-2-preview-326020b4]]
+- [ ] Is the "MAGI-2" that leads AA-Video-I2V-Silent v2.1 (Elo 1153, 2026-12-06) the same model as this entity's open-weights `MAGI-2-preview`, or a separately-hosted MAGI-2 variant? `arena_rank` is left empty until confirmed [[aa-video-i2v-v2-1-leaderboard-top-ai-video-models-a11b5311]].
+- [ ] Does MAGI-2 have a public API or hosted endpoint, or is it only available as open weights on Hugging Face?
 
 ## See also
 
 - [[generative-media-models]] — parent topic
-- [[seedance]] — video-generation I2V arena leader
+- [[seedance]] — AA-Video-I2V v1.1 (audio-output) leader; #2 on AA-Video-I2V-Silent v2.1 behind "MAGI-2" as of 2026-12-06
+- [[hyperflow-h3-flash]] — open-weights I2V peer (#2 open-weights on AA-Video-I2V v2.1)
 - [[wan-3]] — open-weights T2V leader

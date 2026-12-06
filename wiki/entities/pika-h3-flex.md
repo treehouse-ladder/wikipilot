@@ -5,8 +5,9 @@ aliases: ["Pika-H3-Flex", "Pika-Labs/Pika-H3-Flex"]
 sources:
   - "[[introducing-pika-h3-flex-0a7ab440]]"
   - "[[pika-on-x-meet-pika-h3-flex-96454635]]"
-last_updated: 2026-11-04
-last_verified: 2026-11-04
+  - "[[aa-video-i2v-v2-1-open-weights-leaderboard-top-ai-video-models-f591b69a]]"
+last_updated: 2026-12-06
+last_verified: 2026-12-06
 freshness_window_days: 30
 profile: tool
 modality: video
@@ -25,8 +26,10 @@ status_source: "[[introducing-pika-h3-flex-0a7ab440]]"
 last_release: 2026-10-29
 arena_rank:
   - "DesignArena Text-to-Video: #1 open-weights, #7 overall, Elo 1293 (2026-10-29)"
+  - "Artificial Analysis AA-Video-I2V v2.1 Open Weights: #3, Elo 1116 (2026-12-06)"
 arena_rank_source:
   - "[[pika-on-x-meet-pika-h3-flex-96454635]]"
+  - "[[aa-video-i2v-v2-1-open-weights-leaderboard-top-ai-video-models-f591b69a]]"
 ---
 
 # Pika H3 Flex
@@ -42,6 +45,10 @@ Pika H3 Flex is an open-weights video generation model released by Pika Labs on 
 Native output is 480p or 768p at 24 fps, running 5–15 seconds, across eleven aspect ratios from 21:9 down to 9:21. The model supports up to 12 reference inputs (9 images, 3 videos, 3 audio clips). Upscaling to 1080p, 2K, and 4K plus audio stem separation are available only via the hosted Pika API (subscription, pricing undisclosed in ingested sources) [[introducing-pika-h3-flex-0a7ab440]]. The open release consists of LoRA adapters (not full 33B weights) plus inference code on GitHub and ComfyUI nodes; Pika tested on single NVIDIA H100 80GB GPUs.
 
 At launch, Pika H3 Flex ranked **#7 overall and #1 among open-weights models** on DesignArena's text-to-video board (Elo 1293) [[pika-on-x-meet-pika-h3-flex-96454635]]. The adapters are distributed under the MiniMax H3 Community License Agreement; example code uses Apache 2.0.
+
+Pika H3 Flex now also carries an Artificial Analysis placement — #3 among open weights on AA-Video-I2V v2.1 (Elo 1116, AA-measured $2.10/min), behind [[minimax-h3]] (Elo 1135) and [[hyperflow-h3-flash]] (Elo 1121) [[aa-video-i2v-v2-1-open-weights-leaderboard-top-ai-video-models-f591b69a]]. This complements its DesignArena #1-open-weights text-to-video standing.
+
+> MiniMax H3 (768p) currently leads among open weights models on AA-Video-I2V v2.1 with an Elo score of 1135, followed by Hyperflow H3 (Elo 1121) and Pika H3 Flex (Elo 1116). [[aa-video-i2v-v2-1-open-weights-leaderboard-top-ai-video-models-f591b69a]]
 
 ## Disputes
 

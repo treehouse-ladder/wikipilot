@@ -9,8 +9,9 @@ sources:
   - "[[seedance-2-5-us-image-to-video-api-on-fal-f520e761]]"
   - "[[aa-video-i2v-v2-1-leaderboard-top-ai-video-models-7458c112]]"
   - "[[seedance-2-5-api-mcp-ai-video-generator-48e78313]]"
+  - "[[aa-video-i2v-v2-1-leaderboard-top-ai-video-models-a11b5311]]"
 last_updated: 2026-12-06
-last_verified: 2026-12-02
+last_verified: 2026-12-06
 freshness_window_days: 30
 profile: tool
 modality: video
@@ -28,10 +29,10 @@ status: active
 status_source: "[[seedance-2-5-us-image-to-video-api-on-fal-f520e761]]"
 last_release: unknown
 arena_rank:
-  - "Artificial Analysis Image-to-Video v2.1 (audio output, Seedance 2.5): #1, Elo 1152 (2026-10-31)"
+  - "Artificial Analysis Image-to-Video v2.1 (silent): #2 behind MAGI-2, Elo 1127 (2026-12-06)"
   - "Artificial Analysis Image-to-Video v1.1 (audio output, Seedance 2.0 720p): #1, Elo 1197 (2026-10-26)"
 arena_rank_source:
-  - "[[aa-video-i2v-v2-1-leaderboard-top-ai-video-models-7458c112]]"
+  - "[[aa-video-i2v-v2-1-leaderboard-top-ai-video-models-a11b5311]]"
   - "[[aa-video-i2v-v1-1-leaderboard-top-ai-video-models-d50415cf]]"
 ---
 
@@ -58,6 +59,12 @@ Seedance 2.5 is now live on fal under `bytedance/seedance-2.5/us`, billed by out
 > Seedance 2.5 is reachable on fal under bytedance/seedance-2.5/us. [[seedance-2-5-us-image-to-video-api-on-fal-f520e761]]
 
 > For 480p, your request will cost roughly $0.2205 per second of generated video, for 720p, you will be charged roughly $0.4730 per second of generated video, and for 1080p, roughly $1.164 per second of generated video. You're charged $0.0214 per 1,000 tokens at both 480p and 720p, with no subscription and no minimum. [[seedance-2-5-us-image-to-video-api-on-fal-f520e761]]
+
+As of the 2026-12-06 Artificial Analysis snapshot, Dreamina Seedance 2.5 is **no longer the measured image-to-video leader** — MAGI-2 now tops AA-Video-I2V v2.1 (silent board Elo 1153) with Seedance 2.5 at #2 (Elo 1127) [[aa-video-i2v-v2-1-leaderboard-top-ai-video-models-a11b5311]]. Seedance 2.0 720p still holds the AA-Video-I2V v1.1 (audio-output) board [[aa-video-i2v-v1-1-leaderboard-top-ai-video-models-d50415cf]]. ByteDance's fal availability and pricing are unchanged.
+
+> MAGI-2 currently leads AA-Video-I2V-Silent v2.1 with an Elo score of 1153. [[aa-video-i2v-v2-1-leaderboard-top-ai-video-models-a11b5311]]
+
+> Dreamina Seedance 2.5 follows on AA-Video-I2V-Silent v2.1 at an Elo score of 1127. [[aa-video-i2v-v2-1-leaderboard-top-ai-video-models-a11b5311]]
 
 ## Disputes
 
