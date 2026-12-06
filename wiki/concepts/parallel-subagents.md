@@ -35,7 +35,8 @@ sources:
   - "[[when-sub-agents-work-in-parallel-the-promises-and-pitfalls-of-dynamic-concurrency-in-long-horizon-coding-tasks-4a00350d]]"
   - "[[verifying-coordination-in-parallel-coding-agents-np-bench-and-a-scheduling-planner-d4e3b3d8]]"
   - "[[release-v2-1-326-anthropics-claude-code-4e2b4f15]]"
-last_updated: 2026-11-23
+  - "[[harnesstax-how-much-does-the-harness-matter-for-coding-agents-ab32577a]]"
+last_updated: 2026-12-06
 last_verified: 2026-09-04
 freshness_window_days: 30
 ---
@@ -159,6 +160,10 @@ Claude Code v2.1.271 (2026-09-14) adds a subagent context-hygiene control, `omit
 **Claude Code v2.1.326 enables Code Mode with agent teams (November 2026).** For the first time, Code Mode (where Claude expresses its tool calls as JavaScript rather than structured tool-call blocks) can be enabled alongside agent teams — sessions that already had Code Mode on will now start in Code Mode when teams are active [[release-v2-1-326-anthropics-claude-code-4e2b4f15]]. This is the first release to compose the two biggest recent harness levers: Code Mode's program-expressed tool sequences and the parallel agent-team orchestration pattern. The combination lets a JavaScript-expressed tool sequence drive a multi-agent session, reducing per-action overhead for long-running parallel work.
 
 > Added support for turning on Code Mode while agent teams are enabled; if you already turned it on, sessions with teams on now start in Code Mode [[release-v2-1-326-anthropics-claude-code-4e2b4f15]]
+
+**HarnessTax: Codex subagents triple cost with no success-rate gain on Terminal-Bench 2.0 (December 2026).** A cross-harness eval of eight models in Claude Code, Codex, and Pi finds that enabling subagents in Codex increases cost 3.0x on Terminal-Bench 2.0 without improving success rate [[harnesstax-how-much-does-the-harness-matter-for-coding-agents-ab32577a]]. This is consistent with the dynamic-concurrency study's finding that fan-out is flat-to-negative on bounded tasks at 1.4-3.3x token cost [[when-sub-agents-work-in-parallel-the-promises-and-pitfalls-of-dynamic-concurrency-in-long-horizon-coding-tasks-4a00350d]]; HarnessTax attributes much of the overhead to the system prompt, tool definitions, and accumulated context the harness re-sends on every model call [[harnesstax-how-much-does-the-harness-matter-for-coding-agents-ab32577a]]. Whether the tax persists on genuinely long-horizon work is tracked as an open question on [[agentic-coding]].
+
+> Enabling subagents in Codex increases the cost by 3.0x on Terminal-Bench 2.0 without improving the success rate. [[harnesstax-how-much-does-the-harness-matter-for-coding-agents-ab32577a]]
 
 ## Disputes
 
