@@ -19,7 +19,7 @@ last_release: unknown
 arena_rank: []
 arena_rank_source: []
 sources: ["[[pan-2-a-general-purpose-interactable-video-world-model-mbzuai-ifm-9676145e]]"]
-last_updated: 2026-11-28
+last_updated: 2026-12-06
 last_verified: 2026-11-28
 freshness_window_days: 30
 ---
@@ -61,5 +61,5 @@ PAN 2 is a general-purpose video world model from MBZUAI's Institute of Foundati
 
 - [[generative-media-models]] — topic index (video and tool roster)
 - [[wan-3]] — current AA-Video-T2V leader
-- [[seedance]] — current AA-Video-I2V leader
+- [[seedance]] — AA-Video-I2V v1.1 (audio-output) leader; #2 on AA-Video-I2V-Silent v2.1 behind MAGI-2 as of 2026-12-06
 - [[minimax-h3]] — current open-weights video leader

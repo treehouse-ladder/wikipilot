@@ -9,8 +9,9 @@ sources:
   - "[[aa-video-t2v-v2-1-leaderboard-top-ai-video-models-050f7208]]"
   - "[[aa-video-i2v-v2-1-leaderboard-top-ai-video-models-7458c112]]"
   - "[[minimax-h3-highspeed-video-generation-5b521e7c]]"
-last_updated: 2026-11-05
-last_verified: 2026-11-05
+  - "[[aa-video-i2v-v2-1-open-weights-leaderboard-top-ai-video-models-f591b69a]]"
+last_updated: 2026-12-06
+last_verified: 2026-12-06
 freshness_window_days: 30
 profile: tool
 modality: video
@@ -28,11 +29,11 @@ status: active
 status_source: "[[minimaxai-minimax-h3-hugging-face-1f0e60fd]]"
 last_release: unknown
 arena_rank:
-  - "Artificial Analysis Image-to-Video v2.1 (audio output, 768p): #4 overall, #1 open-weights, Elo 1129 (2026-10-31)"
+  - "Artificial Analysis Image-to-Video v2.1 (open weights): #1 open-weights, Elo 1135 (2026-12-06)"
   - "Artificial Analysis Image-to-Video v1.1 (768p): #1, Elo 1140 (2026-10-28)"
   - "Artificial Analysis Text-to-Video (AA-Video-T2V v2.1, open weights): #1, Elo 1158 (2026-10-28)"
 arena_rank_source:
-  - "[[aa-video-i2v-v2-1-leaderboard-top-ai-video-models-7458c112]]"
+  - "[[aa-video-i2v-v2-1-open-weights-leaderboard-top-ai-video-models-f591b69a]]"
   - "[[aa-video-i2v-v1-1-leaderboard-top-ai-video-models-d50415cf]]"
   - "[[aa-video-t2v-v2-1-leaderboard-top-ai-video-models-050f7208]]"
 ---
@@ -58,6 +59,10 @@ The Artificial Analysis AA-Video-I2V v1.1 leaderboard (October 2026) shows MiniM
 As of 2026-11-05, Replicate hosts MiniMax H3 at three 768p tiers — H3 Lite $0.04/s, H3 Highspeed $0.06/s, H3 $0.08/s — with H3 Lite and Highspeed 50% off through year-end; a 10-second Highspeed clip costs $0.60 [[minimax-h3-highspeed-video-generation-5b521e7c]]. This is the first concrete per-second host price recorded for H3, complementing the prior AA-measured $34.12/min (768p I2V v1.1). Replicate is now a third access path alongside the vendor API and open weights.
 
 > MiniMax H3 Lite is $0.04 per second, H3 Highspeed is $0.06 per second, and H3 is $0.08 per second, all at 768P. A 10-second Highspeed video costs $0.60. [[minimax-h3-highspeed-video-generation-5b521e7c]]
+
+Re-confirmed as the #1 open-weights image-to-video model on AA-Video-I2V v2.1 — now Elo 1135 (prior AA figure Elo 1129, 2026-10-31), ahead of [[hyperflow-h3-flash]] (Elo 1121) and [[pika-h3-flex]] (Elo 1116) [[aa-video-i2v-v2-1-open-weights-leaderboard-top-ai-video-models-f591b69a]].
+
+> MiniMax H3 (768p) currently leads among open weights models on AA-Video-I2V v2.1 with an Elo score of 1135, followed by Hyperflow H3 (Elo 1121) and Pika H3 Flex (Elo 1116). [[aa-video-i2v-v2-1-open-weights-leaderboard-top-ai-video-models-f591b69a]]
 
 ## Disputes
 

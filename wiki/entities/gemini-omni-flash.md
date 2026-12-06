@@ -68,4 +68,4 @@ _no contradictions or gaps known yet (last reviewed: 2026-12-04)_
 
 - [[generative-media-models]] — parent topic
 - [[video-tools]]
-- [[seedance]] — I2V arena leader
+- [[seedance]] — AA-Video-I2V v1.1 (audio-output) leader; #2 on AA-Video-I2V-Silent v2.1 behind MAGI-2 as of 2026-12-06
