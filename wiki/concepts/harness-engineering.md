@@ -61,7 +61,8 @@ sources:
   - "[[beyond-the-model-demystifying-harness-effects-in-software-engineering-agents-d5e20119]]"
   - "[[release-v2-1-287-anthropics-claude-code-d3204584]]"
   - "[[release-v2-1-288-anthropics-claude-code-da2d811b]]"
-last_updated: 2026-10-24
+  - "[[harnesstax-how-much-does-the-harness-matter-for-coding-agents-ab32577a]]"
+last_updated: 2026-12-06
 last_verified: 2026-09-30
 freshness_window_days: 30
 ---
@@ -247,6 +248,12 @@ The third, "Self-Evolving Agent Harnesses via Gated Semantic Quality-Diversity" 
 **HarnessCompass enforces generalization constraints to address harness-evolution overfitting (2026-08-13).** HarnessCompass addresses three systematic failures in prior automatic harness evolution: (1) overfitting to evolution tasks, (2) reliance exclusively on trajectory-derived signals, and (3) joint optimization of harness components causing cross-component interference [[harnesscompass-guiding-automatic-harness-evolution-toward-generalizable-and-effective-agent-harnesses-fbd31af0]]. The design enforces global constraints restricting evolution edits to task-agnostic harness changes that generalize beyond the evolution set, augments trajectory evidence with proactive first-person agent feedback about harness usage, and decouples component optimization before consolidation. This structurally enforces generalization at the evolution-constraint level rather than measuring it post-hoc, directly engaging the methodological critique that harness evolution is a search procedure over its own training distribution [[rethinking-the-evaluation-of-harness-evolution-for-agents-30f62a6e]].
 
 > Existing methods often overfit to the evolution tasks, rely exclusively on trajectory-derived signals, and optimize harness components jointly, causing interference across components. It enforces global constraints on evolution, restricting modifications to task-agnostic harness changes that generalize beyond the evolution tasks. [[harnesscompass-guiding-automatic-harness-evolution-toward-generalizable-and-effective-agent-harnesses-fbd31af0]]
+
+**HarnessTax: the harness moves cost far more than capability (2026-12-06).** Evaluating eight models in three production harnesses (Claude Code, Codex, Pi) on SWE-bench Lite and Terminal-Bench 2.0 / 4.0 / Science 0.1, HarnessTax finds that for a fixed model the harness has little effect on success rate but a much larger effect on cost — in 36 of 72 comparisons success rates are within 5% while costs differ by up to 5.1x (median 1.33x) [[harnesstax-how-much-does-the-harness-matter-for-coding-agents-ab32577a]]. The minimal four-tool Pi harness is on the cost-success Pareto frontier on every benchmark [[harnesstax-how-much-does-the-harness-matter-for-coding-agents-ab32577a]]. The attribution ties directly to the context-budget instrumentation thread above: much of the extra cost is the system prompt, tool definitions, and accumulated context re-sent on every call, including definitions of tools the model never calls [[harnesstax-how-much-does-the-harness-matter-for-coding-agents-ab32577a]] — exactly the categories Cursor's context explorer breaks out [[cursor-3-7-canvases-design-mode-and-context-explorer-b28194f5]]. On success rate this is evidence on the LLM-primacy side of the Binding Constraint dispute below, though it does not test the long-horizon regime where that dispute suggests the thesis may still hold.
+
+> In 36 of 72 comparisons, success rates are similar, with observed gaps all within 5%, yet costs differ by up to 5.1x (median 1.33x). [[harnesstax-how-much-does-the-harness-matter-for-coding-agents-ab32577a]]
+
+> Much of the extra cost comes from the system prompt, tool definitions, and accumulated context that the harness re-sends with every model call, including definitions of tools the model never calls. [[harnesstax-how-much-does-the-harness-matter-for-coding-agents-ab32577a]]
 
 ## Disputes
 

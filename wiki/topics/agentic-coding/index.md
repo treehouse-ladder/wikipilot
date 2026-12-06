@@ -1,7 +1,7 @@
 ---
 title: Agentic coding tools and harnesses
 kind: topic
-last_updated: 2026-12-03
+last_updated: 2026-12-06
 sources:
   - "[[donating-agent-skills-to-the-agentic-ai-foundation-bdc7b775]]"
   - "[[introducing-gemini-4-neon-fd9bebbf]]"
@@ -436,8 +436,8 @@ sources:
   - "[[release-0-174-0-openai-codex-50a7e58e]]"
   - "[[can-coding-agent-leaderboards-tell-whether-a-harness-advantage-is-model-specific-an-audit-of-terminal-bench-and-swe-bench-665df56d]]"
   - "[[swe-team-bench-benchmarking-coding-agent-teams-over-personal-workspaces-1d06f7db]]"
+  - "[[harnesstax-how-much-does-the-harness-matter-for-coding-agents-ab32577a]]"
 last_verified: 2026-12-03
-last_updated: 2026-12-05
 freshness_window_days: 30
 ---
 
@@ -583,6 +583,22 @@ The agentic-coding category reached visible convergence in mid-2026 and has sinc
 > Restrictions on a shared capability can block legitimate work as well as malicious work, and allowed tools can leave unauthorized operations reachable through other execution paths. [[harnesssecurity-bench-do-security-mechanisms-really-protect-coding-agent-harnesses-22562821]]
 
 ## Recent updates
+
+### Updates 2026-12-06
+
+**Quiet release front; new eval paper 'HarnessTax' quantifies the harness-as-cost (not capability) thesis and the subagent cost premium.** No new stable Claude Code (still v2.1.337) or Codex CLI (still 0.174.0) shipped since 2026-12-05 — only undocumented Codex `0.176.0-alpha` builds — and Cursor published nothing in December. The one in-scope development is a new arXiv eval.
+
+**HarnessTax** evaluates eight models across three production harnesses (Claude Code, Codex, Pi) on four benchmarks (SWE-bench Lite, Terminal-Bench 2.0/4.0, Terminal-Bench Science 0.1), and finds the harness barely moves success rate but strongly moves cost — a "harness tax" [[harnesstax-how-much-does-the-harness-matter-for-coding-agents-ab32577a]]. In 36 of 72 comparisons success rates are within 5% yet costs differ by up to 5.1x (median 1.33x), and Pi — a four-tool harness — sits on the cost-success Pareto frontier on every benchmark [[harnesstax-how-much-does-the-harness-matter-for-coding-agents-ab32577a]]. This sharpens the existing model-vs-harness and 'subagents add cost' threads with a direct causal attribution: much of the tax is the system prompt, tool definitions, and accumulated context re-sent on every call (including tools the model never invokes), and enabling subagents in Codex multiplies cost 3.0x on Terminal-Bench 2.0 with no success-rate gain [[harnesstax-how-much-does-the-harness-matter-for-coding-agents-ab32577a]].
+
+> We evaluate eight models in three production harnesses (Claude Code, Codex, Pi) on four benchmarks: SWE-bench Lite, Terminal-Bench 2.0 and 4.0, and Terminal-Bench Science 0.1. For a fixed model, the harness has little effect on success rate but a much larger effect on cost. [[harnesstax-how-much-does-the-harness-matter-for-coding-agents-ab32577a]]
+
+> In 36 of 72 comparisons, success rates are similar, with observed gaps all within 5%, yet costs differ by up to 5.1x (median 1.33x). [[harnesstax-how-much-does-the-harness-matter-for-coding-agents-ab32577a]]
+
+> Enabling subagents in Codex increases the cost by 3.0x on Terminal-Bench 2.0 without improving the success rate. [[harnesstax-how-much-does-the-harness-matter-for-coding-agents-ab32577a]]
+
+> Much of the extra cost comes from the system prompt, tool definitions, and accumulated context that the harness re-sends with every model call, including definitions of tools the model never calls. [[harnesstax-how-much-does-the-harness-matter-for-coding-agents-ab32577a]]
+
+This is additive evidence to an established thread (harness-as-cost; subagents add cost) rather than a leader or best-practice shift, so the Summary view is left untouched.
 
 ### Updates 2026-12-05
 
@@ -4116,6 +4132,8 @@ lint stays quiet until each page actually exists:
 - [ ] Does Codex 0.174.0's in-terminal cloud chat (`codex --cloud` / `codex resume --cloud`, `--env <ENV_ID>`) [[release-0-174-0-openai-codex-50a7e58e]] run the agent in the same sandbox/permission tier as a local Codex session, and what is the prompt-cache behavior across the per-project remembered environment — does switching `--env` reset the cache the way the wiki's open worktree/cloud-dispatch cache questions suspect?
 - [ ] Does v2.1.337's background-skill execution [[release-v2-1-337-anthropics-claude-code-638751a4]] interact with the v2.1.332 `PreSkillShellCommand` shell-vetting hook [[release-v2-1-332-anthropics-claude-code-d1a8a8c3]] — i.e. is a skill's inline shell still gated once it detaches to the background, and does `background: false` become the de-facto required setting for any skill with an in-conversation approval gate?
 - [ ] Does the harness-audit's certification bar (four submissions within 30 days with matching harness versions) [[can-coding-agent-leaderboards-tell-whether-a-harness-advantage-is-model-specific-an-audit-of-terminal-bench-and-swe-bench-665df56d]] compose with the infrastructure-noise finding [[quantifying-infrastructure-noise-in-agentic-coding-evals-anthropic-engineering-c78d84ac]] — i.e. even a complete time/version-matched square may remain confounded if resource configuration was not pinned across the four cells, so is the proposed 28-run / 20-run remediation sufficient for a genuinely clean comparison?
+- [ ] HarnessTax's subagent-cost-without-gain result [[harnesstax-how-much-does-the-harness-matter-for-coding-agents-ab32577a]] is measured mostly on short/medium-horizon benchmarks (SWE-bench Lite, Terminal-Bench 2.0) — does the 3.0x Codex-subagent tax persist on genuinely long-horizon work where parallel subagents DO pay off, or does the paper's benchmark mix structurally understate the regime where subagents earn their cost?
+- [ ] HarnessTax treats success-rate gaps within 5% as 'similar' and then attributes the entire cost difference to a 'harness tax' [[harnesstax-how-much-does-the-harness-matter-for-coding-agents-ab32577a]] — on a hard benchmark a 5% resolve-rate gap can be the frontier/non-frontier boundary, so is labeling the richer harness's cost a pure 'tax' fair when that harness may be buying the marginal 5% that matters most for high-value tasks?
 
 ## See also
 
