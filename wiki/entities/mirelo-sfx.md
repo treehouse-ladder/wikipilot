@@ -5,7 +5,7 @@ aliases: ["Mirelo SFX 2.0", "SFX2.0", "mirelo-ai/sfx2.0"]
 sources:
   - "[[mirelo-sfx-now-available-on-fal-63330b23]]"
   - "[[mirelo-sfx2-0-video-to-video-api-on-fal-09523d7a]]"
-last_updated: 2026-12-02
+last_updated: 2026-12-06
 last_verified: 2026-12-02
 freshness_window_days: 30
 profile: tool
@@ -44,6 +44,12 @@ Accepted input formats: mp4, mov, webm, m4v, gif. The request can return 1–4 a
 ## Disputes
 
 _no contradictions or gaps known yet (last reviewed: 2026-12-02)_
+
+- [[mirelo-sfx2-0-video-to-video-api-on-fal-09523d7a]] claims the price on fal (fetched 2026-12-02, during the introductory window) is $0.015/s, which this page's `pricing` field records as the introductory rate; [[mirelo-sfx-now-available-on-fal-63330b23]] claims standard pricing of $0.015/s "resumes" on December 14, which implies the introductory rate through December 13 is not $0.015/s. The introductory rate cannot both equal and differ from the standard rate. Neither source states the introductory figure. Status: unresolved (confidence: medium; sweep: 2026-12-06)
+
+  > Price: $0.015/s. Billed per second of generated audio, per sample. [[mirelo-sfx2-0-video-to-video-api-on-fal-09523d7a]]
+
+  > Introductory pricing runs through December 13, 2026, and standard pricing of $0.015 per second resumes December 14. [[mirelo-sfx-now-available-on-fal-63330b23]]
 
 ## Open questions
 

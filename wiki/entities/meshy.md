@@ -19,7 +19,7 @@ sources:
   - "[[meshy-relief-on-fal-ai-7981b7de]]"
   - "[[meshy-edit-edit-your-3d-model-with-words-4aacd3b9]]"
   - "[[meshy-api-deprecations-v2-migration-and-meshy-7-retirement-52d8fc9a]]"
-last_updated: 2026-12-05
+last_updated: 2026-12-06
 last_verified: 2026-12-05
 freshness_window_days: 30
 profile: tool
@@ -118,6 +118,18 @@ On the product side, Meshy 3D Agent Beta (a chat-based, multi-step ideation-to-a
 - [[ai-in-game-dev]] Updates 2026-11-19 claims "Meshy was last_verified 2026-11-07... no `last_verified` bumps this run"; [[meshy]] frontmatter shows last_verified: 2026-11-19. Status: unresolved (confidence: high; sweep: 2026-11-22)
 
 > Roster sweep (tool entities — ai-in-game-dev derived roster). Meshy was last_verified 2026-11-07 (pricing completeness update) and Tripo was last_verified 2026-11-05. No new source from today's run contains updated pricing, commercial_use, status, or arena_rank data for either tool; no `last_verified` bumps this run. [[ai-in-game-dev]]
+
+- [[meshy-7-is-live-higher-fidelity-image-to-3d-generation-with-ultra-mode-f27c1d9b]] is cited on this page (and on [[ai-in-game-dev]]) as the source for quadruped rigging (`animation_type: "quadruped"`), presenting it as shipped with the Meshy 7 launch (released 2026-08-10); [[meshy-api-changelog-1bbdbb3c]] claims quadruped rigging was added to the Rigging API on 2026-11-18. The cited Meshy 7 source page's excerpts also contain no quadruped quote, so the attribution may be wrong. Status: unresolved (confidence: medium; sweep: 2026-12-06)
+
+> Quadruped rigging: sending animation_type "quadruped" rigs a four-legged animal and includes walking and running animations; pricing matches the biped rig. [[meshy-7-is-live-higher-fidelity-image-to-3d-generation-with-ultra-mode-f27c1d9b]] (as quoted on this page; this text does not appear in that source's `## Excerpts`)
+
+> Nov 18, 2026 — Rigging gained quadruped support. Added quadruped rigging to Rigging. [[meshy-api-changelog-1bbdbb3c]]
+
+- [[meshy]] frontmatter claims access is `["web", "api"]` only, with no fal/Replicate endpoint on record (Open questions: "fal / Replicate endpoint ids, if any"); [[meshy-relief-on-fal-ai-7981b7de]] claims a Meshy model (Relief) is served and billed on fal.ai, which means `access` should include `fal` and `model_ids` should carry a `fal:` endpoint id. Status: unresolved (confidence: medium; sweep: 2026-12-06)
+
+> access: ["web", "api"] [[meshy]] (frontmatter)
+
+> Meshy Relief on fal.ai is priced at $0.80 per generation. [[meshy-relief-on-fal-ai-7981b7de]]
 
 ## Open questions
 

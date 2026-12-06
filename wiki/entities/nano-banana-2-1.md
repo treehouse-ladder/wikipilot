@@ -6,7 +6,7 @@ sources:
   - "[[nano-banana-2-1-model-card-google-deepmind-2783cdec]]"
   - "[[nano-banana-2-1-text-to-image-api-on-fal-76f8d675]]"
   - "[[introducing-flux-3-1-image-797f46c0]]"
-last_updated: 2026-12-04
+last_updated: 2026-12-06
 last_verified: 2026-11-10
 freshness_window_days: 30
 profile: tool
@@ -49,6 +49,14 @@ Nano Banana 2.1 is Google DeepMind's image generation + editing model "based on 
 ## Disputes
 
 _no contradictions or gaps known yet (last reviewed: 2026-11-10)_
+
+- Page Summary (attributed to [[nano-banana-2-1-model-card-google-deepmind-2783cdec]]) claims GPT Image 2.5 Sunburst is "the current image leader" above Nano Banana 2.1; [[aa-image-editing-v2-1-leaderboard-top-ai-image-models-9069ca61]] (2026-11-10) claims GPT Image 2.6 Sunburst (max) leads both AA-Image-T2I v2.1 and AA-Image-Editing v2.1 and that GPT Image 2.5 variants now rank below the 2.6 models. The cited model-card source contains no Elo or leader statement. Status: unresolved (confidence: high; sweep: 2026-12-06)
+
+> From page Summary: "below the current image leader GPT Image 2.5 Sunburst"
+
+> GPT Image 2.6 Sunburst (max) currently leads AA-Image-T2I v2.1 with an Elo score of 1259, ahead of GPT Image 2.6 Flare (max) at 1228. [[aa-image-editing-v2-1-leaderboard-top-ai-image-models-9069ca61]]
+
+> On AA-Image-Editing v2.1, GPT Image 2.6 Sunburst (max) leads with an Elo score of 1209, with GPT Image 2.6 Flare (max) following at 1206. GPT Image 2.5 variants now rank below the 2.6 models on both boards. [[aa-image-editing-v2-1-leaderboard-top-ai-image-models-9069ca61]]
 
 ## Open questions
 

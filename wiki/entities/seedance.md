@@ -9,7 +9,7 @@ sources:
   - "[[seedance-2-5-us-image-to-video-api-on-fal-f520e761]]"
   - "[[aa-video-i2v-v2-1-leaderboard-top-ai-video-models-7458c112]]"
   - "[[seedance-2-5-api-mcp-ai-video-generator-48e78313]]"
-last_updated: 2026-12-02
+last_updated: 2026-12-06
 last_verified: 2026-12-02
 freshness_window_days: 30
 profile: tool
@@ -62,6 +62,12 @@ Seedance 2.5 is now live on fal under `bytedance/seedance-2.5/us`, billed by out
 ## Disputes
 
 _no contradictions or gaps known yet (last reviewed: 2026-10-26)_
+
+- Seedance Summary claims the Seedance 2.5 Flash tier is "roughly 60% less than the US tier", attributed to [[seedance-2-5-api-mcp-ai-video-generator-48e78313]]; the rates actually given in [[seedance-2-5-api-mcp-ai-video-generator-48e78313]] (Flash: ~$0.1345/s 480p, ~$0.3024/s 720p, $0.014/1K tokens) against [[seedance-2-5-us-image-to-video-api-on-fal-f520e761]] (US: ~$0.2205/s 480p, ~$0.4730/s 720p, $0.0214/1K tokens) imply Flash is only ~35–39% cheaper (Flash costs ~61–65% of the US price), and neither source states a 60% figure. Status: unresolved (confidence: high; sweep: 2026-12-06)
+
+  > On fal, Seedance 2.5 Flash costs about $0.1345 per second at 480p and $0.3024 per second at 720p, billed at $0.014 per 1,000 tokens. [[seedance-2-5-api-mcp-ai-video-generator-48e78313]]
+
+  > For 480p, your request will cost roughly $0.2205 per second of generated video, for 720p, you will be charged roughly $0.4730 per second of generated video, and for 1080p, roughly $1.164 per second of generated video. You're charged $0.0214 per 1,000 tokens at both 480p and 720p, with no subscription and no minimum. [[seedance-2-5-us-image-to-video-api-on-fal-f520e761]]
 
 ## Open questions
 

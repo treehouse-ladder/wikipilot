@@ -4,7 +4,7 @@ kind: entity
 aliases: ["MAGI-2-preview", "sand-ai/MAGI-2-preview", "MAGI2"]
 sources:
   - "[[magi-2-preview-326020b4]]"
-last_updated: 2026-12-02
+last_updated: 2026-12-06
 last_verified: 2026-12-02
 freshness_window_days: 30
 profile: tool
@@ -41,6 +41,12 @@ MAGI-2-preview is a 114-billion-parameter mixture-of-experts unified audio-video
 ## Disputes
 
 _no contradictions or gaps known yet (last reviewed: 2026-12-02)_
+
+- [[magi-2]] (tool-profile `commercial_use: "Apache-2.0 permits commercial use (2026-12-02)"`, `commercial_use_source: [[magi-2-preview-326020b4]]`) claims MAGI-2 has stated commercial-use terms; [[generative-media-models]] (topic Summary, "Key open caveats") claims MAGI-2 has no stated commercial-use terms for shipping generated assets in a game. The underlying source only states that "the repository" is Apache 2.0. It does not mention commercial use, the weights' license, or rights to generated output, so the entity field may be an inference rather than a stated term. Status: unresolved (confidence: medium; sweep: 2026-12-06)
+
+> The repository is released under the Apache 2.0 license. The weights total roughly 307 GB. [[magi-2-preview-326020b4]]
+
+> From [[generative-media-models]] Summary: "[[magi-2]], [[seed-audio]] and [[mirelo-sfx]] each have **no stated commercial-use terms** for shipping generated assets in a game"
 
 ## Open questions
 

@@ -24,7 +24,7 @@ sources:
   - "[[gemini-omni-flash-1-2-image-to-video-api-on-fal-a2828850]]"
   - "[[gemini-omni-1-2-flash-fast-and-cost-effective-with-longer-clips-485654c1]]"
   - "[[gemini-omni-flash-model-card-a2cadac0]]"
-last_updated: 2026-12-04
+last_updated: 2026-12-06
 last_verified: 2026-12-02
 freshness_window_days: 30
 ---
@@ -52,6 +52,12 @@ The model card (dated 2026-11-05) notes a speech-alteration-on-edit capability t
 ## Disputes
 
 _no contradictions or gaps known yet (last reviewed: 2026-12-04)_
+
+- [[gemini-omni-flash]] frontmatter claims `last_release: 2026-12-02` (no `_source`; the date matches only the fetch date of [[gemini-omni-1-2-flash-15-second-video-and-lower-pricing-485654c1]], which states no release date); [[gemini-omni-flash-model-card-a2cadac0]] claims the Gemini Omni 1.2 Flash model card is dated 2026-11-05 and already lists the Gemini API as a distribution channel, and the topic log of 2026-11-26 recorded a reported Gemini API GA of ~2026-11-05. The 1.2 release cannot be both 2026-11-05 and 2026-12-02. Status: unresolved (confidence: medium; sweep: 2026-12-06)
+
+  > The Gemini Omni 1.2 Flash model card is dated 5 November 2026 and lists the Gemini API as a distribution channel. [[gemini-omni-flash-model-card-a2cadac0]]
+
+  > We're dropping the price by 30%, making it available at $0.07 per second for 720p video. [[gemini-omni-1-2-flash-15-second-video-and-lower-pricing-485654c1]] (no release date stated; fetched 2026-12-02)
 
 ## Open questions
 
