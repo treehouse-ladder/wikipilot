@@ -4,7 +4,7 @@ kind: entity
 aliases: ["Ming Image", "Ming-Image-0.2-Design", "Ming-Image-0.1-Design-Layer"]
 sources:
   - "[[ming-image-0-2-design-9cc617c7]]"
-last_updated: 2026-12-03
+last_updated: 2026-12-06
 last_verified: 2026-12-03
 freshness_window_days: 30
 profile: tool
@@ -45,6 +45,11 @@ The predecessor, Ming-Image-0.1-Design-Layer, introduced a layer decomposition c
 ## Disputes
 
 - Preliminary evaluation results from November 23 are cited by [[ming-image-0-2-design-9cc617c7]] to claim #1 open-weights status on AA-Image-T2I v2.1 (as of Nov 25); the previously-measured open-weights #1 was [[minimax-h3-image]] (Elo 1067). The two board snapshots reflect different dates, but no independent citation confirms the specific Elo score for Ming-Image-0.2-Design. Status: unresolved
+- [[ming-image-0-2-design-9cc617c7]] claims Ming-Image-0.2-Design ranks #1 among open-weight models on the *overall* AA-Image-T2I v2.1 text-to-image leaderboard (vendor-reported, from "preliminary" Nov 23 results), which this page's `arena_rank` records as "#1 on AA-Image-T2I v2.1 **Open Weights**"; [[aa-image-t2i-v2-1-open-weights-leaderboard-top-ai-image-models-cbe6c9ba]] claims [[minimax-h3-image]] tops the open-weights board (Elo 1067), and [[minimax-h3-image]] records H3-Image as absent from the overall board. The two #1 claims may refer to different boards, so neither the board label nor the "superseded H3-Image" leader change is independently confirmed. Status: unresolved (confidence: medium; sweep: 2026-12-06)
+
+> Preliminary evaluation results from November 23 show that Ming ranks first among open-weight models on the overall text-to-image leaderboard. [[ming-image-0-2-design-9cc617c7]]
+
+> MiniMax's H3-Image (Hugging Face) tops the open-weights text-to-image board at Elo 1067, with Alibaba's Qwen-Image-2.1 and Black Forest Labs' FLUX 3 Image Klein following close behind. [[aa-image-t2i-v2-1-open-weights-leaderboard-top-ai-image-models-cbe6c9ba]]
 
 ## Open questions
 
