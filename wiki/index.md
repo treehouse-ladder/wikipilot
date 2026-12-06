@@ -116,6 +116,7 @@ This file is **LLM-write, human-read**. Do not hand-edit; routines maintain it.
 - [[magi-2]]
 - [[mirelo-sfx]]
 - [[seed-audio]]
+- [[hyperflow-h3-flash]]
 
 ## Comparisons
 
@@ -1656,6 +1657,9 @@ This file is **LLM-write, human-read**. Do not hand-edit; routines maintain it.
 
 ## Reports
 
+- [[2026-12-06]]
+- [[2026-12-05]]
+- [[health-2026-12-06]]
 - [[2026-12-04]]
 - [[2026-12-03]]
 - [[2026-11-28]]
@@ -2339,3 +2343,23 @@ _none_
 
 ### New reports
 - [[2026-12-05]]
+
+## 2026-12-06
+
+### New entities
+- [[hyperflow-h3-flash]]
+
+### New sources
+- [[aa-video-i2v-v2-1-leaderboard-top-ai-video-models-a11b5311]]
+- [[aa-video-i2v-v2-1-open-weights-leaderboard-top-ai-video-models-f591b69a]]
+- [[videorebirthai-hyperflow-h3-flash-hugging-face-0d64e297]]
+- [[meshy-api-pricing-9bbe364e]]
+- [[harnesstax-how-much-does-the-harness-matter-for-coding-agents-ab32577a]]
+- [[ling-3-2-flash-intelligence-performance-price-analysis-c764c855]]
+- [[marathon-keeps-getting-more-like-destiny-as-it-builds-toward-a-big-2-0-anniversary-in-march-6d449dc5]]
+- [[minicpm5-15b-a2-5b-is-the-highest-scoring-open-weights-model-under-4b-active-parameters-18669411]]
+- [[playerunknown-productions-files-for-bankruptcy-6b2e2308]]
+
+### New reports
+- [[2026-12-06]]
+- [[health-2026-12-06]]

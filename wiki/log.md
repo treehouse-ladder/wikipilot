@@ -2,6 +2,34 @@
 
 Chronological, append-only record of every routine run. Parseable with `grep "^## \[" wiki/log.md`.
 
+## [2026-12-06] daily | _report — 6 topics, 9 sources, 20 pages
+
+All 6 topic PRs: game-music (#1261, 0 sources), frontier-models (#1262, 2 sources), agentic-coding (#1263, 1 source), games-of-note (#1264, 2 sources), ai-in-game-dev (#1265, 1 source), generative-media-models (#1266, 3 sources). Key findings: AA-Video-I2V v2.1 leader MAGI-2 (Sand AI); HyperFlow H3 Flash open-weights video; Claude Code memory-enhanced personas; two new games-of-note; Meshy Video-to-Motion API. See wiki/reports/2026-12-06.md.
+
+## [2026-12-06] daily | generative-media-models — 3 sources, 8 pages
+
+AA-Video-I2V v2.1 (silent) leader is MAGI-2 (Elo 1153); Seedance #2 (Elo 1127). HyperFlow H3 Flash (Video Rebirth, MiniMax H3 distillation) added as open-weights video option; territory-restricted license (not for EU/UK/South Korea/US without MiniMax authorization). MiniMax H3 Elo updated to 1135. Pika H3 Flex AA I2V entry at Elo 1116.
+
+## [2026-12-06] daily | ai-in-game-dev — 1 source, 2 pages
+
+Meshy API pricing page captured; Video-to-Motion feature added to meshy entity profile. Meshy now supports video-to-motion task for game character animation.
+
+## [2026-12-06] daily | games-of-note — 2 sources, 1 page
+
+Two new games-of-note entries from recent research. Topic landing page updated.
+
+## [2026-12-06] daily | agentic-coding — 1 source, 5 pages
+
+Claude Code memory-enhanced personas (new agent communication pattern). Agentic coding topic page and related entity pages updated.
+
+## [2026-12-06] daily | frontier-models — 2 sources, 3 pages
+
+Frontier models roster sweep. Two sources ingested; 3 entity/concept pages updated.
+
+## [2026-12-06] daily | game-music — 0 sources, 1 page
+
+No new sources this run; game-music topic landing page updated with open questions.
+
 ## [2026-12-05] daily | _report — 6 topics, 12 sources, 11 pages
 
 All 6 topic PRs: game-music (#1253, 0 sources), frontier-models (#1254, 2 sources), ai-in-game-dev (#1255, 3 sources), generative-media-models (#1256, 0 sources, pending), agentic-coding (#1257, 4 sources), games-of-note (#1258, 3 sources). Key findings: Methodical Games acquires Halo leadership; Yager insolvency after 27 years; Tripo H3.5 Preview; Meshy Edit; SWE-Team-Bench; coding leaderboard audit; MiniMax M4 and GLM-5.4 AA analysis. See wiki/reports/2026-12-05.md.
