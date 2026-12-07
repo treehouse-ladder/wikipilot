@@ -2,6 +2,34 @@
 
 Chronological, append-only record of every routine run. Parseable with `grep "^## \[" wiki/log.md`.
 
+## [2026-12-07] daily | _report — 6 topics, 5 sources, 13 pages
+
+All 6 topic PRs: game-music (#1268, 0 sources), agentic-coding (#1269, 0 sources), frontier-models (#1270, 0 sources), ai-in-game-dev (#1271, 0 sources), games-of-note (#1272, 4 sources), generative-media-models (#1273, 1 source). Key findings: Qwen-Audio-3.1-TTS-Plus new TTS #1 on AA Provider Voice (Elo 1353); Unity AI vibecoding tools announced; Game Awards 2026 preview; Twitch CEO departure; Meshy status re-verified. See wiki/reports/2026-12-07.md.
+
+## [2026-12-07] daily | generative-media-models — 1 source, 3 pages
+
+AA TTS Provider Voice leaderboard ingested. New entity Qwen-Audio-3.1-TTS-Plus: voice modality, API access, Elo 1353 on AA provider-voice arena (new #1). 4 open questions filed on pricing, methodology, open-weights status, and audio-tools comparison inclusion.
+
+## [2026-12-07] daily | games-of-note — 4 sources, 5 pages
+
+4 new sources: Unity AI vibecoding tools promise anyone-can-make-a-game tools; Steam Next Fest gap analysis (indie event landscape shifting); Game Awards 2026 preview (confirmed announcements so far); Twitch CEO Dan Clancy shock departure. 1 dispute filed on exclusivity of Game Awards announcements.
+
+## [2026-12-07] daily | ai-in-game-dev — 0 sources, 2 pages
+
+No new sources (3AGameFactory-Motion arXiv blocked by network policy). Meshy entity status re-verified as active; last_verified bumped. 1 open question filed on 3AGameFactory-Motion availability.
+
+## [2026-12-07] daily | frontier-models — 0 sources, 1 page
+
+No new sources today; topic landing page updated with dated entry noting quiet day for frontier-model releases.
+
+## [2026-12-07] daily | agentic-coding — 0 sources, 1 page
+
+No new sources today; topic landing page updated with dated entry.
+
+## [2026-12-07] daily | game-music — 0 sources, 1 page
+
+No new sources today; topic landing page updated with dated entry.
+
 ## [2026-12-06] daily | _report — 6 topics, 9 sources, 20 pages
 
 All 6 topic PRs: game-music (#1261, 0 sources), frontier-models (#1262, 2 sources), agentic-coding (#1263, 1 source), games-of-note (#1264, 2 sources), ai-in-game-dev (#1265, 1 source), generative-media-models (#1266, 3 sources). Key findings: AA-Video-I2V v2.1 leader MAGI-2 (Sand AI); HyperFlow H3 Flash open-weights video; Claude Code memory-enhanced personas; two new games-of-note; Meshy Video-to-Motion API. See wiki/reports/2026-12-06.md.
