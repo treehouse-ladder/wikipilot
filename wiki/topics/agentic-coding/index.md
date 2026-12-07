@@ -1,7 +1,7 @@
 ---
 title: Agentic coding tools and harnesses
 kind: topic
-last_updated: 2026-12-06
+last_updated: 2026-12-07
 sources:
   - "[[donating-agent-skills-to-the-agentic-ai-foundation-bdc7b775]]"
   - "[[introducing-gemini-4-neon-fd9bebbf]]"
@@ -583,6 +583,14 @@ The agentic-coding category reached visible convergence in mid-2026 and has sinc
 > Restrictions on a shared capability can block legitimate work as well as malicious work, and allowed tools can leave unauthorized operations reachable through other execution paths. [[harnesssecurity-bench-do-security-mechanisms-really-protect-coding-agent-harnesses-22562821]]
 
 ## Recent updates
+
+### Updates 2026-12-07
+
+**Dry run — no new in-scope sources.** The daily sweep found nothing new within the ~24h window. The release front stayed quiet: no new stable Claude Code shipped (still v2.1.337) and no new stable Codex CLI shipped (still 0.174.0, only undocumented `0.176.0-alpha` builds); Cursor published nothing new in December; the MCP specification remained at the 2026-07-28 revision; and no new December arXiv coding-agent paper surfaced beyond the leaderboard audit already ingested on 2026-12-05 [[can-coding-agent-leaderboards-tell-whether-a-harness-advantage-is-model-specific-an-audit-of-terminal-bench-and-swe-bench-665df56d]]. No capability-frontier, leader, or best-practice shift, so the Summary view is left untouched.
+
+> A complete four-cell comparison exists for 9 of 17 single-model Terminal-Bench 2.0 top-20 entries and for 8 of 13 on SWE-bench Verified, but none of these entries has a square whose four submissions fall within 30 days and record matching harness versions. [[can-coding-agent-leaderboards-tell-whether-a-harness-advantage-is-model-specific-an-audit-of-terminal-bench-and-swe-bench-665df56d]]
+
+_no contradictions or gaps known yet (last reviewed: 2026-12-07)_
 
 ### Updates 2026-12-06
 
@@ -4134,6 +4142,8 @@ lint stays quiet until each page actually exists:
 - [ ] Does the harness-audit's certification bar (four submissions within 30 days with matching harness versions) [[can-coding-agent-leaderboards-tell-whether-a-harness-advantage-is-model-specific-an-audit-of-terminal-bench-and-swe-bench-665df56d]] compose with the infrastructure-noise finding [[quantifying-infrastructure-noise-in-agentic-coding-evals-anthropic-engineering-c78d84ac]] — i.e. even a complete time/version-matched square may remain confounded if resource configuration was not pinned across the four cells, so is the proposed 28-run / 20-run remediation sufficient for a genuinely clean comparison?
 - [ ] HarnessTax's subagent-cost-without-gain result [[harnesstax-how-much-does-the-harness-matter-for-coding-agents-ab32577a]] is measured mostly on short/medium-horizon benchmarks (SWE-bench Lite, Terminal-Bench 2.0) — does the 3.0x Codex-subagent tax persist on genuinely long-horizon work where parallel subagents DO pay off, or does the paper's benchmark mix structurally understate the regime where subagents earn their cost?
 - [ ] HarnessTax treats success-rate gaps within 5% as 'similar' and then attributes the entire cost difference to a 'harness tax' [[harnesstax-how-much-does-the-harness-matter-for-coding-agents-ab32577a]] — on a hard benchmark a 5% resolve-rate gap can be the frontier/non-frontier boundary, so is labeling the richer harness's cost a pure 'tax' fair when that harness may be buying the marginal 5% that matters most for high-value tasks?
+
+- [ ] 2026-12-07 sweep was dry. Channels checked with no new in-window in-scope result: anthropics/claude-code releases + changelog (newest stable still v2.1.337, no v2.1.338); openai/codex releases (newest stable still 0.174.0, only 0.176.0-alpha builds with no changelog); cursor.com/changelog (nothing new in December); arXiv cs.SE/cs.AI coding-agent + harness + SWE-bench queries (nothing beyond the already-ingested 2612.00693 audit); modelcontextprotocol spec (still 2026-07-28); simonwillison.net and every.to (nothing in the last ~2 weeks). Re-confirm on the next run whether a v2.1.338+ Claude Code or 0.175.0+/stable-0.176.0 Codex release lands with ingestable verbatim notes.
 
 ## See also
 
