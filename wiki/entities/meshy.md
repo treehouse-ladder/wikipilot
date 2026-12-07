@@ -20,8 +20,8 @@ sources:
   - "[[meshy-edit-edit-your-3d-model-with-words-4aacd3b9]]"
   - "[[meshy-api-deprecations-v2-migration-and-meshy-7-retirement-52d8fc9a]]"
   - "[[meshy-api-pricing-9bbe364e]]"
-last_updated: 2026-12-06
-last_verified: 2026-12-06
+last_updated: 2026-12-07
+last_verified: 2026-12-07
 freshness_window_days: 30
 profile: tool
 modality: 3d
