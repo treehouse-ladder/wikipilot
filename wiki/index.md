@@ -2363,3 +2363,18 @@ _none_
 ### New reports
 - [[2026-12-06]]
 - [[health-2026-12-06]]
+
+## 2026-12-07
+
+### New entities
+- [[qwen-audio-3-1-tts-plus]]
+
+### New sources
+- [[unity-promises-ai-vibecoding-tools-that-would-let-anyone-make-a-game-without-even-booting-its-engine-a855335d]]
+- [[february-s-steam-next-fest-is-gone-here-s-what-s-trying-to-fill-the-gap-da5ff70f]]
+- [[here-s-everything-we-know-will-be-at-the-game-awards-this-year-so-far-3b60c7f2]]
+- [[twitch-ceo-dan-clancy-announces-shock-departure-d3812c59]]
+- [[text-to-speech-leaderboard-top-ai-speech-models-provider-voice-1c7bcb6e]]
+
+### New reports
+- [[2026-12-07]]
