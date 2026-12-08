@@ -7,8 +7,9 @@ sources:
   - "[[hunyuan3d-2-0-scaling-diffusion-models-for-high-resolution-textured-3d-assets-generation-05cee78a]]"
   - "[[tencent-hunyuan3d-polygen-a-model-for-art-grade-3d-assets-1d7dc610]]"
   - "[[hunyuan3d-studio-end-to-end-ai-pipeline-for-game-ready-3d-asset-generation-99606a27]]"
-last_updated: 2026-10-24
-last_verified: 2026-10-24
+  - "[[tencent-hy3d-3-6-released-2m-faces-8k-pbr-textures-34eb5a15]]"
+last_updated: 2026-12-08
+last_verified: 2026-12-08
 freshness_window_days: 30
 profile: tool
 modality: 3d
@@ -23,7 +24,7 @@ pricing_source: null
 commercial_use: unknown
 commercial_use_source: null
 status: active
-status_source: "[[tencent-hunyuan3d-polygen-a-model-for-art-grade-3d-assets-1d7dc610]]"
+status_source: "[[tencent-hy3d-3-6-released-2m-faces-8k-pbr-textures-34eb5a15]]"
 last_release: unknown
 arena_rank: []
 arena_rank_source: []
@@ -47,6 +48,12 @@ Hunyuan3D-PolyGen targets "art-grade" output — clean topology, rigging/UV-frie
 
 > At its core, Hunyuan3D Studio integrates a suite of advanced neural modules (such as Part-level 3D Generation, Polygon Generation, Semantic UV, etc.) into a cohesive and user-friendly system
 
+**Hy3D 3.6 (Hunyuan3D 3.6) shipped 2026-11-27** [[tencent-hy3d-3-6-released-2m-faces-8k-pbr-textures-34eb5a15]], raising maximum mesh output to 2M faces (from 1.5M) and texture resolution to 8K with optional PBR maps (from 4K). Accompanying tooling includes PartGen 2.0 (part splitting), PolyGen 2.0 (quad-dominant retopology) and rigging. Available via Tencent Cloud TokenHub API and five-run-a-day web trial; ships as a cloud API, not downloadable weights. In a third-party comparison (Meshy, Nov 2026) it produced the crispest hard-surface edges of three tested tools but had UV fragmentation issues and real 8K detail below Meshy 7.5.
+
+> Hy3D 3.6 is available as a five-run-a-day web trial and through the Tencent Cloud TokenHub API; it ships through Tencent Cloud's TokenHub platform rather than as downloadable weights. [[tencent-hy3d-3-6-released-2m-faces-8k-pbr-textures-34eb5a15]]
+
+> Tencent released Hy3D 3.6 (also called Hunyuan3D 3.6) on November 27, 2026.
+
 ## Disputes
 
 _no contradictions or gaps known yet (last reviewed: 2026-10-24)_
@@ -58,6 +65,7 @@ _no contradictions or gaps known yet (last reviewed: 2026-10-24)_
 - [ ] Hosted access: Tencent Cloud API, fal (`fal-ai/hunyuan3d-v21`?) or Replicate endpoints — none cited yet, so `access` lists open weights only.
 - [ ] Release dates per version (`last_release` is `unknown`).
 - [ ] Third-party arena placement.
+- [ ] The frontmatter `access` / `model_ids` / `last_release` still describe the open-weights 2.x line; Hy3D 3.6 is cloud-API-only via Tencent Cloud TokenHub [[tencent-hy3d-3-6-released-2m-faces-8k-pbr-textures-34eb5a15]]. Should the profile add `api` access, a 3.6 model id and `last_release: 2026-11-27`, or should 3.6 get its own entity?
 
 ## See also
 

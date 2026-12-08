@@ -20,7 +20,8 @@ sources:
   - "[[meshy-edit-edit-your-3d-model-with-words-4aacd3b9]]"
   - "[[meshy-api-deprecations-v2-migration-and-meshy-7-retirement-52d8fc9a]]"
   - "[[meshy-api-pricing-9bbe364e]]"
-last_updated: 2026-12-07
+  - "[[tencent-hy3d-3-6-released-2m-faces-8k-pbr-textures-34eb5a15]]"
+last_updated: 2026-12-08
 last_verified: 2026-12-07
 freshness_window_days: 30
 profile: tool
@@ -109,6 +110,10 @@ On the product side, Meshy 3D Agent Beta (a chat-based, multi-step ideation-to-a
 Meshy expanded beyond mesh generation into motion: a **Video to Motion API** (Dec 2026) takes a single video of a person moving and returns a GLB motion clip of that movement, billed at 5 credits for each second of video (2–60s, rounded to the nearest credit) [[meshy-api-pricing-9bbe364e]]. This is Meshy's first API-accessible video-mocap path, complementing its text/image-to-3D, retexture, rigging and animation endpoints.
 
 > Video to Motion takes a video of a person moving and returns a GLB motion clip of that movement. [[meshy-api-pricing-9bbe364e]]
+
+**Vendor comparison vs Hy3D 3.6 and Tripo H3.5 (Dec 2026).** In Meshy's own write-up of [[hunyuan3d]]'s 3.6 release, Meshy reports that Hy3D 3.6 had the crispest hard-surface panel edges and bevels of the three tools tested, but that its UV layout fragmented into tens of thousands of islands and its real 8K detail fell below Meshy 7.5 [[tencent-hy3d-3-6-released-2m-faces-8k-pbr-textures-34eb5a15]]. This is a vendor-authored comparison, not an independent benchmark.
+
+> In our comparison against Meshy 7.5 and Tripo H3.5, Hy3D 3.6's hard-surface panel edges and bevels were the crispest of the three, but its UV layout broke into tens of thousands of islands and its real 8K detail was below Meshy 7.5. [[tencent-hy3d-3-6-released-2m-faces-8k-pbr-textures-34eb5a15]]
 
 ## Disputes
 
