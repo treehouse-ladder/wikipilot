@@ -1,11 +1,12 @@
 ---
 title: Agentic coding tools and harnesses
 kind: topic
-last_updated: 2026-12-07
+last_updated: 2026-12-08
 sources:
   - "[[donating-agent-skills-to-the-agentic-ai-foundation-bdc7b775]]"
   - "[[introducing-gemini-4-neon-fd9bebbf]]"
   - "[[antigravity-cli-coding-agent-index-score-performance-price-a0d47cb6]]"
+  - "[[release-v2-1-339-anthropics-claude-code-03ca4b74]]"
   - "[[release-v2-1-330-anthropics-claude-code-fdc4cffb]]"
   - "[[external-sandboxes-for-coding-agents-e45fd791]]"
   - "[[expertcrowd-swe-measuring-frontier-coding-agents-on-expert-authored-engineering-tasks-in-unfamiliar-codebases-6d632061]]"
@@ -583,6 +584,12 @@ The agentic-coding category reached visible convergence in mid-2026 and has sinc
 > Restrictions on a shared capability can block legitimate work as well as malicious work, and allowed tools can leave unauthorized operations reachable through other execution paths. [[harnesssecurity-bench-do-security-mechanisms-really-protect-coding-agent-harnesses-22562821]]
 
 ## Recent updates
+
+### Updates 2026-12-08
+
+**Claude Code v2.1.339 ships Remote Control, /background, and /fork in Code Mode.** [[release-v2-1-339-anthropics-claude-code-03ca4b74]] Noteworthy changes: Remote Control, `/background` and `/fork` are now available in Code Mode; auto mode now asks the user in more cases (instead of refusing) when its built-in safety check cannot run, and a deprecation warning is added for sessions that connect directly to Anthropic or through a gateway without the server-side replacement check; subagent launches are improved so Claude is less likely to escalate to a costlier model tier unprompted; worktree lifecycle bugs are fixed (worktrees were being removed despite live work, running workflows, or the session being launched inside them); Haiku 5.5 is added to `/model` on Bedrock, Vertex and Foundry.
+
+> Added Remote Control, /background and /fork to Code Mode. Added a warning that auto mode's built-in safety check is ending, in sessions that connect to Anthropic directly or through a gateway and don't get the server-side check that replaces it. Changed auto mode to ask you in more cases, instead of refusing, when its safety check can't run. Improved subagent launches: Claude is now less likely to pick a costlier model than your session's without being asked. Fixed worktrees being removed although work had just been saved in them, a workflow was running in them, or the session was launched in them. Added Haiku 5.5 to /model on Bedrock, Vertex and Foundry. [[release-v2-1-339-anthropics-claude-code-03ca4b74]]
 
 ### Updates 2026-12-07
 
