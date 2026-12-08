@@ -117,6 +117,9 @@ This file is **LLM-write, human-read**. Do not hand-edit; routines maintain it.
 - [[mirelo-sfx]]
 - [[seed-audio]]
 - [[hyperflow-h3-flash]]
+- [[happywan]]
+- [[ltx-2-3]]
+- [[minimax-h3-max]]
 
 ## Comparisons
 
@@ -1654,9 +1657,19 @@ This file is **LLM-write, human-read**. Do not hand-edit; routines maintain it.
 - [[grand-theft-auto-vi-the-album-debuts-at-number-one-on-the-billboard-top-200-the-first-video-game-soundtrack-to-ever-do-so-0e6fa2f8]]
 - [[gta-generative-tower-of-agents-for-scalable-holonic-scene-generation-8382dacf]]
 - [[sceneagent-a-multi-agent-framework-for-portable-game-scene-generation-cfe97e53]]
+- [[ex-blizzard-veteran-s-isometric-battle-royale-game-will-shut-down-just-35-days-after-launch-53ecac70]]
+- [[rayman-cheat-code-reveals-dev-easter-egg-slamming-ai-e9e2d834]]
+- [[joint-statement-from-anthropic-and-openai-on-recent-advances-in-cryptography-4dc1b7a8]]
+- [[discovering-cryptographic-weaknesses-with-claude-5f83f534]]
+- [[release-v2-1-339-anthropics-claude-code-03ca4b74]]
+- [[tencent-hy3d-3-6-released-2m-faces-8k-pbr-textures-34eb5a15]]
+- [[happywan-ai-video-generator-by-alibaba-5bb81ab0]]
+- [[ltx-2-3-open-source-video-generation-by-lightricks-11c20d31]]
+- [[minimax-h3-max-ai-video-generator-ranked-1-post-trained-by-fal-9ff754c7]]
 
 ## Reports
 
+- [[2026-12-08]]
 - [[2026-12-06]]
 - [[2026-12-05]]
 - [[health-2026-12-06]]

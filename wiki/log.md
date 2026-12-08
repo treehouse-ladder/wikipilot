@@ -2,6 +2,30 @@
 
 Chronological, append-only record of every routine run. Parseable with `grep "^## \[" wiki/log.md`.
 
+## [2026-12-08] daily | generative-media-models — 3 sources, 7 pages
+
+New video generation models: HappyWan (Wan 4.0, Alibaba, 45s), LTX-2.3 (Lightricks, Apache-2.0), MiniMax H3 Max (fal post-trained, AA I2V+audio #1 Elo 1201). Dispute filed: H3 Max vs Seedance 2.0 on AA I2V audio board. PRs: #1282.
+
+## [2026-12-08] daily | ai-in-game-dev — 1 source, 3 pages
+
+Tencent Hy3D 3.6 released: 2M-face meshes, 8K PBR textures, cloud-API-only. Entities updated: hunyuan3d.md, meshy.md. PR: #1281.
+
+## [2026-12-08] daily | agentic-coding — 1 source, 1 page
+
+Claude Code v2.1.339: Remote Control, /background, /fork in Code Mode; auto mode asks instead of refusing; Haiku 5.5 on Bedrock/Vertex/Foundry. PR: #1280.
+
+## [2026-12-08] daily | frontier-models — 2 sources, 2 pages
+
+Anthropic+OpenAI joint cryptography research: HAWK attack improved in ~60h, AES meet-in-the-middle 200-800x faster on reduced rounds. claude-mythos.md updated with cryptanalysis capability. PR: #1279.
+
+## [2026-12-08] daily | games-of-note — 2 sources, 3 pages
+
+Bonfire Studios' Arkheron shutdown 35 days after launch; Rayman Remaster anti-AI easter egg discovered (cheat code triggers dev message). PR: #1278.
+
+## [2026-12-08] daily | game-music — 0 sources, 1 page
+
+Quiet run, no new sources. Topic log entry added. PR: #1277.
+
 ## [2026-12-07] daily | _report — 6 topics, 5 sources, 13 pages
 
 All 6 topic PRs: game-music (#1268, 0 sources), agentic-coding (#1269, 0 sources), frontier-models (#1270, 0 sources), ai-in-game-dev (#1271, 0 sources), games-of-note (#1272, 4 sources), generative-media-models (#1273, 1 source). Key findings: Qwen-Audio-3.1-TTS-Plus new TTS #1 on AA Provider Voice (Elo 1353); Unity AI vibecoding tools announced; Game Awards 2026 preview; Twitch CEO departure; Meshy status re-verified. See wiki/reports/2026-12-07.md.
