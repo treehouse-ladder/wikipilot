@@ -10,7 +10,7 @@ sources:
   - "[[aa-video-i2v-v2-1-leaderboard-top-ai-video-models-7458c112]]"
   - "[[seedance-2-5-api-mcp-ai-video-generator-48e78313]]"
   - "[[aa-video-i2v-v2-1-leaderboard-top-ai-video-models-a11b5311]]"
-last_updated: 2026-12-06
+last_updated: 2026-12-08
 last_verified: 2026-12-06
 freshness_window_days: 30
 profile: tool
@@ -76,6 +76,8 @@ _no contradictions or gaps known yet (last reviewed: 2026-10-26)_
 
   > For 480p, your request will cost roughly $0.2205 per second of generated video, for 720p, you will be charged roughly $0.4730 per second of generated video, and for 1080p, roughly $1.164 per second of generated video. You're charged $0.0214 per 1,000 tokens at both 480p and 720p, with no subscription and no minimum. [[seedance-2-5-us-image-to-video-api-on-fal-f520e761]]
 
+- [[minimax-h3-max-ai-video-generator-ranked-1-post-trained-by-fal-9ff754c7]] (fal, 2026-12-08) claims [[minimax-h3-max]] is #1 on Artificial Analysis' image-to-video leaderboard with audio (Elo 1,201); [[aa-video-i2v-v1-1-leaderboard-top-ai-video-models-d50415cf]] (2026-10-26) claims Seedance 2.0 720p leads the AA image-to-video audio-output board (Elo 1197), as recorded in this entity's `arena_rank`. Status: unresolved
+
 ## Open questions
 
 - [ ] Commercial-use terms — no ingested source states whether output may ship in a commercial game.
@@ -85,3 +87,4 @@ _no contradictions or gaps known yet (last reviewed: 2026-10-26)_
 ## See also
 
 - [[generative-media-models]]
+- [[minimax-h3-max]]
