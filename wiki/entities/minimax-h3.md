@@ -10,7 +10,8 @@ sources:
   - "[[aa-video-i2v-v2-1-leaderboard-top-ai-video-models-7458c112]]"
   - "[[minimax-h3-highspeed-video-generation-5b521e7c]]"
   - "[[aa-video-i2v-v2-1-open-weights-leaderboard-top-ai-video-models-f591b69a]]"
-last_updated: 2026-12-06
+  - "[[minimax-h3-max-ai-video-generator-ranked-1-post-trained-by-fal-9ff754c7]]"
+last_updated: 2026-12-08
 last_verified: 2026-12-06
 freshness_window_days: 30
 profile: tool
@@ -64,6 +65,10 @@ Re-confirmed as the #1 open-weights image-to-video model on AA-Video-I2V v2.1 â€
 
 > MiniMax H3 (768p) currently leads among open weights models on AA-Video-I2V v2.1 with an Elo score of 1135, followed by Hyperflow H3 (Elo 1121) and Pika H3 Flex (Elo 1116). [[aa-video-i2v-v2-1-open-weights-leaderboard-top-ai-video-models-f591b69a]]
 
+fal now offers a post-trained derivative, [[minimax-h3-max]] (MiniMax H3 Max), with text-to-video and image-to-video at 480p/768p/1080p and natively synchronized audio, which fal reports as #1 on Artificial Analysis' image-to-video-with-audio board [[minimax-h3-max-ai-video-generator-ranked-1-post-trained-by-fal-9ff754c7]].
+
+> MiniMax H3 Max is fal's post-trained version of MiniMax H3, offering text-to-video and image-to-video at 480p, 768p, or 1080p, 5 to 15 seconds, with natively synchronized audio. [[minimax-h3-max-ai-video-generator-ranked-1-post-trained-by-fal-9ff754c7]]
+
 ## Disputes
 
 - [[minimax-releases-minimax-h3-an-omni-modal-video-model-that-generates-15-second-2k-clips-with-native-stereo-audio-53db5121]] claims open weights were "promised, not shipped" and the API was the only access path; [[minimaxai-minimax-h3-hugging-face-1f0e60fd]] claims the 288 GB weights are published on Hugging Face. Status: resolved-toward-B â€” the HF card is the later snapshot (2026-08-03 vs 2026-08-01), so `access` lists both `api` and `open-weights`.
@@ -94,3 +99,4 @@ Re-confirmed as the #1 open-weights image-to-video model on AA-Video-I2V v2.1 â€
 - [[frontier-models]]
 - [[minimax-m3]]
 - [[pika-h3-flex]]
+- [[minimax-h3-max]]

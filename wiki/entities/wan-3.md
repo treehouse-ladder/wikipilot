@@ -8,7 +8,7 @@ tasks: ["text-to-video", "image-to-video", "video-editing"]
 vendor: "Alibaba"
 model_ids: ["fal:alibaba/wan-3.0", "fal:alibaba/wan-3.0-prime"]
 access: ["api", "fal"]
-open_weights_license: unknown
+open_weights_license: "n/a"
 hardware_floor: unknown
 pricing: "fal: $0.05/s (480p), $0.10/s (720p), $0.20/s (1080p); Wan 3.0 Prime $0.068/$0.14/$0.28 per s (2026-10-28)"
 pricing_source: "[[wan-3-0-text-to-video-api-on-fal-581fd1f9]]"
@@ -19,8 +19,8 @@ status_source: "[[wan-3-0-text-to-video-api-on-fal-581fd1f9]]"
 last_release: unknown
 arena_rank: ["Artificial Analysis Text-to-Video (AA-Video-T2V v2.1, with audio): #1, Elo 1174 (2026-10-28)", "Artificial Analysis Video Editing (AA-Video-Editing v1.1): #1, Elo 1198 (2026-10-28)"]
 arena_rank_source: ["[[aa-video-t2v-v2-1-leaderboard-top-ai-video-models-050f7208]]", "[[aa-video-editing-v1-1-leaderboard-top-ai-video-models-1743cee9]]"]
-sources: ["[[wan-3-0-text-to-video-api-on-fal-581fd1f9]]", "[[aa-video-t2v-v2-1-leaderboard-top-ai-video-models-050f7208]]", "[[aa-video-editing-v1-1-leaderboard-top-ai-video-models-1743cee9]]"]
-last_updated: 2026-10-28
+sources: ["[[wan-3-0-text-to-video-api-on-fal-581fd1f9]]", "[[aa-video-t2v-v2-1-leaderboard-top-ai-video-models-050f7208]]", "[[aa-video-editing-v1-1-leaderboard-top-ai-video-models-1743cee9]]", "[[happywan-ai-video-generator-by-alibaba-5bb81ab0]]"]
+last_updated: 2026-12-08
 last_verified: 2026-10-28
 freshness_window_days: 30
 ---
@@ -37,6 +37,10 @@ Wan 3.0 is Alibaba's text-to-video / image-to-video model, reachable on fal via 
 
 > Wan 3.0 leads AA-Video-Editing v1.1 at Elo 1198, ahead of Dreamina Seedance 2.5 at 1155 and Hyperflow H3 at 1153. [[aa-video-editing-v1-1-leaderboard-top-ai-video-models-1743cee9]]
 
+Wan 3.0 is not an open-weights release: Alibaba's published Wan open weights stop at Wan 2.2 (Apache 2.0), and the releases since then are commercial API models [[happywan-ai-video-generator-by-alibaba-5bb81ab0]]. Its successor [[happywan]] (Wan 4.0) launched on fal on 2026-12-08 with 45-second single-pass generation; HappyWan Prime's per-second rates ($0.068/$0.14/$0.28) match Wan 3.0 Prime's.
+
+> Alibaba's published Wan open weights currently stop at Wan 2.2 under Apache 2.0; the releases since then have been commercial API models. [[happywan-ai-video-generator-by-alibaba-5bb81ab0]]
+
 ## Disputes
 
 _none yet_
@@ -49,6 +53,7 @@ _none yet_
 ## See also
 
 - [[generative-media-models]]
+- [[happywan]]
 - [[video-tools]]
 - [[minimax-h3]]
 - [[seedance]]
