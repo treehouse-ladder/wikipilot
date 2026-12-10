@@ -1,7 +1,7 @@
 ---
 title: Agentic coding tools and harnesses
 kind: topic
-last_updated: 2026-12-08
+last_updated: 2026-12-10
 sources:
   - "[[donating-agent-skills-to-the-agentic-ai-foundation-bdc7b775]]"
   - "[[introducing-gemini-4-neon-fd9bebbf]]"
@@ -438,6 +438,13 @@ sources:
   - "[[can-coding-agent-leaderboards-tell-whether-a-harness-advantage-is-model-specific-an-audit-of-terminal-bench-and-swe-bench-665df56d]]"
   - "[[swe-team-bench-benchmarking-coding-agent-teams-over-personal-workspaces-1d06f7db]]"
   - "[[harnesstax-how-much-does-the-harness-matter-for-coding-agents-ab32577a]]"
+  - "[[release-v2-1-340-anthropics-claude-code-f1ebec7d]]"
+  - "[[release-0-175-0-openai-codex-ef941f27]]"
+  - "[[multiplayer-agents-everywhere-you-work-cursor-e905cdda]]"
+  - "[[from-attack-surface-to-defense-architecture-compositional-security-for-agentic-coding-harnesses-cb3f1b9a]]"
+  - "[[spec2repo-benchmarking-coding-agents-on-software-generation-from-behavioral-specifications-f2a99213]]"
+  - "[[mergeready-bench-evaluating-and-improving-coding-agents-beyond-test-passing-d67247f8]]"
+  - "[[evaluating-code-slop-in-long-horizon-coding-agents-5a8c01c6]]"
 last_verified: 2026-12-03
 freshness_window_days: 30
 ---
@@ -584,6 +591,36 @@ The agentic-coding category reached visible convergence in mid-2026 and has sinc
 > Restrictions on a shared capability can block legitimate work as well as malicious work, and allowed tools can leave unauthorized operations reachable through other execution paths. [[harnesssecurity-bench-do-security-mechanisms-really-protect-coding-agent-harnesses-22562821]]
 
 ## Recent updates
+
+### Updates 2026-12-10
+
+**Claude Code v2.1.340 adds managed effort-level lock and Google sign-in for Vertex AI.** [[release-v2-1-340-anthropics-claude-code-f1ebec7d]] Org admins can now lock `effortLevel` via managed settings so users cannot override it client-side; Google sign-in is added for Vertex AI without requiring a separate GCP credential flow; Accept edits mode now asks for confirmation before `mv` operations.
+
+> Added an effortLevel setting for managed instances. Added Google sign-in for Vertex AI. Accept edits mode now asks before mv. [[release-v2-1-340-anthropics-claude-code-f1ebec7d]]
+
+**Codex 0.175.0 ships `codex exec --cloud` for scripted cloud delegation.** [[release-0-175-0-openai-codex-ef941f27]] `codex exec --cloud` lets a CI script or non-interactive shell delegate a task to a Codex cloud agent; streaming JSON results replaces the prior polling model; several legacy commands removed.
+
+> Added codex exec --cloud, stream JSON results, removed legacy commands. [[release-0-175-0-openai-codex-ef941f27]]
+
+**Cursor multiplayer agents become team service accounts.** [[multiplayer-agents-everywhere-you-work-cursor-e905cdda]] Cursor agents can now be invited as full team members in Slack, Teams, Linear, GitHub, and Jira and act as persistent service accounts. Per the announcement, multiplayer agents no longer load personal secrets — the agent context is team-scoped from the outset.
+
+> Agents in multiplayer mode no longer load personal secrets; they act as a team service account across Slack, Teams, Linear, GitHub, and Jira. [[multiplayer-agents-everywhere-you-work-cursor-e905cdda]]
+
+**ActiveSecHarness proposes capability-token + info-flow lattice architecture for secure agentic harnesses.** [[from-attack-surface-to-defense-architecture-compositional-security-for-agentic-coding-harnesses-cb3f1b9a]] The paper introduces a compositional model: capability tokens (fine-grained runtime permissions), information-flow lattice (tracks secret taint through tool outputs), and OS-level guards per sub-agent. Its core principle: "intelligence may propose actions, but it must never define its own authority."
+
+> Intelligence may propose actions, but it must never define its own authority. The key insight is that authorization must flow from policy, not from model judgment. [[from-attack-surface-to-defense-architecture-compositional-security-for-agentic-coding-harnesses-cb3f1b9a]]
+
+**Spec2Repo benchmark: best model achieves 73.2% capability but only 8.7% full-task completion.** [[spec2repo-benchmarking-coding-agents-on-software-generation-from-behavioral-specifications-f2a99213]] 150 behavioral-specification-to-repository tasks across 5 languages. The 8.7% full-task rate vs 73.2% partial-capability score reveals a sharp implementation-integration cliff: individual feature capabilities do not compose into full deliverables reliably.
+
+> The best performing model achieves 73.2% on capabilities but only 8.7% on full tasks, revealing a sharp gap between partial and complete task completion. [[spec2repo-benchmarking-coding-agents-on-software-generation-from-behavioral-specifications-f2a99213]]
+
+**MergeReady-Bench: only 43% of test-passing agent outputs are actually merge-ready.** [[mergeready-bench-evaluating-and-improving-coding-agents-beyond-test-passing-d67247f8]] Among 400 test-passing attempts (out of 900 total), only 172 (43%) are merge-ready under the full criteria: "merge-ready = solved + passes all checks + reviewer has no requests." The benchmark evaluates correctness, cleanliness, and reviewer-satisfiability as separate axes.
+
+> merge-ready = solved + passes all checks + reviewer has no requests. 172 of 400 test-passing attempts (43%) are merge-ready. [[mergeready-bench-evaluating-and-improving-coding-agents-beyond-test-passing-d67247f8]]
+
+**Code Slop study: functional utility 70-76% regardless of policy; code volume varies -14.3 to -79.3%.** [[evaluating-code-slop-in-long-horizon-coding-agents-5a8c01c6]] Across five agent policies on long-horizon coding tasks, aggregate functional utility clusters within a narrow 70-76% band despite code-volume δ ranging from -14.3% to -79.3%. This dissociation challenges the notion that leaner/denser agent output is always higher quality.
+
+> Functional utility remains within a narrow band (70–76%) across policies despite wide code-volume variation (δ ranging from −14.3 to −79.3%), suggesting functional utility is policy-invariant while structural quality is not. [[evaluating-code-slop-in-long-horizon-coding-agents-5a8c01c6]]
 
 ### Updates 2026-12-08
 
@@ -3759,6 +3796,9 @@ lint stays quiet until each page actually exists:
 - [[release-v2-1-321-anthropics-claude-code-ace31f3b]] ships yet another batch of permission/sandbox-bypass fixes — a read-only Bash command running outside the sandbox with no prompt, permission checks judging a file write from the wrong folder, deny/protected-file prompts not covering a `cp`/`mv` destination, and MCP OAuth refresh-token secrets sent to another host on redirect; [[auto-mode-is-now-the-default-in-claude-code-for-pro-max-and-team-plans-756be989]] offers the 0/720 Trajectory Labs indirect-prompt-injection result as evidence that shipping auto mode as the default is safe. These are implementation-level holes the frozen static-scenario eval did not surface, extending the same pattern already filed for the v2.1.319 sed/Bash bypasses and reinforcing the adaptive-attacker gap rather than closing it. Status: unresolved
 - [[can-coding-agent-leaderboards-tell-whether-a-harness-advantage-is-model-specific-an-audit-of-terminal-bench-and-swe-bench-665df56d]] finds that neither Terminal-Bench 2.0 nor SWE-bench Verified public records can certify, for any top-20 entry, whether a harness advantage is model-specific (the required two-model x two-harness difference-of-differences square is absent); [[what-does-multi-harness-rl-learn-credit-assignment-and-portability-in-coding-agents-c6c7d0db]] reports the harness moves solve rate 4.3x vs 1.16x for the training recipe and [[harness-or-model-isolating-the-harness-effect-in-agentic-coding-with-a-contamination-controlled-private-suite-dfa08e5e]] finds no reliable harness advantage (plus or minus 1.25pp) — both drawing directional model-vs-harness conclusions the audit argues the public leaderboards structurally cannot support. Status: unresolved — escalates the existing leaderboard-indeterminacy dispute from 'cannot order top entries' to 'cannot even attribute a harness advantage to model vs harness'.
 - [[swe-team-bench-benchmarking-coding-agent-teams-over-personal-workspaces-1d06f7db]] reports the strongest frontier agent team resolves only 35.2% of distributed-ownership team scenarios and that 63-81% of workflow-complete runs ship a patch the official harness does not resolve; [[swe-bench-verified-overview-and-bash-only-methodology-52afb0a4]] presents single-agent, single-owner test-patch resolution as the human-filtered gold standard for coding-agent capability. Status: unresolved — same overestimation direction as FeatureBench/SWE-EVO/SWE-Bench-Mobile but on a distributed-ownership/private-evidence team axis single-agent leaderboards structurally cannot observe.
+- [[multiplayer-agents-everywhere-you-work-cursor-e905cdda]] states multiplayer agents no longer load personal secrets and act as team-scoped service accounts — but earlier sources on Cursor agents operated in personal-context mode where agents could access the user's own files and secrets. Status: unresolved — it is unclear whether existing personal-context agent sessions are automatically migrated to service-account scope or only new invitations.
+- [[mergeready-bench-evaluating-and-improving-coding-agents-beyond-test-passing-d67247f8]] finds only 43% of test-passing agent outputs are merge-ready (172/400) across all harnesses and models in the benchmark; [[announcing-frontiercode-on-artificial-analysis-can-ai-models-write-code-maintainers-would-merge-1772bb3e]] reports Claude Opus 5.5 leads FrontierCode 2.0 at 52% score on a similarly-framed merge-readiness benchmark. The two figures are not directly comparable (different task distributions, harnesses, and "merge-ready" operationalizations), so neither validates nor refutes the other. Status: unresolved.
+- [[evaluating-code-slop-in-long-horizon-coding-agents-5a8c01c6]] finds aggregate functional utility "within a narrow band" (70-76%) across policies despite wide code-volume variation, implying policy choice has little effect on utility in long-horizon tasks; [[swe-evo-benchmarking-coding-agents-in-long-horizon-software-evolution-scenarios-21a62ebd]] reports ~25% task completion on long-horizon software evolution, suggesting the utility band itself may be narrow because current agents simply fail on the hardest long-horizon tasks regardless of policy. The two disagree on how narrow the utility band is across genuinely difficult long-horizon tasks. Status: unresolved.
 
 ## Open questions
 
@@ -4151,6 +4191,11 @@ lint stays quiet until each page actually exists:
 - [ ] HarnessTax treats success-rate gaps within 5% as 'similar' and then attributes the entire cost difference to a 'harness tax' [[harnesstax-how-much-does-the-harness-matter-for-coding-agents-ab32577a]] — on a hard benchmark a 5% resolve-rate gap can be the frontier/non-frontier boundary, so is labeling the richer harness's cost a pure 'tax' fair when that harness may be buying the marginal 5% that matters most for high-value tasks?
 
 - [ ] 2026-12-07 sweep was dry. Channels checked with no new in-window in-scope result: anthropics/claude-code releases + changelog (newest stable still v2.1.337, no v2.1.338); openai/codex releases (newest stable still 0.174.0, only 0.176.0-alpha builds with no changelog); cursor.com/changelog (nothing new in December); arXiv cs.SE/cs.AI coding-agent + harness + SWE-bench queries (nothing beyond the already-ingested 2612.00693 audit); modelcontextprotocol spec (still 2026-07-28); simonwillison.net and every.to (nothing in the last ~2 weeks). Re-confirm on the next run whether a v2.1.338+ Claude Code or 0.175.0+/stable-0.176.0 Codex release lands with ingestable verbatim notes.
+- [ ] Does Claude Code v2.1.340's lockedEffortLevel managed setting prevent users from overriding effort level client-side (UI toggle, CLAUDE_CODE_EFFORT env var), or only gate the enterprise admin console so a local override can still take effect? [[release-v2-1-340-anthropics-claude-code-f1ebec7d]]
+- [ ] Does Codex 0.175.0's `codex exec --cloud` support parallel/branching subagent patterns, or single-threaded task execution only — and what is the per-cloud-task cost model relative to `codex --cloud` interactive sessions? [[release-0-175-0-openai-codex-ef941f27]]
+- [ ] When a Cursor multiplayer agent session converts mid-flight from personal context to team service account scope, does in-progress context (personal files, cached secrets) flush automatically, or is there a window where personal-context state is accessible to a newly-team-scoped agent? [[multiplayer-agents-everywhere-you-work-cursor-e905cdda]]
+- [ ] What harness + model combination achieved the best 172/400 (43%) merge-ready result in MergeReady-Bench, and does its "code-review judge" use the same maintainer-merge quality criteria as FrontierCode 2.0 at a methodology level? [[mergeready-bench-evaluating-and-improving-coding-agents-beyond-test-passing-d67247f8]]
+- [ ] What model achieved Spec2Repo's best 73.2% capability / 8.7% full-task rate, and how does the per-task completion rate relate to SWE-bench's issue-resolution rate on comparable tasks — are the two benchmarks measuring the same implementation-integration cliff from different angles? [[spec2repo-benchmarking-coding-agents-on-software-generation-from-behavioral-specifications-f2a99213]]
 
 ## See also
 
