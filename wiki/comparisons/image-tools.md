@@ -13,7 +13,7 @@ comparison_of:
 - recraft
 freshness_window_days: 30
 kind: comparison
-last_updated: 2026-12-08
+last_updated: 2026-12-10
 last_verified: 2026-10-25
 sources: []
 title: Image generation tools
