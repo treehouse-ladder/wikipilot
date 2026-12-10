@@ -120,6 +120,7 @@ This file is **LLM-write, human-read**. Do not hand-edit; routines maintain it.
 - [[happywan]]
 - [[ltx-2-3]]
 - [[minimax-h3-max]]
+- [[nano-banana-3]]
 
 ## Comparisons
 
@@ -2391,3 +2392,26 @@ _none_
 
 ### New reports
 - [[2026-12-07]]
+
+## 2026-12-10
+
+### New entities
+- [[nano-banana-3]]
+
+### New sources
+- [[release-v2-1-340-anthropics-claude-code-f1ebec7d]]
+- [[release-0-175-0-openai-codex-ef941f27]]
+- [[multiplayer-agents-everywhere-you-work-cursor-e905cdda]]
+- [[from-attack-surface-to-defense-architecture-compositional-security-for-agentic-coding-harnesses-cb3f1b9a]]
+- [[spec2repo-benchmarking-coding-agents-on-software-generation-from-behavioral-specifications-f2a99213]]
+- [[mergeready-bench-evaluating-and-improving-coding-agents-beyond-test-passing-d67247f8]]
+- [[evaluating-code-slop-in-long-horizon-coding-agents-5a8c01c6]]
+- [[meta-s-muse-ember-1-1-scores-41-on-the-intelligence-index-up-5-points-at-about-1-75x-lower-cost-per-task-71b8f03f]]
+- [[nanbeige4-3-3b-is-the-highest-scoring-open-weights-model-under-20b-total-parameters-5e08b3cc]]
+- [[solar-mini-4-5-intelligence-performance-price-analysis-8c4f8020]]
+- [[nano-banana-3-brings-precise-creative-control-to-your-images-7bf182a7]]
+- [[nano-banana-3-text-to-image-api-on-fal-e2f3f393]]
+- [[changelog-fal-creative-infrastructure-for-generative-media-3d24766f]]
+
+### New reports
+- [[2026-12-10]]

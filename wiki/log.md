@@ -2,6 +2,34 @@
 
 Chronological, append-only record of every routine run. Parseable with `grep "^## \[" wiki/log.md`.
 
+## [2026-12-10] daily | 6 topics — 13 sources, 8 pages
+
+6 topics processed: game-music (0 sources), frontier-models (3 sources), ai-in-game-dev (0 sources), agentic-coding (7 sources), generative-media-models (3 sources), games-of-note (0 sources). PRs: #1286, #1287, #1288, #1289, #1290, #1291.
+
+## [2026-12-10] daily | games-of-note — 0 sources, 1 page
+
+Quiet research day — Game Awards 2026 ceremony tonight (Dec 10); GTA 6 leads 8 nominations. No new sources ingested; open question filed to revisit after tomorrow's coverage.
+
+## [2026-12-10] daily | generative-media-models — 3 sources, 3 pages
+
+Nano Banana 3 (Google DeepMind) launched with separable layers, 8K upscaling, SynthID, commercial use allowed, fal API at $35.294/M image output tokens. fal deprecation wave: GLM Image (Dec 10), Mirelo SFX v1.5/v1.6 (Dec 15 → SFX 2.0), Decart/Lucy (Dec 27), V7 Text-to-3D (Dec 31). New entity: nano-banana-3.
+
+## [2026-12-10] daily | agentic-coding — 7 sources, 1 page
+
+Benchmarks: MergeReady-Bench (43% merge-ready on 400 tasks), Spec2Repo (8.7% full-task completion). Code-slop study: agents maintain 70–76% functional utility but code-volume delta varies -14.3% to -79.3%. Claude Code v2.1.340, Codex 0.175.0, Cursor multiplayer agents, ActiveSecHarness security framework.
+
+## [2026-12-10] daily | ai-in-game-dev — 0 sources, 1 page
+
+Quiet research day — no qualifying sources found. Roster sweep confirmed all tool tracked fields unchanged.
+
+## [2026-12-10] daily | frontier-models — 3 sources, 1 page
+
+Muse Ember 1.1 (Meta): AA Intelligence Index 41 (+5), ~1.75x lower cost per task. Nanbeige4.3-3B: AA Index 15, Apache-2.0, highest-scoring open-weights model under 20B params. Solar Mini 4.5: AA Index 24 at $0.10/$0.40/Mtoken.
+
+## [2026-12-10] daily | game-music — 0 sources, 1 page
+
+Quiet research day — Game Awards 2026 ceremony tonight (Dec 10). No new sources ingested.
+
 ## [2026-12-08] daily | generative-media-models — 3 sources, 7 pages
 
 New video generation models: HappyWan (Wan 4.0, Alibaba, 45s), LTX-2.3 (Lightricks, Apache-2.0), MiniMax H3 Max (fal post-trained, AA I2V+audio #1 Elo 1201). Dispute filed: H3 Max vs Seedance 2.0 on AA I2V audio board. PRs: #1282.
