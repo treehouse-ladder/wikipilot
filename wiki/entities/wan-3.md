@@ -20,7 +20,7 @@ last_release: unknown
 arena_rank: ["Artificial Analysis Text-to-Video (AA-Video-T2V v2.1, with audio): #1, Elo 1174 (2026-10-28)", "Artificial Analysis Video Editing (AA-Video-Editing v1.1): #1, Elo 1198 (2026-10-28)"]
 arena_rank_source: ["[[aa-video-t2v-v2-1-leaderboard-top-ai-video-models-050f7208]]", "[[aa-video-editing-v1-1-leaderboard-top-ai-video-models-1743cee9]]"]
 sources: ["[[wan-3-0-text-to-video-api-on-fal-581fd1f9]]", "[[aa-video-t2v-v2-1-leaderboard-top-ai-video-models-050f7208]]", "[[aa-video-editing-v1-1-leaderboard-top-ai-video-models-1743cee9]]", "[[happywan-ai-video-generator-by-alibaba-5bb81ab0]]"]
-last_updated: 2026-12-08
+last_updated: 2026-12-11
 last_verified: 2026-10-28
 freshness_window_days: 30
 ---
@@ -57,3 +57,4 @@ _none yet_
 - [[video-tools]]
 - [[minimax-h3]]
 - [[seedance]]
+- [[flux-3-1-video]]
