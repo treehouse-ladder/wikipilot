@@ -21,8 +21,8 @@ sources:
   - "[[meshy-api-deprecations-v2-migration-and-meshy-7-retirement-52d8fc9a]]"
   - "[[meshy-api-pricing-9bbe364e]]"
   - "[[tencent-hy3d-3-6-released-2m-faces-8k-pbr-textures-34eb5a15]]"
-last_updated: 2026-12-08
-last_verified: 2026-12-07
+last_updated: 2026-12-11
+last_verified: 2026-12-11
 freshness_window_days: 30
 profile: tool
 modality: 3d
@@ -114,6 +114,8 @@ Meshy expanded beyond mesh generation into motion: a **Video to Motion API** (De
 **Vendor comparison vs Hy3D 3.6 and Tripo H3.5 (Dec 2026).** In Meshy's own write-up of [[hunyuan3d]]'s 3.6 release, Meshy reports that Hy3D 3.6 had the crispest hard-surface panel edges and bevels of the three tools tested, but that its UV layout fragmented into tens of thousands of islands and its real 8K detail fell below Meshy 7.5 [[tencent-hy3d-3-6-released-2m-faces-8k-pbr-textures-34eb5a15]]. This is a vendor-authored comparison, not an independent benchmark.
 
 > In our comparison against Meshy 7.5 and Tripo H3.5, Hy3D 3.6's hard-surface panel edges and bevels were the crispest of the three, but its UV layout broke into tens of thousands of islands and its real 8K detail was below Meshy 7.5. [[tencent-hy3d-3-6-released-2m-faces-8k-pbr-textures-34eb5a15]]
+
+> The meshy-7 model stops accepting 3D generation requests on December 31, 2026. Its replacement is meshy-7.1, which takes the same parameters at the same cost. [[meshy-api-deprecations-v2-migration-and-meshy-7-retirement-52d8fc9a]]
 
 ## Disputes
 
