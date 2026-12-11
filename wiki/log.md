@@ -2,6 +2,34 @@
 
 Chronological, append-only record of every routine run. Parseable with `grep "^## \[" wiki/log.md`.
 
+## [2026-12-11] daily | 6 topics — 9 sources, 13 pages
+
+6 topics processed: frontier-models (0 sources), ai-in-game-dev (0 sources), game-music (0 sources), agentic-coding (2 sources), generative-media-models (2 sources), games-of-note (5 sources). PRs: #1294, #1295, #1296, #1297, #1298, #1299.
+
+## [2026-12-11] daily | games-of-note — 5 sources, 1 page
+
+TGA 2026 results: GTA 6 wins GOTY (8/9 nominations), Big Walk wins Best Indie and Best Game You Suck At; devs publicly asked players to boycott Xbox/Game Pass. Microsoft issued statement. Ubisoft takes another $500M Tencent bailout amid mass layoffs. 5 sources ingested; 2 open questions filed.
+
+## [2026-12-11] daily | generative-media-models — 2 sources, 7 pages
+
+BFL FLUX 3.1 Video announced: fal-hosted video generator, Multimodal-to-Video Design Arena #1 (Elo 1400). New entity flux-3-1-video created; See also backlinks added to flux, flux-3-max, wan-3, seedance. 2 sources ingested; 3 open questions filed.
+
+## [2026-12-11] daily | agentic-coding — 2 sources, 1 page
+
+Claude Code v2.1.341 (sandbox creds default change) and v2.1.345 (auto-mode hook-approval tightening, workflow resume, hook-output limits). 2 release-note sources ingested; 3 open questions filed on enterprise rollout and workflow resume UX.
+
+## [2026-12-11] daily | game-music — 0 sources, 1 page
+
+Quiet research day — no qualifying sources found. BAFTA Games Awards 2027 date open question filed.
+
+## [2026-12-11] daily | ai-in-game-dev — 0 sources, 2 pages
+
+Quiet research day — no qualifying sources found. Roster sweep: Meshy.ai last_verified bumped (retirement watch noted on meshy entity). UE 5.9 full release open question filed.
+
+## [2026-12-11] daily | frontier-models — 0 sources, 1 page
+
+Quiet research day — no qualifying sources found. Qwen4 Max open question filed (pricing unknown).
+
 ## [2026-12-10] daily | 6 topics — 13 sources, 8 pages
 
 6 topics processed: game-music (0 sources), frontier-models (3 sources), ai-in-game-dev (0 sources), agentic-coding (7 sources), generative-media-models (3 sources), games-of-note (0 sources). PRs: #1286, #1287, #1288, #1289, #1290, #1291.
