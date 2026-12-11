@@ -121,6 +121,7 @@ This file is **LLM-write, human-read**. Do not hand-edit; routines maintain it.
 - [[ltx-2-3]]
 - [[minimax-h3-max]]
 - [[nano-banana-3]]
+- [[flux-3-1-video]]
 
 ## Comparisons
 
@@ -2415,3 +2416,22 @@ _none_
 
 ### New reports
 - [[2026-12-10]]
+
+## 2026-12-11
+
+### New entities
+- [[flux-3-1-video]]
+
+### New sources
+- [[release-v2-1-341-anthropics-claude-code-4c4af2f7]]
+- [[release-v2-1-345-anthropics-claude-code-9383ff8e]]
+- [[flux-3-1-video-ranked-1-for-reference-to-video-10f6e7a7]]
+- [[flux-3-1-ai-video-generator-by-black-forest-labs-f9acaea9]]
+- [[here-are-all-of-the-2026-game-award-winners-and-losers-d3804e2b]]
+- [[gta-6-star-takes-shot-at-ai-during-the-game-awards-acceptance-speech-6af670c3]]
+- [[big-walk-devs-ask-you-to-boycott-xbox-after-the-game-awards-win-d32046d1]]
+- [[microsoft-responds-to-big-walk-devs-call-to-cancel-game-pass-and-boycott-xbox-we-take-human-rights-seriously-3a6de0ba]]
+- [[ubisoft-takes-another-half-billion-dollar-bailout-from-tencent-despite-mass-layoffs-31e3acbf]]
+
+### New reports
+- [[2026-12-11]]

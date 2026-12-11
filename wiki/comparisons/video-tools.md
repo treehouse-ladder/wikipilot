@@ -14,7 +14,7 @@ comparison_of:
 - gemini-omni-flash
 freshness_window_days: 30
 kind: comparison
-last_updated: 2026-12-10
+last_updated: 2026-12-11
 last_verified: 2026-10-25
 sources: []
 title: Video generation tools
