@@ -1,7 +1,7 @@
 ---
 title: Agentic coding tools and harnesses
 kind: topic
-last_updated: 2026-12-10
+last_updated: 2026-12-11
 sources:
   - "[[donating-agent-skills-to-the-agentic-ai-foundation-bdc7b775]]"
   - "[[introducing-gemini-4-neon-fd9bebbf]]"
@@ -445,6 +445,8 @@ sources:
   - "[[spec2repo-benchmarking-coding-agents-on-software-generation-from-behavioral-specifications-f2a99213]]"
   - "[[mergeready-bench-evaluating-and-improving-coding-agents-beyond-test-passing-d67247f8]]"
   - "[[evaluating-code-slop-in-long-horizon-coding-agents-5a8c01c6]]"
+  - "[[release-v2-1-341-anthropics-claude-code-4c4af2f7]]"
+  - "[[release-v2-1-345-anthropics-claude-code-9383ff8e]]"
 last_verified: 2026-12-03
 freshness_window_days: 30
 ---
@@ -591,6 +593,30 @@ The agentic-coding category reached visible convergence in mid-2026 and has sinc
 > Restrictions on a shared capability can block legitimate work as well as malicious work, and allowed tools can leave unauthorized operations reachable through other execution paths. [[harnesssecurity-bench-do-security-mechanisms-really-protect-coding-agent-harnesses-22562821]]
 
 ## Recent updates
+
+### Updates 2026-12-11
+
+**Claude Code v2.1.341 and v2.1.345 — incremental harness/security iteration: a new sandbox credential-read default, auto-mode hook-approval tightening, and workflow-resume.** Two new stable Claude Code releases land on top of the v2.1.340 this page already tracks; both continue the governance + hardening + multi-agent cadence without moving the current-state picture, so the Summary view is left untouched.
+
+**v2.1.341** makes a notable default-security change: sandboxed commands no longer read saved SSH/cloud logins by default (opt back in per-path with `sandbox.filesystem.allowRead` or globally with `sandbox.credentials.preset: "none"`) [[release-v2-1-341-anthropics-claude-code-4c4af2f7]] — a tightening of the credential-exfiltration surface the page's sandboxing thread tracks. It also narrows auto mode's stop scope (Claude stops only the programs it started unless asked otherwise) and adds a `customHeadersHelper` gateway-token setting [[release-v2-1-341-anthropics-claude-code-4c4af2f7]]. A concrete Windows regression warning lands on the hook surface: Bash now refuses most commands whose backslashes a `PreToolUse` hook doubled, because since v2.1.340 such a hook isn't needed and can make `rm` delete the wrong files [[release-v2-1-341-anthropics-claude-code-4c4af2f7]]. Subagent/compaction fixes continue (finished background subagents not receiving messages; the agents view forgetting per-session `/model`, `/effort`, `/fast`; compaction now writes the summary directly without a draft) [[release-v2-1-341-anthropics-claude-code-4c4af2f7]].
+
+> Changed sandboxed commands to no longer read saved SSH, cloud and similar logins by default; allow one with `sandbox.filesystem.allowRead`, or all with `sandbox.credentials.preset` set to `"none"` [[release-v2-1-341-anthropics-claude-code-4c4af2f7]]
+
+> Windows: Changed Bash to refuse most commands whose backslashes a `PreToolUse` hook doubled. Remove such a hook: since 2.1.340 it isn't needed, and it can make `rm` delete the wrong files [[release-v2-1-341-anthropics-claude-code-4c4af2f7]]
+
+> Fixed finished subagents not getting your messages after you move a session to the background [[release-v2-1-341-anthropics-claude-code-4c4af2f7]]
+
+**v2.1.345** sharpens the auto-mode trust boundary around hooks: auto mode now ignores approvals coming from hooks of skills, commands and agents (only settings and plugin hooks can still approve), and it checks sandboxed Bash commands like any other — `sandbox.autoAllowBashIfSandboxed` no longer auto-approves them [[release-v2-1-345-anthropics-claude-code-9383ff8e]]. A new managed setting `sandbox.allowManagedExcludedCommandsOnly` restricts command-sandbox exclusions to admins [[release-v2-1-345-anthropics-claude-code-9383ff8e]]. On the multi-agent/workflow surface it adds failed/stopped workflow resume (press `p` in `/workflows`; already-finished agents don't re-run) and fixes two subagent regressions (scheduled-task subagents sometimes doing the whole task; worktree sessions/subagents refusing ordinary Bash such as loops and `source`) [[release-v2-1-345-anthropics-claude-code-9383ff8e]]. Plan mode becomes adaptive — Claude decides whether to spin up Explore and Plan agents — and a safeguard auto-switches models on messages flagged as cryptanalysis (Fable 5.2→Fable 5.1, Opus 5.5→Opus 5) [[release-v2-1-345-anthropics-claude-code-9383ff8e]].
+
+> Changed auto mode to ignore approvals from hooks of skills, commands and agents; hooks in your settings and plugins can still approve [[release-v2-1-345-anthropics-claude-code-9383ff8e]]
+
+> Added a way to resume workflows that failed or that you stopped: press `p` in `/workflows`. Agents that had finished don't run again [[release-v2-1-345-anthropics-claude-code-9383ff8e]]
+
+> Changed plan mode: Claude now decides whether to use Explore and Plan agents, and suggests plan mode only when the right approach is unclear [[release-v2-1-345-anthropics-claude-code-9383ff8e]]
+
+**Coverage gaps flagged for the next run (no ingest — no first-party verbatim evidence this session).** arxiv.org and github.com release pages/API were policy-blocked this session (HTTP 403), so two in-window, in-scope developments could not be ingested with verbatim quotes: (1) a new arXiv coding-agent eval, *Can Coding Agents Build Search Engines?* (arXiv:2612.16984, submitted 2026-12-10), reportedly 47 tasks spanning search pipelines, model training, and RAG systems; and (2) new stable Codex CLI releases beyond the 0.175.0 ingested 2026-12-10 — third-party trackers report 0.176.0 and a 0.177.x line (0.177.1 the newest as of 2026-12-11), with the official release notes unreachable this session.
+
+This is an incremental run — no capability-frontier, leader, or best-practice shift — so the Summary view is left untouched.
 
 ### Updates 2026-12-10
 
@@ -4196,6 +4222,9 @@ lint stays quiet until each page actually exists:
 - [ ] When a Cursor multiplayer agent session converts mid-flight from personal context to team service account scope, does in-progress context (personal files, cached secrets) flush automatically, or is there a window where personal-context state is accessible to a newly-team-scoped agent? [[multiplayer-agents-everywhere-you-work-cursor-e905cdda]]
 - [ ] What harness + model combination achieved the best 172/400 (43%) merge-ready result in MergeReady-Bench, and does its "code-review judge" use the same maintainer-merge quality criteria as FrontierCode 2.0 at a methodology level? [[mergeready-bench-evaluating-and-improving-coding-agents-beyond-test-passing-d67247f8]]
 - [ ] What model achieved Spec2Repo's best 73.2% capability / 8.7% full-task rate, and how does the per-task completion rate relate to SWE-bench's issue-resolution rate on comparable tasks — are the two benchmarks measuring the same implementation-integration cliff from different angles? [[spec2repo-benchmarking-coding-agents-on-software-generation-from-behavioral-specifications-f2a99213]]
+- [ ] Does v2.1.341's change that sandboxed commands no longer read saved SSH/cloud logins by default [[release-v2-1-341-anthropics-claude-code-4c4af2f7]] meaningfully shrink the credential-exfiltration blast radius against a prompt-injected agent, or does an injected instruction simply re-enable read access via `sandbox.filesystem.allowRead` (or `sandbox.credentials.preset: "none"`) within the same session so the tighter default buys containment but not injection resistance?
+- [ ] Does v2.1.345's change making auto mode ignore approvals from hooks of skills/commands/agents while still honoring settings and plugin hooks [[release-v2-1-345-anthropics-claude-code-9383ff8e]] close the skill-sourced hook-approval injection path flagged for `PreSkillShellCommand` [[release-v2-1-332-anthropics-claude-code-d1a8a8c3]], or does it only narrow which hook origin can auto-approve while leaving a malicious plugin-supplied hook able to approve?
+- [ ] Does v2.1.345's failed/stopped workflow resume (press `p` in `/workflows`, finished agents don't re-run) [[release-v2-1-345-anthropics-claude-code-9383ff8e]] preserve the prompt cache and verified task state of the agents that had completed, or does resuming rebuild context from scratch — and how does that interact with the subagent cost premium the HarnessTax thread documents [[harnesstax-how-much-does-the-harness-matter-for-coding-agents-ab32577a]]?
 
 ## See also
 
