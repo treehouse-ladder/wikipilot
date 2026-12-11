@@ -10,7 +10,7 @@ sources:
   - "[[aa-video-i2v-v2-1-leaderboard-top-ai-video-models-7458c112]]"
   - "[[seedance-2-5-api-mcp-ai-video-generator-48e78313]]"
   - "[[aa-video-i2v-v2-1-leaderboard-top-ai-video-models-a11b5311]]"
-last_updated: 2026-12-08
+last_updated: 2026-12-11
 last_verified: 2026-12-06
 freshness_window_days: 30
 profile: tool
@@ -88,3 +88,4 @@ _no contradictions or gaps known yet (last reviewed: 2026-10-26)_
 
 - [[generative-media-models]]
 - [[minimax-h3-max]]
+- [[flux-3-1-video]]

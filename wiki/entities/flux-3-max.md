@@ -5,7 +5,7 @@ aliases: ["FLUX 3 Max", "flux-3-max", "BFL FLUX 3 Max"]
 sources:
   - "[[flux-3-max-text-and-image-to-video-post-trained-by-fal-4991600a]]"
   - "[[flux-3-max-text-to-video-api-on-fal-efe4bc78]]"
-last_updated: 2026-11-14
+last_updated: 2026-12-11
 last_verified: 2026-11-14
 freshness_window_days: 30
 profile: tool
@@ -51,3 +51,4 @@ As of 2026-11-14, the fal text-to-video endpoint is priced at **$0.17/second at 
 
 - [[generative-media-models]]
 - [[video-tools]]
+- [[flux-3-1-video]]
