@@ -594,6 +594,17 @@ The agentic-coding category reached visible convergence in mid-2026 and has sinc
 
 ## Recent updates
 
+### Updates 2026-12-13
+
+**Coverage-gap entry — four agentic-coding developments found but not ingestable this run (all source hosts returned HTTP 403 through the proxy).**
+
+1. **Claude Code v2.1.346** (reported 2026-12-12–13): Remote Control GA, `/background` command, `/fork` in Code Mode; background-hook failures surfaced in release notes; new settings `webFetchAllowRulesSkipAsk` and `sandbox.allowManagedExcludedCommandsOnly`.
+2. **Codex CLI 0.176.x / 0.177.x** (approximate): Vim-mode counts, OpenTelemetry via managed gateway, compaction/steering and worker-resume sandbox fixes; a 0.177.x patch reportedly switches the bundled default model from GPT-6.2 Astra to GPT-6.3 Astra — unverified.
+3. **arXiv:2612.16984 "Can Coding Agents Build Search Engines?"** (2026-12-11): 403 on two separate fetch attempts; unread.
+4. **Cursor → "Grok Build" rebrand** (effective 2026-12-07 per community posts): agent `Await` tool and clickable canvas prompt-buttons. Rebrand origin unverified.
+
+No page claims added from any of these; all four filed as open questions pending successful ingest.
+
 ### Updates 2026-12-11
 
 **Claude Code v2.1.341 and v2.1.345 — incremental harness/security iteration: a new sandbox credential-read default, auto-mode hook-approval tightening, and workflow-resume.** Two new stable Claude Code releases land on top of the v2.1.340 this page already tracks; both continue the governance + hardening + multi-agent cadence without moving the current-state picture, so the Summary view is left untouched.
@@ -4229,6 +4240,10 @@ lint stays quiet until each page actually exists:
 - [ ] Does v2.1.341's change that sandboxed commands no longer read saved SSH/cloud logins by default [[release-v2-1-341-anthropics-claude-code-4c4af2f7]] meaningfully shrink the credential-exfiltration blast radius against a prompt-injected agent, or does an injected instruction simply re-enable read access via `sandbox.filesystem.allowRead` (or `sandbox.credentials.preset: "none"`) within the same session so the tighter default buys containment but not injection resistance?
 - [ ] Does v2.1.345's change making auto mode ignore approvals from hooks of skills/commands/agents while still honoring settings and plugin hooks [[release-v2-1-345-anthropics-claude-code-9383ff8e]] close the skill-sourced hook-approval injection path flagged for `PreSkillShellCommand` [[release-v2-1-332-anthropics-claude-code-d1a8a8c3]], or does it only narrow which hook origin can auto-approve while leaving a malicious plugin-supplied hook able to approve?
 - [ ] Does v2.1.345's failed/stopped workflow resume (press `p` in `/workflows`, finished agents don't re-run) [[release-v2-1-345-anthropics-claude-code-9383ff8e]] preserve the prompt cache and verified task state of the agents that had completed, or does resuming rebuild context from scratch — and how does that interact with the subagent cost premium the HarnessTax thread documents [[harnesstax-how-much-does-the-harness-matter-for-coding-agents-ab32577a]]?
+- [ ] Claude Code v2.1.346 (remote-control GA + `/background` + `/fork` in Code Mode, 2026-12-12–13): does Remote Control GA affect the per-session permission model compared to a one-off remote session, and does `/fork` in Code Mode inherit or fork the full tool-permission state of the parent session — particularly sandbox credential exclusions set mid-session?
+- [ ] Codex CLI 0.176.x / 0.177.x OpenTelemetry integration: does the OTel export via the managed gateway support arbitrary OTLP endpoints or only the managed gateway endpoint, and what is the per-session span overhead relative to the existing `--log` flag on long-running agentic tasks?
+- [ ] arXiv:2612.16984 "Can Coding Agents Build Search Engines?" (2026-12-11, fetch blocked): what benchmark does the paper use, what models does it evaluate, and do the evaluation tasks resemble RAG/indexing pipeline construction relevant to the agentic-coding topic's scope?
+- [ ] Cursor → "Grok Build" rebrand (reported effective 2026-12-07): does the rebrand signal an exclusive distribution deal with xAI or a co-branding arrangement, and what happens to Cursor's existing Claude/GPT-4 model routing — does "Grok Build" become the default model or remain one option among many?
 
 ## See also
 
