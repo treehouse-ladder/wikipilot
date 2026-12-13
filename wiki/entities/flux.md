@@ -6,8 +6,8 @@ sources:
   - "[[flux-3-image-maximum-control-over-every-pixel-37948658]]"
   - "[[flux-3-image-klein-open-weights-5-6b-parameters-155c7b54]]"
   - "[[introducing-flux-3-1-image-797f46c0]]"
-last_updated: 2026-12-11
-last_verified: 2026-10-26
+last_updated: 2026-12-13
+last_verified: 2026-12-13
 freshness_window_days: 30
 profile: tool
 modality: image

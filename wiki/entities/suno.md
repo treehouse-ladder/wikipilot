@@ -5,8 +5,8 @@ aliases: ["Suno AI", "Suno music"]
 sources:
   - "[[suno-mcp-beta-fbbc54a2]]"
   - "[[can-i-distribute-my-songs-to-spotify-etc-25684551]]"
-last_updated: 2026-11-21
-last_verified: 2026-11-07
+last_updated: 2026-12-13
+last_verified: 2026-12-13
 freshness_window_days: 30
 profile: tool
 modality: music
