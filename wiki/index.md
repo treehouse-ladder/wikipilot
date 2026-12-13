@@ -25,6 +25,7 @@ This file is **LLM-write, human-read**. Do not hand-edit; routines maintain it.
 
 ## Entities
 
+- [[gpt-6-3-astra]]
 - [[claude-opus-4.7]]
 - [[claude-opus-4.8]]
 - [[cohere-command-a-plus]]
@@ -144,6 +145,14 @@ This file is **LLM-write, human-read**. Do not hand-edit; routines maintain it.
 
 ## Sources
 
+- [[meshy-t3-preview-native-quad-topology-f0412697]]
+- [[unreal-engine-5-9-is-now-available-3d1ecfdd]]
+- [[final-fantasy-vii-rebirth-original-soundtrack-plus-music-review-3ae590d8]]
+- [[introducing-gpt-6-3-astra-c530ccf1]]
+- [[openai-gpt-6-3-astra-is-1-point-behind-claude-fable-5-2-at-4x-lower-cost-per-task-a784a530]]
+- [[camouflaj-rises-from-the-ashes-after-near-shutdown-at-meta-3b839b11]]
+- [[gta-6-passes-60-million-copies-sold-in-21-days-report-says-8d91ad3c]]
+- [[the-esa-seeks-a-u-s-video-game-tax-credit-2bc03350]]
 - [[axion-1-0-open-agent-foundation-models-simplified-4841cbfc]]
 - [[minimax-h3-highspeed-video-generation-5b521e7c]]
 - [[introducing-images-2-6-295354ff]]
@@ -1671,6 +1680,7 @@ This file is **LLM-write, human-read**. Do not hand-edit; routines maintain it.
 
 ## Reports
 
+- [[2026-12-13]]
 - [[2026-12-08]]
 - [[2026-12-06]]
 - [[2026-12-05]]
