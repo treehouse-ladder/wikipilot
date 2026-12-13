@@ -11,7 +11,7 @@ sources:
   - "[[minimax-h3-highspeed-video-generation-5b521e7c]]"
   - "[[aa-video-i2v-v2-1-open-weights-leaderboard-top-ai-video-models-f591b69a]]"
   - "[[minimax-h3-max-ai-video-generator-ranked-1-post-trained-by-fal-9ff754c7]]"
-last_updated: 2026-12-08
+last_updated: 2026-12-13
 last_verified: 2026-12-06
 freshness_window_days: 30
 profile: tool
@@ -83,6 +83,12 @@ fal now offers a post-trained derivative, [[minimax-h3-max]] (MiniMax H3 Max), w
 > From entity quote block: "On the Artificial Analysis leaderboards H3 ranks #1 in Video Editing, #2 in Text-to-Video, and #3 in Image-to-Video."
 
 > From source [[minimaxai-minimax-h3-hugging-face-1f0e60fd]]: No mention of Artificial Analysis or arena rankings in any excerpt.
+
+- [[aa-video-i2v-v2-1-open-weights-leaderboard-top-ai-video-models-f591b69a]] gives MiniMax H3 (768p) an Elo of 1135 in its headline sentence, which this page records in `arena_rank`, but the same source gives Elo 1136 in its per-model row. Both figures are for the same board and the same snapshot (AA-Video-I2V v2.1 open weights, 2026-12-06). The difference is probably rounding or page drift, and the #1 open-weights rank is the same either way. Status: unresolved (confidence: low; sweep: 2026-12-13)
+
+> Headline: "MiniMax H3 (768p) currently leads among open weights models on AA-Video-I2V v2.1 with an Elo score of 1135, followed by Hyperflow H3 (Elo 1121) and Pika H3 Flex (Elo 1116)."
+
+> Per-model row: "MiniMax H3 (768p): Elo 1136, about 6,760 samples, $4.80 per minute. Ranked 1st."
 
 ## Open questions
 

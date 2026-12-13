@@ -21,7 +21,7 @@ sources:
   - "[[meshy-api-deprecations-v2-migration-and-meshy-7-retirement-52d8fc9a]]"
   - "[[meshy-api-pricing-9bbe364e]]"
   - "[[tencent-hy3d-3-6-released-2m-faces-8k-pbr-textures-34eb5a15]]"
-last_updated: 2026-12-11
+last_updated: 2026-12-13
 last_verified: 2026-12-11
 freshness_window_days: 30
 profile: tool
@@ -142,6 +142,12 @@ Meshy expanded beyond mesh generation into motion: a **Video to Motion API** (De
 > access: ["web", "api"] [[meshy]] (frontmatter)
 
 > Meshy Relief on fal.ai is priced at $0.80 per generation. [[meshy-relief-on-fal-ai-7981b7de]]
+
+- [[meshy-7-1-ultra-4k-detail-richness-benchmark-45c8801a]] is cited for the Summary's claim that Meshy's "current model line is Meshy 7.1"; [[tencent-hy3d-3-6-released-2m-faces-8k-pbr-textures-34eb5a15]] (Dec 2026) benchmarks Hy3D 3.6 against Meshy 7.5 as Meshy's current model, and [[meshy-7-5-automated-low-poly-low-distortion-uvs-readable-text-1a0c9e8d]] documents the 7.5 release (Nov 24–27, 2026; `last_release: 2026-11-27`, `meshy-7.5` in `model_ids`). The "current model line" statement appears stale. Status: unresolved (confidence: medium; sweep: 2026-12-13)
+
+> Meshy is a hosted AI 3D-generation platform (web app plus API) whose current model line is Meshy 7.1 [[meshy]] (Summary)
+
+> In our comparison against Meshy 7.5 and Tripo H3.5, Hy3D 3.6's hard-surface panel edges and bevels were the crispest of the three, but its UV layout broke into tens of thousands of islands and its real 8K detail was below Meshy 7.5. [[tencent-hy3d-3-6-released-2m-faces-8k-pbr-textures-34eb5a15]]
 
 ## Open questions
 

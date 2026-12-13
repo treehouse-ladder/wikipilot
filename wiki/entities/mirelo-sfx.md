@@ -6,7 +6,7 @@ sources:
   - "[[mirelo-sfx-now-available-on-fal-63330b23]]"
   - "[[mirelo-sfx2-0-video-to-video-api-on-fal-09523d7a]]"
   - "[[changelog-fal-creative-infrastructure-for-generative-media-3d24766f]]"
-last_updated: 2026-12-10
+last_updated: 2026-12-13
 last_verified: 2026-12-02
 freshness_window_days: 30
 profile: tool
@@ -53,6 +53,12 @@ _no contradictions or gaps known yet (last reviewed: 2026-12-02)_
   > Price: $0.015/s. Billed per second of generated audio, per sample. [[mirelo-sfx2-0-video-to-video-api-on-fal-09523d7a]]
 
   > Introductory pricing runs through December 13, 2026, and standard pricing of $0.015 per second resumes December 14. [[mirelo-sfx-now-available-on-fal-63330b23]]
+
+- This page's deprecation notice claims, citing [[changelog-fal-creative-infrastructure-for-generative-media-3d24766f]], that SFX v1.5 **and v1.6** stop on December 15, 2026 and both redirect to SFX 2.0 (`mirelo-ai/sfx2.0`); the [[changelog-fal-creative-infrastructure-for-generative-media-3d24766f]] source itself claims only "Mirelo SFX" and SFX V1.5 point to SFX2.0, while SFX1.6 has no single named replacement. The source also lists a "Mirelo SFX" endpoint as stopping, which the notice omits. Status: unresolved (confidence: high; sweep: 2026-12-13)
+
+  > fal's generative-media changelog confirms that the older Mirelo SFX endpoints — SFX v1.5 and SFX v1.6 — are scheduled to stop on December 15, 2026 and will redirect to SFX 2.0 (`mirelo-ai/sfx2.0`) [[changelog-fal-creative-infrastructure-for-generative-media-3d24766f]] (this page's Summary, 2026-12-10)
+
+  > Mirelo SFX, SFX V1.5, and SFX1.6 stop on Dec 15, 2026. The first two point to Mirelo SFX2.0; SFX1.6 says to check each endpoint for its replacement. [[changelog-fal-creative-infrastructure-for-generative-media-3d24766f]] (verbatim source excerpt)
 
 ## Open questions
 
