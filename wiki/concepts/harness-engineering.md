@@ -62,7 +62,7 @@ sources:
   - "[[release-v2-1-287-anthropics-claude-code-d3204584]]"
   - "[[release-v2-1-288-anthropics-claude-code-da2d811b]]"
   - "[[harnesstax-how-much-does-the-harness-matter-for-coding-agents-ab32577a]]"
-last_updated: 2026-12-06
+last_updated: 2026-12-13
 last_verified: 2026-09-30
 freshness_window_days: 30
 ---
@@ -261,6 +261,10 @@ The third, "Self-Evolving Agent Harnesses via Gated Semantic Quality-Diversity" 
 - [[agentic-harness-engineering-observability-driven-automatic-evolution-of-coding-agent-harnesses-56d6e4c6]] and [[harnessforge-joint-harness-and-policy-evolution-for-adaptive-agent-systems-0a4762a0]] report significant gains from structured harness evolution (AHE: 69.7%→77.0% Terminal-Bench; HarnessForge: joint policy co-evolution); [[don-t-blame-the-large-language-model-how-agent-harness-evolution-shapes-coding-agent-quality-7cbe2bc2]] finds no statistically significant improvement across 35 sequential harness releases on SWE-bench with model held fixed. Status: unresolved — the gap may be explained by uncontrolled iteration (null result) vs. structured LLM-driven evolution loops (claimed gains), but [[rethinking-the-evaluation-of-harness-evolution-for-agents-30f62a6e]] argues even structured evolution doesn't consistently beat TTS when evaluated out-of-distribution.
 - [[rethinking-the-evaluation-of-harness-evolution-for-agents-30f62a6e]] argues that evaluating harness evolution on the same benchmark used for fitness selection is methodologically flawed (search procedure over its own training distribution); the major AHE/HarnessForge papers report gains on their training benchmark distributions. Status: unresolved — most existing evolution gains may be in-distribution artifacts; only the gated-QD work ([[self-evolving-agent-harnesses-via-gated-semantic-quality-diversity-d871bd54]]) specifically addresses this with sealed-test evaluation.
 - [[swe-bench-promax-benchmarking-agents-on-large-scale-multilingual-code-refactoring-021f3bef]] audits SWE-bench Verified and finds nearly 60% of unsolved instances contain flawed tests, calling benchmark validity into question; harness-evolution work (AHE, HarnessForge, etc.) typically uses SWE-bench Verified and Terminal-Bench scores as fitness signals. Status: unresolved — whether the flawed-test finding invalidates prior harness-evolution gains measured on SWE-bench Verified depends on whether the flaws are concentrated in the evolution training set or distributed uniformly.
+- [[what-does-multi-harness-rl-learn-credit-assignment-and-portability-in-coding-agents-c6c7d0db]] claims the harness a coding agent runs through moves its solve rate by a factor of 4.3; [[harnesstax-how-much-does-the-harness-matter-for-coding-agents-ab32577a]] claims that for a fixed model the harness has little effect on success rate (mainly moving cost, up to 5.1x). The two make opposing quantitative claims about harness-driven solve-rate variance. Possibly reconciled by setting (an RL-trained policy evaluated across research harnesses vs. eight off-the-shelf models in three mature production harnesses), but neither paper scopes its headline claim that way. Status: unresolved (confidence: low; sweep: 2026-12-13)
+  > The harness a coding agent runs through moves its solve rate by a factor of 4.3; the recipe that trained it moves it by 1.16. [[what-does-multi-harness-rl-learn-credit-assignment-and-portability-in-coding-agents-c6c7d0db]]
+  >
+  > For a fixed model, the harness has little effect on success rate but a much larger effect on cost. [[harnesstax-how-much-does-the-harness-matter-for-coding-agents-ab32577a]]
 
 ## Open questions
 

@@ -1,7 +1,7 @@
 ---
 title: Agentic coding tools and harnesses
 kind: topic
-last_updated: 2026-12-11
+last_updated: 2026-12-13
 sources:
   - "[[donating-agent-skills-to-the-agentic-ai-foundation-bdc7b775]]"
   - "[[introducing-gemini-4-neon-fd9bebbf]]"
@@ -3825,6 +3825,10 @@ lint stays quiet until each page actually exists:
 - [[multiplayer-agents-everywhere-you-work-cursor-e905cdda]] states multiplayer agents no longer load personal secrets and act as team-scoped service accounts — but earlier sources on Cursor agents operated in personal-context mode where agents could access the user's own files and secrets. Status: unresolved — it is unclear whether existing personal-context agent sessions are automatically migrated to service-account scope or only new invitations.
 - [[mergeready-bench-evaluating-and-improving-coding-agents-beyond-test-passing-d67247f8]] finds only 43% of test-passing agent outputs are merge-ready (172/400) across all harnesses and models in the benchmark; [[announcing-frontiercode-on-artificial-analysis-can-ai-models-write-code-maintainers-would-merge-1772bb3e]] reports Claude Opus 5.5 leads FrontierCode 2.0 at 52% score on a similarly-framed merge-readiness benchmark. The two figures are not directly comparable (different task distributions, harnesses, and "merge-ready" operationalizations), so neither validates nor refutes the other. Status: unresolved.
 - [[evaluating-code-slop-in-long-horizon-coding-agents-5a8c01c6]] finds aggregate functional utility "within a narrow band" (70-76%) across policies despite wide code-volume variation, implying policy choice has little effect on utility in long-horizon tasks; [[swe-evo-benchmarking-coding-agents-in-long-horizon-software-evolution-scenarios-21a62ebd]] reports ~25% task completion on long-horizon software evolution, suggesting the utility band itself may be narrow because current agents simply fail on the hardest long-horizon tasks regardless of policy. The two disagree on how narrow the utility band is across genuinely difficult long-horizon tasks. Status: unresolved.
+- [[harnesstax-how-much-does-the-harness-matter-for-coding-agents-ab32577a]] claims that for a fixed model the production harness (Claude Code, Codex, Pi) has little effect on success rate and mainly moves cost; [[swe-bench-mobile-can-large-language-model-agents-develop-industry-level-mobile-applications-58095c68]] claims the same model shows up to a 6x performance gap across production agents including Claude Code and Codex (plus Cursor, OpenCode). Both measure fixed-model swaps across overlapping commercial harnesses yet reach opposite conclusions on harness-driven success variance — possibly regime-dependent (SWE-bench Lite / Terminal-Bench vs. a multimodal Swift/Objective-C mobile codebase with a 12% success ceiling, where small absolute differences become large ratios). Status: unresolved (confidence: medium; sweep: 2026-12-13)
+  > For a fixed model, the harness has little effect on success rate but a much larger effect on cost. [[harnesstax-how-much-does-the-harness-matter-for-coding-agents-ab32577a]]
+  >
+  > Agent design matters as much as model capability — the same model shows up to 6x performance gap across agents. [[swe-bench-mobile-can-large-language-model-agents-develop-industry-level-mobile-applications-58095c68]]
 
 ## Open questions
 

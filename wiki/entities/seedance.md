@@ -10,7 +10,7 @@ sources:
   - "[[aa-video-i2v-v2-1-leaderboard-top-ai-video-models-7458c112]]"
   - "[[seedance-2-5-api-mcp-ai-video-generator-48e78313]]"
   - "[[aa-video-i2v-v2-1-leaderboard-top-ai-video-models-a11b5311]]"
-last_updated: 2026-12-11
+last_updated: 2026-12-13
 last_verified: 2026-12-06
 freshness_window_days: 30
 profile: tool
@@ -77,6 +77,11 @@ _no contradictions or gaps known yet (last reviewed: 2026-10-26)_
   > For 480p, your request will cost roughly $0.2205 per second of generated video, for 720p, you will be charged roughly $0.4730 per second of generated video, and for 1080p, roughly $1.164 per second of generated video. You're charged $0.0214 per 1,000 tokens at both 480p and 720p, with no subscription and no minimum. [[seedance-2-5-us-image-to-video-api-on-fal-f520e761]]
 
 - [[minimax-h3-max-ai-video-generator-ranked-1-post-trained-by-fal-9ff754c7]] (fal, 2026-12-08) claims [[minimax-h3-max]] is #1 on Artificial Analysis' image-to-video leaderboard with audio (Elo 1,201); [[aa-video-i2v-v1-1-leaderboard-top-ai-video-models-d50415cf]] (2026-10-26) claims Seedance 2.0 720p leads the AA image-to-video audio-output board (Elo 1197), as recorded in this entity's `arena_rank`. Status: unresolved
+- This page's Summary claims Dreamina Seedance 2.5 is "no longer the measured image-to-video leader" because MAGI-2 now tops AA-Video-I2V v2.1, citing [[aa-video-i2v-v2-1-leaderboard-top-ai-video-models-a11b5311]]. That source (`audio-output=false`) covers only the silent board. [[aa-video-i2v-v2-1-leaderboard-top-ai-video-models-7458c112]] (2026-10-31) claims Seedance 2.5 leads the with-audio AA-Video-I2V v2.1 board (Elo 1152), and no ingested source supersedes that result. `arena_rank` also has no entry for that with-audio v2.1 board. Status: unresolved (confidence: medium; sweep: 2026-12-13)
+
+  > Dreamina Seedance 2.5 currently leads AA-Video-I2V v2.1 with an Elo score of 1152. [[aa-video-i2v-v2-1-leaderboard-top-ai-video-models-7458c112]]
+
+  > MAGI-2 currently leads AA-Video-I2V-Silent v2.1 with an Elo score of 1153. [[aa-video-i2v-v2-1-leaderboard-top-ai-video-models-a11b5311]]
 
 ## Open questions
 

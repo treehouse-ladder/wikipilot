@@ -4,7 +4,8 @@ kind: entity
 aliases: ["Qwen Audio 3.1 TTS Plus", "Qwen-Audio-3.1-TTS Plus", "qwen-audio-3.1-tts-plus"]
 sources:
   - "[[text-to-speech-leaderboard-top-ai-speech-models-provider-voice-1c7bcb6e]]"
-last_updated: 2026-12-07
+  - "[[controlled-voice-leaderboard-top-ai-voice-models-0313c536]]"
+last_updated: 2026-12-13
 last_verified: 2026-12-07
 freshness_window_days: 30
 profile: tool
@@ -39,6 +40,12 @@ Qwen-Audio-3.1-TTS-Plus is Alibaba Qwen's text-to-speech model. As of 2026-12-07
 ## Disputes
 
 _no contradictions or gaps known yet (last reviewed: 2026-12-07)_
+
+- [[qwen-audio-3-1-tts-plus]] (Open questions, uncited) claims Qwen-Audio-3.1-TTS-Plus sits ~#2 at ~Elo 1215 on the AA Controlled Voice board; [[controlled-voice-leaderboard-top-ai-voice-models-0313c536]] claims ElevenLabs holds the top two Controlled Voice spots (Eleven v4 Turbo #1 at 1155, Eleven v4 #2 at 1154), so a #2 entry at ~1215 is impossible on that snapshot. The difference may be snapshot drift (2026-11-10 vs 2026-12-07), but no ingested source supports the ~#2/~1215 figure. Status: unresolved (confidence: low; sweep: 2026-12-13)
+
+> AA TTS boards disagree on its standing (provider-voice #1/1353 vs Controlled Voice ~#2/~1215 on a different Elo scale) [from this page's Open questions, no source cited for the Controlled Voice figure]
+
+> On the Artificial Analysis Controlled Voice TTS leaderboard, ElevenLabs holds the top two spots, with Eleven v4 Turbo at 1155 Elo and Eleven v4 at 1154. Cartesia's Sonic 3.6 is close behind at 1148, and Inworld's Realtime TTS-2 is at 1143. [[controlled-voice-leaderboard-top-ai-voice-models-0313c536]]
 
 ## Open questions
 

@@ -18,8 +18,8 @@ status_source: "[[videorebirthai-hyperflow-h3-flash-hugging-face-0d64e297]]"
 last_release: 2026-12-06
 arena_rank: ["Artificial Analysis AA-Video-I2V v2.1 Open Weights: #2, Elo 1121 (2026-12-06)", "Artificial Analysis AA-Video-I2V-Silent v2.1 Open Weights: #1, Elo 1123 (2026-12-06)"]
 arena_rank_source: ["[[aa-video-i2v-v2-1-open-weights-leaderboard-top-ai-video-models-f591b69a]]", "[[aa-video-i2v-v2-1-leaderboard-top-ai-video-models-a11b5311]]"]
-sources: ["[[videorebirthai-hyperflow-h3-flash-hugging-face-0d64e297]]", "[[aa-video-i2v-v2-1-open-weights-leaderboard-top-ai-video-models-f591b69a]]", "[[aa-video-i2v-v2-1-leaderboard-top-ai-video-models-a11b5311]]"]
-last_updated: 2026-12-06
+sources: ["[[videorebirthai-hyperflow-h3-flash-hugging-face-0d64e297]]", "[[aa-video-i2v-v2-1-open-weights-leaderboard-top-ai-video-models-f591b69a]]", "[[aa-video-i2v-v2-1-leaderboard-top-ai-video-models-a11b5311]]", "[[aa-video-i2v-v2-1-leaderboard-top-ai-video-models-7458c112]]"]
+last_updated: 2026-12-13
 last_verified: 2026-12-06
 freshness_window_days: 30
 ---
@@ -45,6 +45,10 @@ Because HyperFlow H3 Flash is derived from MiniMax-H3, it inherits the MiniMax H
 ## Disputes
 
 _no contradictions or gaps known yet (last reviewed: 2026-12-06)_
+
+- [[aa-video-i2v-v2-1-open-weights-leaderboard-top-ai-video-models-f591b69a]] claims Hyperflow H3 is an open-weights model ranked #2 among open weights on AA-Video-I2V v2.1 (Elo 1121); [[aa-video-i2v-v2-1-leaderboard-top-ai-video-models-7458c112]] (fetched 2026-10-31) already listed Hyperflow H3 at Elo 1123 on the same board but left it out of the open-weights ranking (MiniMax H3 followed directly by LTX-2.5 Fast at 917), implying it was not then classed as open weights. That also conflicts with `last_release: 2026-12-06`. Weights published after 2026-10-31 would explain the difference, and it is not confirmed that AA's "Hyperflow H3" is the same checkpoint as HyperFlow H3 Flash. Status: unresolved (confidence: low; sweep: 2026-12-13)
+  > MiniMax H3 (768p) currently leads among open weights models on AA-Video-I2V v2.1 with an Elo score of 1135, followed by Hyperflow H3 (Elo 1121) and Pika H3 Flex (Elo 1116).
+  > Among open-weights models, MiniMax H3 (768p) is first at Elo 1129, followed by LTX-2.5 Fast (917) and LTX-2.5 Pro (909).
 
 ## Open questions
 

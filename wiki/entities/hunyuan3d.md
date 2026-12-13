@@ -8,7 +8,7 @@ sources:
   - "[[tencent-hunyuan3d-polygen-a-model-for-art-grade-3d-assets-1d7dc610]]"
   - "[[hunyuan3d-studio-end-to-end-ai-pipeline-for-game-ready-3d-asset-generation-99606a27]]"
   - "[[tencent-hy3d-3-6-released-2m-faces-8k-pbr-textures-34eb5a15]]"
-last_updated: 2026-12-08
+last_updated: 2026-12-13
 last_verified: 2026-12-08
 freshness_window_days: 30
 profile: tool
@@ -57,6 +57,12 @@ Hunyuan3D-PolyGen targets "art-grade" output — clean topology, rigging/UV-frie
 ## Disputes
 
 _no contradictions or gaps known yet (last reviewed: 2026-10-24)_
+
+- [[hunyuan3d]] Open questions claims "Is there a Hunyuan3D 3.x release? No ingested source covers one; this page tracks 2.0 / 2.1 / PolyGen / Studio only"; [[tencent-hy3d-3-6-released-2m-faces-8k-pbr-textures-34eb5a15]] (ingested 2026-12-08 and cited in this page's own Summary) claims Tencent released Hy3D 3.6 (Hunyuan3D 3.6) on 2026-11-27. Status: unresolved (confidence: high; sweep: 2026-12-13)
+
+> Is there a Hunyuan3D 3.x release? No ingested source covers one; this page tracks 2.0 / 2.1 / PolyGen / Studio only. [[hunyuan3d]] (Open questions)
+
+> Tencent released Hy3D 3.6 (also called Hunyuan3D 3.6) on November 27, 2026. [[tencent-hy3d-3-6-released-2m-faces-8k-pbr-textures-34eb5a15]]
 
 ## Open questions
 

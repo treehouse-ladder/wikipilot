@@ -2,8 +2,8 @@
 title: "MiMo-V2.5-Pro"
 kind: entity
 aliases: ["MiMo V2.5 Pro", "Xiaomi MiMo"]
-sources: ["[[mimo-v2-5-pro-intelligence-performance-price-analysis-51e3baae]]"]
-last_updated: 2026-09-21
+sources: ["[[mimo-v2-5-pro-intelligence-performance-price-analysis-51e3baae]]", "[[upstage-solar-pro-4-benchmarks-and-analysis-9cbec43b]]"]
+last_updated: 2026-12-13
 last_verified: 2026-05-26
 freshness_window_days: 30
 input_cost_per_mtoken: 1.00
@@ -36,6 +36,7 @@ MiMo-V2.5-Pro is Xiaomi's flagship open-weight reasoning model (released April 2
 ## Disputes
 
 - Entity page (May 2026) claims MiMo-V2.5-Pro is "tied with Moonshot's Kimi K2.6 as the joint top open-weights model" at AA Index 54; [[frontier-models]] topic index (Aug 2026) reports Z.ai's GLM-5.2 as "the new leading open weights model on the Artificial Analysis Intelligence Index, scoring 51" on v4.1, placing ahead of both MiMo-V2.5-Pro and Kimi K2.6 (43). Status: unresolved (confidence: high; sweep: 2026-09-06) — the joint-leadership claim was accurate under AA Index v4.0 in April-May 2026 but has been superseded by the v4.1 rescale and GLM-5.2's release.
+- [[mimo-v2-5-pro-intelligence-performance-price-analysis-51e3baae]] claims MiMo-V2.5-Pro scores 54 on the Artificial Analysis Intelligence Index (the value in this page's `aa_intelligence_index` frontmatter and Summary); [[upstage-solar-pro-4-benchmarks-and-analysis-9cbec43b]] (Aug 2026) claims MiMo-V2.5-Pro scores 43 on the same index. Evidence: > "Kimi K2.6 (54) and MiMo-V2.5-Pro (54) are tied as the top open weights models by Intelligence Index" vs. > "At 42 on the Intelligence Index it sits alongside Inkling (xhigh, 42) and just behind MiMo-V2.5-Pro (43)". Status: unresolved (confidence: medium; sweep: 2026-12-13) — likely the AA Index v4.0→v4.1 rescale (the same pattern is filed on [[kimi-k2.6]] and [[nemotron-3-ultra]]), but the frontmatter field is not version-tagged and still reports the v4.0 value.
 
 ## Open questions
 
