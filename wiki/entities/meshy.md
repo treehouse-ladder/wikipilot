@@ -21,14 +21,15 @@ sources:
   - "[[meshy-api-deprecations-v2-migration-and-meshy-7-retirement-52d8fc9a]]"
   - "[[meshy-api-pricing-9bbe364e]]"
   - "[[tencent-hy3d-3-6-released-2m-faces-8k-pbr-textures-34eb5a15]]"
+  - "[[meshy-t3-preview-native-quad-topology-f0412697]]"
 last_updated: 2026-12-13
-last_verified: 2026-12-11
+last_verified: 2026-12-13
 freshness_window_days: 30
 profile: tool
 modality: 3d
 tasks: ["text-to-3d", "image-to-3d", "multi-image-to-3d", "retexture", "low-poly-mode", "rigging", "video-to-motion"]
 vendor: "Meshy"
-model_ids: ["meshy-6", "meshy-7", "meshy-7.1", "meshy-7.5", "meshy-t2.5"]
+model_ids: ["meshy-6", "meshy-7", "meshy-7.1", "meshy-7.5", "meshy-t2.5", "meshy-t3-preview"]
 access: ["web", "api"]
 open_weights_license: unknown
 hardware_floor: unknown
@@ -38,7 +39,7 @@ commercial_use: "free tier CC BY 4.0 (commercial with attribution); all paid pla
 commercial_use_source: "[[can-i-use-meshy-assets-commercially-license-copyright-explained-f2a86115]]"
 status: active
 status_source: "[[meshy-api-deprecations-v2-migration-and-meshy-7-retirement-52d8fc9a]]"
-last_release: 2026-11-27
+last_release: 2026-12-13
 arena_rank: []
 arena_rank_source: []
 ---
@@ -117,6 +118,10 @@ Meshy expanded beyond mesh generation into motion: a **Video to Motion API** (De
 
 > The meshy-7 model stops accepting 3D generation requests on December 31, 2026. Its replacement is meshy-7.1, which takes the same parameters at the same cost. [[meshy-api-deprecations-v2-migration-and-meshy-7-retirement-52d8fc9a]]
 
+**T3 Preview (2026-12-13) adds native quad topology** — `meshy-t3-preview` is now available on Image to 3D and Text to 3D endpoints and produces quad meshes by default (`topology: "triangle"` for triangles) [[meshy-t3-preview-native-quad-topology-f0412697]]. `target_polycount` counts quads (100–15,000 quads, default 7,500). Quad models export FBX by default; AI UV is unavailable on quad models. Credit cost: 10 for mesh, 20 for textured, 25 with 8K textures. The model returns HTTP 400 from the Remesh API (quad remesh not supported).
+
+> Added Meshy T3 Preview (ai_model: "meshy-t3-preview") to Image to 3D and Text to 3D. It makes a quad mesh by default: mostly four-sided faces. For triangles, send topology: "triangle". Quad models export as FBX by default, and AI UV is not available on quad models. [[meshy-t3-preview-native-quad-topology-f0412697]]
+
 ## Disputes
 
 - Open questions section claims "Pricing (per-credit / per-generation cost and plan tiers) — no ingested source states a figure" but frontmatter cites [[meshy-pricing-credits-plans-and-usage-62da5fc3]] with confirmed plan tiers (free 100 credits/mo; Pro $20/mo with 1,000 credits; Studio $70/mo with 5,500 shared credits). Status: unresolved (confidence: high; sweep: 2026-11-01)
@@ -157,6 +162,7 @@ Meshy expanded beyond mesh generation into motion: a **Video to Motion API** (De
 - [ ] Is Meshy listed on any third-party board (Artificial Analysis image-to-3D arena, etc.)? Only the vendor-run Detail Richness benchmark is cited.
 - [ ] fal / Replicate endpoint ids, if any (`model_ids` carries vendor ids only).
 - [ ] Meshy 7.5 UV and Low-Poly benchmarks use 33- and 42-object internal test sets; independent large-scale comparison vs Hi3D 3.0 and Tripo 3.1 needed to validate the angle/area distortion claims. [[meshy-7-5-automated-low-poly-low-distortion-uvs-readable-text-1a0c9e8d]]
+- [ ] Does T3 Preview's HTTP 400 from the Remesh API mean quad-to-subdivision-surface remesh is simply unsupported, or does it also block Meshy's LOD-generation pipeline available to paid subscribers — and if LODs are blocked, what is the recommended retopology workflow for game-ready use? [[meshy-t3-preview-native-quad-topology-f0412697]]
 
 ## See also
 
