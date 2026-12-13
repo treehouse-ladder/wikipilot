@@ -2,6 +2,34 @@
 
 Chronological, append-only record of every routine run. Parseable with `grep "^## \[" wiki/log.md`.
 
+## [2026-12-13] daily | 6 topics — 8 sources, 10 pages
+
+6 topics processed: generative-media-models (0 sources, coverage gap), agentic-coding (0 sources, coverage gap), ai-in-game-dev (2 sources), game-music (1 source), frontier-models (2 sources), games-of-note (3 sources). PRs: #1305, #1306, #1307, #1308, #1309, #1310.
+
+## [2026-12-13] daily | games-of-note — 3 sources, 1 page
+
+Camouflaj independence from Meta (Lumines Arise announced); Alinea Analytics 60M GTA 6 copies estimate (21 days, unofficial); ESA open letter seeking video-game production tax credit. 3 open questions filed.
+
+## [2026-12-13] daily | frontier-models — 2 sources, 2 pages
+
+GPT-6.3 Astra launched: AA Intelligence Index #2 at 64 (1 pt behind Fable 5.2), persistent context mode, $8/$40 per M tokens, $6.13/task at max effort. New entity page gpt-6-3-astra created.
+
+## [2026-12-13] daily | game-music — 1 source, 1 page
+
+FFVII Rebirth Original Soundtrack PLUS RPGFan review ingested: 2.5-hr bonus disc of unreleased tracks; Nobuo Uematsu cameo on "The Promised Land" highlighted. 1 open question filed.
+
+## [2026-12-13] daily | ai-in-game-dev — 2 sources, 2 pages
+
+Meshy T3 Preview (native quad topology, procedural rigging output) and Unreal Engine 5.9 GA announced; Meshy entity page updated with T3 Preview model, last_release bumped to 2026-12-13. 2 open questions filed.
+
+## [2026-12-13] daily | agentic-coding — 0 sources (coverage gap), 1 page
+
+4 candidates blocked by domain/paywalls (Claude Code v2.1.346, Codex CLI 0.176.x/0.177.x, arXiv:2612.16984, Cursor→Grok Build). Coverage gap documented; 4 new open questions filed.
+
+## [2026-12-13] daily | generative-media-models — 0 sources (coverage gap), 1 page
+
+No new sources ingested due to domain allowlist limitations; coverage gap documented with 4 open questions on ElevenLabs voice latency benchmark, Flux.1 Ultra vs Dev Pro comparison, Suno v5 audio quality, and free-tier accessibility.
+
 ## [2026-12-11] daily | 6 topics — 9 sources, 13 pages
 
 6 topics processed: frontier-models (0 sources), ai-in-game-dev (0 sources), game-music (0 sources), agentic-coding (2 sources), generative-media-models (2 sources), games-of-note (5 sources). PRs: #1294, #1295, #1296, #1297, #1298, #1299.
