@@ -12,9 +12,10 @@ comparison_of:
 - flux-3-max
 - sora
 - gemini-omni-flash
+- sana-video
 freshness_window_days: 30
 kind: comparison
-last_updated: 2026-12-13
+last_updated: 2026-12-14
 last_verified: 2026-10-25
 sources: []
 title: Video generation tools
@@ -24,7 +25,7 @@ title: Video generation tools
 
 ## Summary
 
-This comparison aggregates `access, pricing, commercial_use, status, arena_rank` across 6 entities. Cells marked _unknown_ are missing on the source entity page; backfill the value there and re-run `wikipilot compare regen video-tools` to refresh.
+This comparison aggregates `access, pricing, commercial_use, status, arena_rank` across 7 entities. Cells marked _unknown_ are missing on the source entity page; backfill the value there and re-run `wikipilot compare regen video-tools` to refresh.
 
 | Entity | access | pricing | commercial_use | status | arena_rank |
 | --- | --- | --- | --- | --- | --- |
@@ -34,3 +35,4 @@ This comparison aggregates `access, pricing, commercial_use, status, arena_rank`
 | [[flux-3-max]] | api, fal | Text-to-video: $0.17/s at 720p, $0.29/s at 1080p (fal; 50% off through 2026-11-22, regular rates from 2026-11-23) (2026-11-14) | unknown | active | Artificial Analysis Image-to-Video (preliminary, vendor-reported): joint #1 tied with Seedance 2.5, Elo 1139 (2026-10-26) |
 | [[sora]] | none | unknown | unknown | shutdown | _none_ |
 | [[gemini-omni-flash]] | fal, api | On fal: $0.0273/s (360p), $0.0819/s (720p), $0.1229/s (1080p), $0.2457/s (4K); input tokens $1.50/M. Google direct API: $0.07/s at 720p (2026-12-04) | unknown | active | _none_ |
+| [[sana-video]] | open-weights | open weights (free, Apache 2.0) (2026-12-14) | Apache 2.0 — commercial use allowed (2026-12-14) | active | _none_ |

@@ -123,6 +123,8 @@ This file is **LLM-write, human-read**. Do not hand-edit; routines maintain it.
 - [[minimax-h3-max]]
 - [[nano-banana-3]]
 - [[flux-3-1-video]]
+- [[ideogram-4-6-dev]]
+- [[sana-video]]
 
 ## Comparisons
 
@@ -1196,6 +1198,10 @@ This file is **LLM-write, human-read**. Do not hand-edit; routines maintain it.
 - [[release-v2-1-333-anthropics-claude-code-97174fff]]
 - [[release-v2-1-334-anthropics-claude-code-9a218bb1]]
 - [[release-v2-1-335-anthropics-claude-code-97276f5c]]
+- [[ideogram-4-6-dev-open-image-model-at-the-frontier-of-precise-editing-e8dd2d02]]
+- [[sana-video-2-5-scaling-hybrid-linear-attention-for-efficient-audio-video-generation-8c0f5e3c]]
+- [[tripo-v3-0-ultra-official-release-a-new-benchmark-in-ai-3d-creation-ebab3953]]
+- [[release-v2-1-346-anthropics-claude-code-2e704767]]
 
 ## Answers
 
@@ -1680,6 +1686,7 @@ This file is **LLM-write, human-read**. Do not hand-edit; routines maintain it.
 
 ## Reports
 
+- [[2026-12-14]]
 - [[2026-12-13]]
 - [[2026-12-08]]
 - [[2026-12-06]]
