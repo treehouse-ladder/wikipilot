@@ -10,15 +10,16 @@ sources:
   - "[[tripo-agentic-canvas-the-ai-agent-that-gets-your-3d-work-done-93f2bd5a]]"
   - "[[changelog-tripo-developers-fe455299]]"
   - "[[tripo-api-now-displays-prices-in-usd-your-balance-and-usage-costs-stay-the-same-d55d2ac8]]"
+  - "[[tripo-v3-0-ultra-official-release-a-new-benchmark-in-ai-3d-creation-ebab3953]]"
   - "[[tripo-h3-5-preview-a-new-standard-for-true-fidelity-and-3d-printability-c5bd4825]]"
-last_updated: 2026-12-05
-last_verified: 2026-12-05
+last_updated: 2026-12-14
+last_verified: 2026-12-14
 freshness_window_days: 30
 profile: tool
 modality: 3d
 tasks: ["3d-generation", "quad-mesh-generation", "smart-mesh-low-poly", "mesh-edit"]
 vendor: "Tripo AI"
-model_ids: ["tripo-p1.0", "tripo-p2.0"]
+model_ids: ["tripo-p1.0", "tripo-p2.0", "h3.0-ultra"]
 access: ["web"]
 open_weights_license: unknown
 hardware_floor: unknown
@@ -27,8 +28,8 @@ pricing_source: "[[changelog-tripo-developers-fe455299]]"
 commercial_use: "free tier non-commercial; commercial licence permanently attached to assets generated on paid (Pro+) tiers (2026-10-26)"
 commercial_use_source: "[[3d-assets-license-guide-scale-game-dev-with-tripo-ai-a3638764]]"
 status: active
-status_source: "[[tripo-h3-5-preview-a-new-standard-for-true-fidelity-and-3d-printability-c5bd4825]]"
-last_release: unknown
+status_source: "[[tripo-v3-0-ultra-official-release-a-new-benchmark-in-ai-3d-creation-ebab3953]]"
+last_release: 2026-12-14
 arena_rank: []
 arena_rank_source: []
 ---
@@ -58,6 +59,8 @@ Tripo added **Agentic Canvas** (beta, early November 2026), a node-based workflo
 > The export node covers formats such as STL, 3MF, FBX, and GLB. Tutorials also show exporting to Unreal Engine 5 and Blender projects. [[tripo-agentic-canvas-the-ai-agent-that-gets-your-3d-work-done-93f2bd5a]]
 
 > v3.0 is priced by output topology: 35 credits for a triangle mesh, and 40 credits for a quad mesh (quad=true). [[changelog-tripo-developers-fe455299]]
+
+> "Smart Part Segmentation: Complex models can now be automatically segmented into logical parts, making editing, retexturing, and animation more efficient." — [[tripo-v3-0-ultra-official-release-a-new-benchmark-in-ai-3d-creation-ebab3953]]
 
 ## Disputes
 
