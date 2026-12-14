@@ -1,11 +1,12 @@
 ---
 title: Agentic coding tools and harnesses
 kind: topic
-last_updated: 2026-12-13
+last_updated: 2026-12-14
 sources:
   - "[[donating-agent-skills-to-the-agentic-ai-foundation-bdc7b775]]"
   - "[[introducing-gemini-4-neon-fd9bebbf]]"
   - "[[antigravity-cli-coding-agent-index-score-performance-price-a0d47cb6]]"
+  - "[[release-v2-1-346-anthropics-claude-code-2e704767]]"
   - "[[release-v2-1-339-anthropics-claude-code-03ca4b74]]"
   - "[[release-v2-1-330-anthropics-claude-code-fdc4cffb]]"
   - "[[external-sandboxes-for-coding-agents-e45fd791]]"
@@ -593,6 +594,33 @@ The agentic-coding category reached visible convergence in mid-2026 and has sinc
 > Restrictions on a shared capability can block legitimate work as well as malicious work, and allowed tools can leave unauthorized operations reachable through other execution paths. [[harnesssecurity-bench-do-security-mechanisms-really-protect-coding-agent-harnesses-22562821]]
 
 ## Recent updates
+
+### Updates 2026-12-14
+
+**Claude Code v2.1.346 — sandbox security tightening, OTEL expansion, and multi-agent reliability fixes.** The 12-13 entry flagged this release as a coverage gap (HTTP 403 during that run); source now ingested [[release-v2-1-346-anthropics-claude-code-2e704767]].
+
+**Sandbox / security changes (the week's main signal):**
+- macOS: new `sandbox.allowNewRepositories` setting — sandboxed commands can clone or create git repos inside the project only when explicitly enabled [[release-v2-1-346-anthropics-claude-code-2e704767]].
+- Linux (breaking): sandbox now starts the *system's* `bwrap`/`socat` even if others appear earlier on `PATH`; `sandbox.bwrapPath` / `sandbox.socatPath` override when needed [[release-v2-1-346-anthropics-claude-code-2e704767]].
+- Sandbox keeps Claude Code's own binary read-only; projects that install or update Claude Code should do so outside the sandbox [[release-v2-1-346-anthropics-claude-code-2e704767]].
+- Auto-mode now checks Claude's edits to scripts that `PreToolUse` / `PermissionRequest` hooks run — closes a hook-script mutation vector [[release-v2-1-346-anthropics-claude-code-2e704767]].
+- Linux: fixes sandboxed writes to `~/.ssh`, `~/.aws`, `~/.okta` silently failing; writes now error [[release-v2-1-346-anthropics-claude-code-2e704767]].
+- `claude mcp get` now redacts secret header / env values (e.g. `Authorization` tokens) with `[REDACTED]` [[release-v2-1-346-anthropics-claude-code-2e704767]].
+
+**Observability (OTEL):**
+- `OTEL_LOG_SYSTEM_PROMPTS` — opt-in span attribute for custom + appended system prompts; off by default [[release-v2-1-346-anthropics-claude-code-2e704767]].
+- `error.type`, request settings, and tool names added to spans; failed turns now carry status `error` [[release-v2-1-346-anthropics-claude-code-2e704767]].
+- Background MCP tool results > 50,000 chars are saved to a file, reducing context pressure; tools may raise this with `anthropic/maxResultSizeChars` [[release-v2-1-346-anthropics-claude-code-2e704767]].
+
+**Multi-agent / subagent reliability fixes:**
+- Fixed subagents ending early (without a result) after they start a Monitor [[release-v2-1-346-anthropics-claude-code-2e704767]].
+- Fixed skills with `context: fork` reporting only success when the agent hit `maxTurns` or `general-purpose` ran as fallback [[release-v2-1-346-anthropics-claude-code-2e704767]].
+
+> "Changed results of background MCP tools over 50,000 characters to be saved to a file, to use less context; a tool can raise this with `anthropic/maxResultSizeChars`"
+> — [[release-v2-1-346-anthropics-claude-code-2e704767]]
+
+> "Changed auto mode to check Claude's edits to scripts that your `PreToolUse` and `PermissionRequest` hooks run"
+> — [[release-v2-1-346-anthropics-claude-code-2e704767]]
 
 ### Updates 2026-12-13
 
