@@ -2,6 +2,34 @@
 
 Chronological, append-only record of every routine run. Parseable with `grep "^## \[" wiki/log.md`.
 
+## [2026-12-14] daily | 6 topics — 4 sources, 15 pages
+
+6 topics processed: agentic-coding (1 source), ai-in-game-dev (1 source), generative-media-models (2 sources), game-music (0 sources), frontier-models (0 sources), games-of-note (0 sources). PRs: #1313, #1314, #1315, #1316, #1317, #1318.
+
+## [2026-12-14] daily | generative-media-models — 2 sources, 7 pages
+
+Ideogram 4.6 dev open-weights image model (#1 Rapidata Multi-step Image Edit leaderboard, Ideogram Non-Commercial license) and SANA-Video 2.5 (16B Apache-2.0 AV model, 5-15s 768p + synchronized stereo audio, faster-than-realtime on GB200) ingested. New entity pages ideogram-4-6-dev and sana-video created; ideogram entity updated. Summary regenerated (summary_affecting).
+
+## [2026-12-14] daily | ai-in-game-dev — 1 source, 3 pages
+
+Tripo H3.0 Ultra officially released (GA, 2026-12-14) — Smart Part Segmentation and Magic Brush 2.0 land in production. Tripo entity updated: model_ids includes h3.0-ultra, last_release bumped to 2026-12-14.
+
+## [2026-12-14] daily | agentic-coding — 1 source, 2 pages
+
+Claude Code v2.1.346 ingested (gap from 2026-12-13 run): sandbox security tightening (macOS allowNewRepositories, Linux system bwrap/socat, hook-script mutation vector, ~/.ssh/~/.aws writes now error), OTEL expansion, multi-agent reliability fixes (Monitor-caused early exit, maxTurns/general-purpose skill context-fork), MCP secret redaction.
+
+## [2026-12-14] daily | game-music — 0 sources, 1 page
+
+Quiet run. TGA 2026 Best Score & Music unresolved (ceremony 2026-12-10; GTA VI won 8/9 categories but which single category it lost is unconfirmed). qmd-search MCP server failed this run; WebSearch-only.
+
+## [2026-12-14] daily | frontier-models — 0 sources, 1 page
+
+Quiet day — GPT-6.3 Astra already logged 2026-12-13; no new leader-moving release. Kimi K3.1 Pro open-weight (cyber parity with Claude Mythos 5) blocked by allowlist (aisi.gov.uk).
+
+## [2026-12-14] daily | games-of-note — 0 sources, 1 page
+
+Quiet run. Injustice 3 TGA reveal found only on non-allowlisted domains; Marathon Cryo Archive event noted via backlog. Open question filed for Injustice 3 primary source.
+
 ## [2026-12-13] daily | 6 topics — 8 sources, 10 pages
 
 6 topics processed: generative-media-models (0 sources, coverage gap), agentic-coding (0 sources, coverage gap), ai-in-game-dev (2 sources), game-music (1 source), frontier-models (2 sources), games-of-note (3 sources). PRs: #1305, #1306, #1307, #1308, #1309, #1310.
