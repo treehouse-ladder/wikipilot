@@ -6,7 +6,7 @@ sources:
   - "[[ideogram-3-0-launches-with-open-weights-model-and-commercial-license-1f773818]]"
   - "[[licensing-ideogram-bdab80bb]]"
   - "[[ideogram-text-to-image-api-on-fal-7cd91f04]]"
-last_updated: 2026-10-26
+last_updated: 2026-12-14
 last_verified: 2026-10-26
 freshness_window_days: 30
 profile: tool
@@ -52,3 +52,4 @@ _no contradictions or gaps known yet (last reviewed: 2026-10-26)_
 ## See also
 
 - [[generative-media-models]]
+- [[ideogram-4-6-dev]] — Ideogram's later open-weight precise editing model (4.6 dev)
