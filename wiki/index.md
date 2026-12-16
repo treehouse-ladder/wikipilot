@@ -144,6 +144,8 @@ This file is **LLM-write, human-read**. Do not hand-edit; routines maintain it.
 - [[kling-image]]
 - [[mai-image-2-7]]
 - [[suno-speech]]
+- [[seed3d]]
+- [[pixverse-v6-max]]
 
 ## Sources
 
@@ -1202,6 +1204,16 @@ This file is **LLM-write, human-read**. Do not hand-edit; routines maintain it.
 - [[sana-video-2-5-scaling-hybrid-linear-attention-for-efficient-audio-video-generation-8c0f5e3c]]
 - [[tripo-v3-0-ultra-official-release-a-new-benchmark-in-ai-3d-creation-ebab3953]]
 - [[release-v2-1-346-anthropics-claude-code-2e704767]]
+- [[agents-get-most-of-a-bankers-model-right-but-rarely-everything-that-matters-6173c9d0]]
+- [[release-v2-1-347-anthropics-claude-code-8d0fc907]]
+- [[release-v2-1-348-anthropics-claude-code-41881323]]
+- [[introducing-the-artificial-analysis-decision-index-v2-17d88b8b]]
+- [[injustice-3-announced-at-the-game-awards-2026-out-april-27-2027-c24b20f0]]
+- [[bytedance-seed3d-3-0-image-to-3d-on-fal-454bb95c]]
+- [[important-notice-changes-to-the-tripo-api-asset-retention-policy-e9a12e55]]
+- [[it-s-leaving-us-rodin-gen-1-5-farewell-f2819db3]]
+- [[kling-4-5-api-mcp-ai-video-generator-1abc2f5d]]
+- [[pixverse-v6-max-image-to-video-api-on-fal-ea541eaa]]
 
 ## Answers
 
@@ -1686,6 +1698,7 @@ This file is **LLM-write, human-read**. Do not hand-edit; routines maintain it.
 
 ## Reports
 
+- [[2026-12-16]]
 - [[2026-12-14]]
 - [[2026-12-13]]
 - [[2026-12-08]]

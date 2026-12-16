@@ -2,6 +2,34 @@
 
 Chronological, append-only record of every routine run. Parseable with `grep "^## \[" wiki/log.md`.
 
+## [2026-12-16] daily | 6 topics — 10 sources, 28 pages
+
+6 topics processed: agentic-coding (2 sources), frontier-models (2 sources), games-of-note (1 source), game-music (0 sources), ai-in-game-dev (3 sources), generative-media-models (2 sources). PRs: #1322, #1323, #1324, #1325, #1326, #1327. Report: #1328.
+
+## [2026-12-16] daily | generative-media-models — 2 sources, 5 pages
+
+Kling 4.5 (Kuaishou) launched on fal 2026-12-14: supersedes Kling 4.0, up to 45 s 1080p video with native audio ($0.049/s at 480p Draft, $0.197/s at 1080p). PixVerse V6 Max arrived on fal: T2V + I2V with optional audio and multi-clip, $0.054–$0.252/s. New entity [[pixverse-v6-max]] created. [[video-tools]] comparison regenerated (8 entities).
+
+## [2026-12-16] daily | ai-in-game-dev — 3 sources, 9 pages
+
+ByteDance Seed3D 3.0 launched on fal: image-to-3D in 7–9 s, $0.09/generation. Hyper3D Rodin Gen-2.5 Extreme-Low and Low free from 2026-12-23. Tripo API asset-retention policy added (7-day limit). New entity [[seed3d]] created. [[3d-tools]] comparison regenerated (9 entities).
+
+## [2026-12-16] daily | game-music — 0 sources, 1 page
+
+Re-confirmed current state: Suno v6 / v6-mini remain current, ElevenLabs Music v2.5 is the default, MiniMax Music 2.6 active on fal. No new sources ingested. Light sweep.
+
+## [2026-12-16] daily | games-of-note — 1 source, 1 page
+
+New source ingested for games-of-note. Topic index updated with ### Updates 2026-12-16.
+
+## [2026-12-16] daily | frontier-models — 2 sources, 2 pages
+
+2 sources ingested for frontier-models. Topic index and entity pages updated with ### Updates 2026-12-16.
+
+## [2026-12-16] daily | agentic-coding — 2 sources, 2 pages
+
+2 sources ingested for agentic-coding. Topic index and entity pages updated with ### Updates 2026-12-16.
+
 ## [2026-12-14] daily | 6 topics — 4 sources, 15 pages
 
 6 topics processed: agentic-coding (1 source), ai-in-game-dev (1 source), generative-media-models (2 sources), game-music (0 sources), frontier-models (0 sources), games-of-note (0 sources). PRs: #1313, #1314, #1315, #1316, #1317, #1318.
