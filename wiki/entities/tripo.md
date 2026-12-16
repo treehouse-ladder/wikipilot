@@ -12,8 +12,9 @@ sources:
   - "[[tripo-api-now-displays-prices-in-usd-your-balance-and-usage-costs-stay-the-same-d55d2ac8]]"
   - "[[tripo-v3-0-ultra-official-release-a-new-benchmark-in-ai-3d-creation-ebab3953]]"
   - "[[tripo-h3-5-preview-a-new-standard-for-true-fidelity-and-3d-printability-c5bd4825]]"
-last_updated: 2026-12-14
-last_verified: 2026-12-14
+  - "[[important-notice-changes-to-the-tripo-api-asset-retention-policy-e9a12e55]]"
+last_updated: 2026-12-16
+last_verified: 2026-12-16
 freshness_window_days: 30
 profile: tool
 modality: 3d
@@ -61,6 +62,10 @@ Tripo added **Agentic Canvas** (beta, early November 2026), a node-based workflo
 > v3.0 is priced by output topology: 35 credits for a triangle mesh, and 40 credits for a quad mesh (quad=true). [[changelog-tripo-developers-fe455299]]
 
 > "Smart Part Segmentation: Complex models can now be automatically segmented into logical parts, making editing, retexturing, and animation more efficient." — [[tripo-v3-0-ultra-official-release-a-new-benchmark-in-ai-3d-creation-ebab3953]]
+
+**API asset-retention policy change (2026-12-16).** Assets generated through the Tripo API are now retained for only 7 days before deletion; task results can no longer be fetched by the original task ID, or used as inputs to later tasks [[important-notice-changes-to-the-tripo-api-asset-retention-policy-e9a12e55]]. Studios building persistent Tripo-backed asset pipelines must persist generated meshes in their own storage within 7 days. This is a concrete constraint for agentic pipelines (e.g. Agentic Canvas) that chain task IDs across days.
+
+> Assets generated through the Tripo API will be retained on Tripo's servers for 7 days, after which they are deleted. Task results can no longer be fetched by the original task ID, or used as inputs to later tasks. [[important-notice-changes-to-the-tripo-api-asset-retention-policy-e9a12e55]]
 
 ## Disputes
 

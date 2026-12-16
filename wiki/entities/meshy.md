@@ -22,8 +22,8 @@ sources:
   - "[[meshy-api-pricing-9bbe364e]]"
   - "[[tencent-hy3d-3-6-released-2m-faces-8k-pbr-textures-34eb5a15]]"
   - "[[meshy-t3-preview-native-quad-topology-f0412697]]"
-last_updated: 2026-12-13
-last_verified: 2026-12-13
+last_updated: 2026-12-16
+last_verified: 2026-12-16
 freshness_window_days: 30
 profile: tool
 modality: 3d
