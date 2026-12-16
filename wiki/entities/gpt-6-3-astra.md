@@ -18,7 +18,8 @@ arc_agi_2_source: null
 sources:
   - "[[introducing-gpt-6-3-astra-c530ccf1]]"
   - "[[openai-gpt-6-3-astra-is-1-point-behind-claude-fable-5-2-at-4x-lower-cost-per-task-a784a530]]"
-last_updated: 2026-12-13
+  - "[[agents-get-most-of-a-bankers-model-right-but-rarely-everything-that-matters-6173c9d0]]"
+last_updated: 2026-12-16
 last_verified: 2026-12-13
 freshness_window_days: 30
 ---
@@ -44,6 +45,10 @@ The model processes **audio and video natively** (audio and video as tokens, mot
 > A new persistent mode in Codex and the Responses API lets GPT-6.3 Astra work on a single request for hours. Given up to 24 hours per problem, GPT-6.3 Astra in persistent mode scored 78.5% on a set of difficult mathematical research problems. [[introducing-gpt-6-3-astra-c530ccf1]]
 
 > Codex with GPT-6.3 Astra (Max) scores 55 on the Artificial Analysis Coding Agent Index, 5th place (up from 7th), behind Antigravity CLI with Gemini 4 Neon (59) and Claude Code with Claude Fable 5.2 (58). [[openai-gpt-6-3-astra-is-1-point-behind-claude-fable-5-2-at-4x-lower-cost-per-task-a784a530]]
+
+On Artificial Analysis's **ATLAS-Finance-AA** benchmark (launched 2026-12-14; AA's implementation of Handshake AI's ATLAS-Finance, 100 financial-modelling tasks run 3x each, graded by a Claude Sonnet 5.5 agentic judge), **GPT-6.3 Astra (max) is the #1 model at a 29.3% pass rate**, ahead of Claude Fable 5.2 (max, 24.7%) and Claude Opus 5.5 (max, 24.0%) — though the gaps at the top are within the margin of error — while also being cheaper per task ($15.92 vs Fable 5.2's $42.26 and Opus 5.5's $17.18) [[agents-get-most-of-a-bankers-model-right-but-rarely-everything-that-matters-6173c9d0]]. This is a second standalone agentic professional-work axis (after AA-Robotics-Sim v0.1) where an Astra flagship edges Fable 5.2; ATLAS-Finance-AA is standalone and does not feed the AA Intelligence Index.
+
+> GPT-6.3 Astra (max) is the top model on ATLAS-Finance-AA, passing 29.3% of its attempts, ahead of Claude Fable 5.2 (max) at 24.7% and Claude Opus 5.5 (max) at 24.0%. The gaps at the top are within the margin of error. [[agents-get-most-of-a-bankers-model-right-but-rarely-everything-that-matters-6173c9d0]]
 
 ## Disputes
 
