@@ -6,8 +6,9 @@ sources:
   - "[[how-hyper3d-rodin-gen-2-5-is-bringing-production-level-control-to-ai-3d-generation-41af1fa2]]"
   - "[[pricing-plans-for-ai-3d-generation-ceafc9f6]]"
   - "[[hyper3d-changelog-latest-rodin-updates-new-features-0b754bd2]]"
-last_updated: 2026-11-17
-last_verified: 2026-11-17
+  - "[[it-s-leaving-us-rodin-gen-1-5-farewell-f2819db3]]"
+last_updated: 2026-12-16
+last_verified: 2026-12-16
 freshness_window_days: 30
 profile: tool
 modality: 3d
@@ -17,8 +18,8 @@ model_ids: ["rodin-gen-2.5"]
 access: ["web", "api"]
 open_weights_license: unknown
 hardware_floor: unknown
-pricing: "Free $0/mo (direct credits $1.5/credit); Creator $30/mo ($24/mo billed yearly); Business $120/mo ($96/mo billed yearly, adds full API access); Enterprise custom; API usage-based from 0.5 credits/generation (2026-10-30)"
-pricing_source: "[[pricing-plans-for-ai-3d-generation-ceafc9f6]]"
+pricing: "Free $0/mo (direct credits $1.5/credit; Rodin Gen-2.5 Extreme-Low and Low tiers free for non-subscribers from 2026-12-23); Creator $30/mo ($24/mo billed yearly); Business $120/mo ($96/mo billed yearly, adds full API access); Enterprise custom; API usage-based from 0.5 credits/generation (2026-12-16)"
+pricing_source: "[[it-s-leaving-us-rodin-gen-1-5-farewell-f2819db3]]"
 commercial_use: paid plans include commercial-use rights for generated models (games/products/client projects); Rodin output use not limited by vendor; ChatAvatar output needs separate purchased licence (2026-11-17)
 commercial_use_source: "[[hyper3d-rodin-terms-of-service-fdae09c1]]"
 status: active
@@ -51,6 +52,11 @@ Commercial-use terms are not stated in the ingested pricing source; that gap is 
 > Choose a motion preset to get moving, then fine-tune the animation with interactive controls. [[hyper3d-changelog-latest-rodin-updates-new-features-0b754bd2]]
 
 > If you use Rodin to generate Output, we will not limit your use of such Output, subject to any restrictions set forth in these Agreements, the Applicable Laws and any third-party terms. Paid plans include commercial-use rights, so you can use generated models in games, products, and client projects. [[hyper3d-rodin-terms-of-service-fdae09c1]]
+
+**Free tier expansion for Gen-2.5 Extreme-Low and Low (from 2026-12-23).** When Rodin Gen-1.5 retires on December 23, 2026, the vendor is expanding the free tier to include Gen-2.5 Extreme-Low and Low generation tiers for non-subscribers, while paid plans retain access to higher-quality tiers [[it-s-leaving-us-rodin-gen-1-5-farewell-f2819db3]].
+
+> On December 23, 2026, Rodin Gen-1.5 will officially retire from the Hyper3D platform. With this change, two generation tiers of Rodin Gen-2.5, Extreme-Low and Low, will be free for non-subscribers. [[it-s-leaving-us-rodin-gen-1-5-farewell-f2819db3]]
+
 ## Disputes
 
 _no contradictions or gaps known yet (last reviewed: 2026-10-30)_
