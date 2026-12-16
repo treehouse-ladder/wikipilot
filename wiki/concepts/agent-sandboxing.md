@@ -2,6 +2,8 @@
 title: Agent Sandboxing
 kind: concept
 sources:
+  - "[[release-v2-1-347-anthropics-claude-code-8d0fc907]]"
+  - "[[release-v2-1-348-anthropics-claude-code-41881323]]"
   - "[[release-v2-1-323-anthropics-claude-code-8427d4fe]]"
   - "[[release-v2-1-321-anthropics-claude-code-ace31f3b]]"
   - "[[sandlock-confining-ai-agent-code-with-unprivileged-linux-primitives-6c9c9e93]]"
@@ -33,7 +35,7 @@ sources:
   - "[[release-0-168-0-openai-codex-6cfc942e]]"
   - "[[release-v2-1-326-anthropics-claude-code-4e2b4f15]]"
   - "[[external-sandboxes-for-coding-agents-e45fd791]]"
-last_updated: 2026-11-21
+last_updated: 2026-12-16
 last_verified: 2026-09-21
 freshness_window_days: 30
 ---
@@ -157,6 +159,12 @@ The same release adds `engines["claude-code"]` to `plugin.json`, so plugins outs
 > Code executed by the agent runs inside a dedicated sandbox while the agent itself lives outside of that sandbox. [[external-sandboxes-for-coding-agents-e45fd791]]
 
 > The sandboxes also include an optional allow-list proxy for HTTP/HTTPS traffic, plus a credential replacement mechanism so the agent can make authenticated calls without holding the secret. [[external-sandboxes-for-coding-agents-e45fd791]]
+
+**Claude Code v2.1.347 / v2.1.348 (2026-12-16): wrapper-bypass closure and a hard destructive-`rm` floor.** v2.1.347 makes three breaking permission changes: Bash allow rules such as `Bash(rm *)` / `Bash(sed *)` no longer cover those commands when `xargs` runs them, a built-in check refuses to `rm` the home folder, whole disk, or a top-level system folder on macOS/Linux/WSL even inside a script, and Agent SDK apps plus Claude Code GitHub Actions now need permission for read-only Bash with shell syntax such as `$` or brackets [[release-v2-1-347-anthropics-claude-code-8d0fc907]]. The `xargs` change is the allow-rule mirror of v2.1.323's fix for deny/ask rules missing `sudo`/`env` wrappers above. It is the same "allowed tools reachable through other execution paths" gap HarnessSecurity-Bench describes, closed one wrapper at a time. v2.1.348 smooths the usability cost: in `claude -p` and `dontAsk` mode, when a rule allows a program but not through `xargs`, Claude now runs the program directly instead of giving up [[release-v2-1-348-anthropics-claude-code-41881323]]. The rest of the trail is tracked on [[agentic-coding]].
+
+> Changed (breaking) Bash allow rules such as `Bash(rm *)` and `Bash(sed *)` to no longer cover those commands when `xargs` runs them: they now ask, or are refused in `claude -p` [[release-v2-1-347-anthropics-claude-code-8d0fc907]]
+
+> Improved `claude -p` and `dontAsk` mode: when a permission rule allows a program but not through `xargs`, Claude now runs the program directly instead of giving up [[release-v2-1-348-anthropics-claude-code-41881323]]
 
 ## Disputes
 

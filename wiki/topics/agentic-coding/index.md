@@ -1,8 +1,10 @@
 ---
 title: Agentic coding tools and harnesses
 kind: topic
-last_updated: 2026-12-14
+last_updated: 2026-12-16
 sources:
+  - "[[release-v2-1-347-anthropics-claude-code-8d0fc907]]"
+  - "[[release-v2-1-348-anthropics-claude-code-41881323]]"
   - "[[donating-agent-skills-to-the-agentic-ai-foundation-bdc7b775]]"
   - "[[introducing-gemini-4-neon-fd9bebbf]]"
   - "[[antigravity-cli-coding-agent-index-score-performance-price-a0d47cb6]]"
@@ -594,6 +596,33 @@ The agentic-coding category reached visible convergence in mid-2026 and has sinc
 > Restrictions on a shared capability can block legitimate work as well as malicious work, and allowed tools can leave unauthorized operations reachable through other execution paths. [[harnesssecurity-bench-do-security-mechanisms-really-protect-coding-agent-harnesses-22562821]]
 
 ## Recent updates
+
+### Updates 2026-12-16
+
+**Claude Code v2.1.347 and v2.1.348 — breaking permission/sandbox tightening, an MCP skills/tasks expansion, and a fast 347→348 gateway hotfix.** Two new stable releases land on top of the v2.1.346 this page tracked through 2026-12-14; both continue the governance + hardening + multi-agent cadence without moving the current-state picture, so the Summary view is left untouched.
+
+**v2.1.347 — three breaking permission changes plus MCP surface growth** [[release-v2-1-347-anthropics-claude-code-8d0fc907]]. Bash allow rules like `Bash(rm *)` / `Bash(sed *)` no longer cover those commands when `xargs` runs them, closing an `xargs`-wrapping allow-rule bypass; a built-in check now refuses to `rm` the home folder, whole disk, or a top-level system folder on macOS/Linux/WSL even inside a script; and Agent SDK apps plus Claude Code GitHub Actions now require permission for read-only Bash with shell syntax (`$`, brackets). On the MCP surface it adds skills from MCP servers (beta) on Bedrock/Vertex/Foundry behind a `disableDirectMcpSkills=false` admin gate, and MCP tasks (long-running tool calls) in forks and in VS Code/Desktop subagents. A fix relevant to this very routine: subagents can again write `.md` files whose names start with report/summary/findings/analysis [[release-v2-1-347-anthropics-claude-code-8d0fc907]].
+
+> Changed (breaking) Bash allow rules such as `Bash(rm *)` and `Bash(sed *)` to no longer cover those commands when `xargs` runs them: they now ask, or are refused in `claude -p` [[release-v2-1-347-anthropics-claude-code-8d0fc907]]
+
+> Added a check on macOS, Linux and WSL that refuses to `rm` your home folder, the whole disk or a top-level system folder, even in a script; not on self-hosted runners or with a temporary config folder [[release-v2-1-347-anthropics-claude-code-8d0fc907]]
+
+> Added MCP tasks (long-running tool calls) in forks, in subagents in VS Code and Claude Desktop, and in both apps on Bedrock, Vertex and Foundry; `CLAUDE_CODE_DISABLE_MCP_TASKS=1` turns them off [[release-v2-1-347-anthropics-claude-code-8d0fc907]]
+
+**v2.1.348 — hotfixes the 347 gateway regression and tightens auto-memory and the plugin supply chain** [[release-v2-1-348-anthropics-claude-code-41881323]]. It fixes a severe 347 regression in which every message failed behind a gateway/cloud proxy that refused a new beta header with a 403. Two auto-mode over-refusal (fail-closed usability) bugs are fixed: auto mode was blocking plan steps the user had just approved, and was refusing a first edit to common files like `package.json` merely because a `PreToolUse`/`PermissionRequest` hook mentioned them (a 2.1.346 regression). Security-adjacent: auto memory no longer silently drops passwords/codes the user had asked it to remember (a bug present in 2.1.341–2.1.346), and `MEMORY.md` is no longer presented to Claude as strict instructions — strict rules now belong in `CLAUDE.md`. Plugin marketplace updates no longer delete the user's own unpushed changes (they move to `~/.claude/plugins/.trash`), narrowing a config/plugin supply-chain data-loss path [[release-v2-1-348-anthropics-claude-code-41881323]].
+
+> Fixed every message failing on newer models behind a gateway or cloud proxy that refuses a new beta header with a 403 naming it (regression in 2.1.347) [[release-v2-1-348-anthropics-claude-code-41881323]]
+
+> Fixed Claude removing passwords and codes from auto memory after you had asked it to remember them, in conversations started on 2.1.341 through 2.1.346 [[release-v2-1-348-anthropics-claude-code-41881323]]
+
+> Changed auto memory so that `MEMORY.md` is no longer presented to Claude as instructions it must follow exactly; put strict rules in `CLAUDE.md` [[release-v2-1-348-anthropics-claude-code-41881323]]
+
+**Coverage gaps (found in-window but not ingestable this run — source hosts policy-blocked through the proxy, hard 403, do-not-retry):**
+1. **arXiv:2612.16984 "Can Coding Agents Build Search Engines?"** (submitted 2026-12-10) — flagged on 2026-12-11 and 2026-12-13 and still unreachable (arxiv.org is a hard policy denial this session). Web search surfaces the key findings: a 47-task "Search-Engine Bench" over the modern search stack (pipelines, backbone-model training, RAG), with Claude Fable 5.2 + Claude Code the only configuration above 50 (~52.7 Score@1), and agent-built systems overfitting public validation sets then degrading on held-out queries. No page claim asserted pending first-party verbatim ingest.
+2. **Codex CLI 0.176.0–0.178.0** — developers.openai.com and the openai/codex release pages are policy-blocked (the raw CHANGELOG.md carries only an "Unreleased" section); trackers report 0.178.0 defaulting new chats to GPT-6.3 Astra and adding `/persistent`, `/goal`, and a custom MCP statusline. Unverified.
+3. **Cursor → "Grok Build" rebrand** — cursor.com is policy-blocked; the rebrand (Cursor desktop → Grok Build desktop; TUI → Grok Build TUI; multiplayer @Build steering) first flagged 2026-12-13 remains unconfirmed against first-party verbatim.
+
+This is an incremental run — no capability-frontier, leader, or best-practice shift — so the Summary view is left untouched.
 
 ### Updates 2026-12-14
 
@@ -4272,6 +4301,10 @@ lint stays quiet until each page actually exists:
 - [ ] Codex CLI 0.176.x / 0.177.x OpenTelemetry integration: does the OTel export via the managed gateway support arbitrary OTLP endpoints or only the managed gateway endpoint, and what is the per-session span overhead relative to the existing `--log` flag on long-running agentic tasks?
 - [ ] arXiv:2612.16984 "Can Coding Agents Build Search Engines?" (2026-12-11, fetch blocked): what benchmark does the paper use, what models does it evaluate, and do the evaluation tasks resemble RAG/indexing pipeline construction relevant to the agentic-coding topic's scope?
 - [ ] Cursor → "Grok Build" rebrand (reported effective 2026-12-07): does the rebrand signal an exclusive distribution deal with xAI or a co-branding arrangement, and what happens to Cursor's existing Claude/GPT-4 model routing — does "Grok Build" become the default model or remain one option among many?
+- [ ] Does v2.1.347's removal of `xargs`-wrapped Bash allow-rule coverage [[release-v2-1-347-anthropics-claude-code-8d0fc907]] close the general class of allow-rule-wrapping bypasses (e.g. `env`, `nice`, `timeout`, `find -exec`), or only the `xargs` path?
+- [ ] Did the v2.1.348-fixed auto-memory bug — Claude removing passwords/codes the user had asked it to remember in conversations started on 2.1.341–2.1.346 [[release-v2-1-348-anthropics-claude-code-41881323]] — only drop those secrets, or could the same auto-memory path have written them somewhere readable before removal?
+- [ ] Does v2.1.348 demoting `MEMORY.md` from strict instructions to non-binding memory [[release-v2-1-348-anthropics-claude-code-41881323]] reduce the rule-file prompt-injection surface (package-hallucination via AGENTS.md/CLAUDE.md), or merely concentrate strict-rule trust back onto CLAUDE.md, the file those attacks already target?
+- [ ] The thrice-flagged arXiv:2612.16984 "Can Coding Agents Build Search Engines?" still needs first-party ingest once arxiv.org is reachable — does the WebSearch-reported Claude Fable 5.2 + Claude Code lead (~52.7 Score@1) and the public-validation-set overfitting finding hold against the full PDF's Table 1?
 
 ## See also
 
