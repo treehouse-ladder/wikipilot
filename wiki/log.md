@@ -2,6 +2,34 @@
 
 Chronological, append-only record of every routine run. Parseable with `grep "^## \[" wiki/log.md`.
 
+## [2026-12-17] daily | 6 topics — 11 sources, 15 pages
+
+6 topics processed: agentic-coding (3 sources), frontier-models (1 source), games-of-note (5 sources), game-music (0 sources), ai-in-game-dev (0 sources), generative-media-models (2 sources). PRs: #1329, #1330, #1331, #1332, #1333, #1334. Report: #1335.
+
+## [2026-12-17] daily | generative-media-models — 2 sources, 3 pages
+
+Google DeepMind Lyria 4 launched (new entity [[lyria-4]]): pro-quality music co-production with style/mood/tempo control, free via AI Studio and YouTube's Dream Track. Baidu Unlimited-SVG (new entity [[unlimited-svg]]): open-weight image-to-SVG via reasoning model, 15% better SVG-Bench than prior SOTA. [[audio-tools]] and [[image-tools]] comparisons updated.
+
+## [2026-12-17] daily | games-of-note — 5 sources, 1 page
+
+Marathon free starter edition at 1-year anniversary. Xbox spin-off process predicted 2027. Sony ending physical disc manufacturing (< 1 year notice to publishers). 50 000+ industry layoffs visualized. Classic Halo lead joins Activision's new Halo project.
+
+## [2026-12-17] daily | game-music — 0 sources, 1 page
+
+Re-confirmed current state. No new sources ingested.
+
+## [2026-12-17] daily | ai-in-game-dev — 0 sources, 2 pages
+
+Re-confirmed current state; minor cross-page sweep touches. No new sources ingested.
+
+## [2026-12-17] daily | frontier-models — 1 source, 1 page
+
+DeepSeek V4-1 Flash 1214 released: improved autonomy for agentic tasks, reduced user effort in multi-step workflows.
+
+## [2026-12-17] daily | agentic-coding — 3 sources, 2 pages
+
+Claude Code v2.1.349–351 released: concurrent subagent default raised 20→64, branch-creation/deletion tools, background task improvements. [[parallel-subagents]] concept page updated.
+
 ## [2026-12-16] daily | 6 topics — 10 sources, 28 pages
 
 6 topics processed: agentic-coding (2 sources), frontier-models (2 sources), games-of-note (1 source), game-music (0 sources), ai-in-game-dev (3 sources), generative-media-models (2 sources). PRs: #1322, #1323, #1324, #1325, #1326, #1327. Report: #1328.

@@ -125,6 +125,8 @@ This file is **LLM-write, human-read**. Do not hand-edit; routines maintain it.
 - [[flux-3-1-video]]
 - [[ideogram-4-6-dev]]
 - [[sana-video]]
+- [[lyria-4]]
+- [[unlimited-svg]]
 
 ## Comparisons
 
@@ -1874,6 +1876,17 @@ This file is **LLM-write, human-read**. Do not hand-edit; routines maintain it.
 - [[nano-banana-2-1-text-to-image-api-on-fal-76f8d675]]
 - [[seedream-5-0-pro-api-multimodal-ai-image-model-12934420]]
 - [[stable-audio-vs-suno-udio-elevenlabs-mubert-and-lyria-licensing-export-rights-and-self-hosting-compared-3b88bdac]]
+- [[release-v2-1-349-anthropics-claude-code-a1e774bd]]
+- [[release-v2-1-350-anthropics-claude-code-6992a219]]
+- [[release-v2-1-351-anthropics-claude-code-5ead5662]]
+- [[deepseek-v4-1-flash-1214-more-autonomy-less-effort-f6243db8]]
+- [[marathon-is-getting-a-free-starter-edition-for-its-one-year-anniversary-593eef8d]]
+- [[xbox-will-begin-spin-off-process-in-2027-analyst-predicts-c1daf732]]
+- [[sony-marches-forward-with-killing-playstation-discs-giving-companies-less-than-a-year-to-put-new-orders-in-f8796173]]
+- [[watch-over-50-000-video-game-layoffs-in-less-than-three-minutes-096292f7]]
+- [[classic-halo-lead-is-now-helping-build-activisions-new-halo-af21f963]]
+- [[lyria-4-evolving-music-generation-into-co-production-4301242b]]
+- [[baidu-unlimited-svg-59a89b43]]
 
 ## 2026-09-29
 
@@ -2465,3 +2478,25 @@ _none_
 
 ### New reports
 - [[2026-12-11]]
+
+## 2026-12-17
+
+### New entities
+- [[lyria-4]]
+- [[unlimited-svg]]
+
+### New sources
+- [[release-v2-1-349-anthropics-claude-code-a1e774bd]]
+- [[release-v2-1-350-anthropics-claude-code-6992a219]]
+- [[release-v2-1-351-anthropics-claude-code-5ead5662]]
+- [[deepseek-v4-1-flash-1214-more-autonomy-less-effort-f6243db8]]
+- [[marathon-is-getting-a-free-starter-edition-for-its-one-year-anniversary-593eef8d]]
+- [[xbox-will-begin-spin-off-process-in-2027-analyst-predicts-c1daf732]]
+- [[sony-marches-forward-with-killing-playstation-discs-giving-companies-less-than-a-year-to-put-new-orders-in-f8796173]]
+- [[watch-over-50-000-video-game-layoffs-in-less-than-three-minutes-096292f7]]
+- [[classic-halo-lead-is-now-helping-build-activisions-new-halo-af21f963]]
+- [[lyria-4-evolving-music-generation-into-co-production-4301242b]]
+- [[baidu-unlimited-svg-59a89b43]]
+
+### New reports
+- [[2026-12-17]]

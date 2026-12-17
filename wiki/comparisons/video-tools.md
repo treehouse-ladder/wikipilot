@@ -16,7 +16,7 @@ comparison_of:
 - pixverse-v6-max
 freshness_window_days: 30
 kind: comparison
-last_updated: 2026-12-16
+last_updated: 2026-12-17
 last_verified: 2026-10-25
 sources: []
 title: Video generation tools
