@@ -13,8 +13,8 @@ sources:
   - "[[tripo-v3-0-ultra-official-release-a-new-benchmark-in-ai-3d-creation-ebab3953]]"
   - "[[tripo-h3-5-preview-a-new-standard-for-true-fidelity-and-3d-printability-c5bd4825]]"
   - "[[important-notice-changes-to-the-tripo-api-asset-retention-policy-e9a12e55]]"
-last_updated: 2026-12-16
-last_verified: 2026-12-16
+last_updated: 2026-12-17
+last_verified: 2026-12-17
 freshness_window_days: 30
 profile: tool
 modality: 3d
