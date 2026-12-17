@@ -1,8 +1,11 @@
 ---
 title: Agentic coding tools and harnesses
 kind: topic
-last_updated: 2026-12-16
+last_updated: 2026-12-17
 sources:
+  - "[[release-v2-1-349-anthropics-claude-code-a1e774bd]]"
+  - "[[release-v2-1-350-anthropics-claude-code-6992a219]]"
+  - "[[release-v2-1-351-anthropics-claude-code-5ead5662]]"
   - "[[release-v2-1-347-anthropics-claude-code-8d0fc907]]"
   - "[[release-v2-1-348-anthropics-claude-code-41881323]]"
   - "[[donating-agent-skills-to-the-agentic-ai-foundation-bdc7b775]]"
@@ -596,6 +599,27 @@ The agentic-coding category reached visible convergence in mid-2026 and has sinc
 > Restrictions on a shared capability can block legitimate work as well as malicious work, and allowed tools can leave unauthorized operations reachable through other execution paths. [[harnesssecurity-bench-do-security-mechanisms-really-protect-coding-agent-harnesses-22562821]]
 
 ## Recent updates
+
+### Updates 2026-12-17
+
+**Claude Code v2.1.349–v2.1.351 — an MCP-events + built-in-docs-plugin feature release, a concurrent-subagent default raise (20→64), continued sandbox/permission hardening, and two bug-fix tails; plus three still-blocked in-window gaps.** Three new stable Claude Code releases land on top of the v2.1.348 this page tracked through 2026-12-16; the cadence stays governance + hardening + multi-agent and the current-state picture is unchanged, so the Summary view is left untouched.
+
+**v2.1.349 — MCP event subscriptions, a Claude Platform docs plugin, and a higher concurrent-subagent ceiling** [[release-v2-1-349-anthropics-claude-code-a1e774bd]]. Sessions can now subscribe to events from MCP servers (opt-in beta on Pro/Max/Ultra), and a built-in Claude Platform plugin searches the Claude API docs as you build; a sign-in prompt now appears mid-tool-call when an MCP server or claude.ai connector asks for auth, and `CLAUDE_CODE_WEB_SEARCH_MODEL` picks the web-search model. On the multi-agent surface the default limit on subagents running at once in a session rose from 20 to 64 (32 with ≤4 GB memory), overridable via `CLAUDE_CODE_MAX_CONCURRENT_SUBAGENTS` — a 3.2x raise of the concurrency ceiling v2.1.217 originally set at 20 (see [[parallel-subagents]]). Sandbox/permission hardening continues: the sandbox network prompt now fails an un-allowed site at once (card after the turn), `git status`/`diff`/`log` ask first except in auto mode inside a trusted subfolder, and a breaking self-hosted-runner change ignores a repo agent named like a built-in (e.g. `Explore`). Multi-agent reliability fixes: subagents can now stop the background agents they started, no longer mix up facts between web pages fetched simultaneously, and a resumed session is told a command may already have run after a mid-reply crash.
+
+> Changed the default limit on subagents running at once in a session from 20 to 64, or 32 with 4 GB of memory or less; set `CLAUDE_CODE_MAX_CONCURRENT_SUBAGENTS` to choose another [[release-v2-1-349-anthropics-claude-code-a1e774bd]]
+
+> Added subscribing to events from MCP servers (opt-in beta on Pro, Max and Ultra). [[release-v2-1-349-anthropics-claude-code-a1e774bd]]
+
+**v2.1.350 and v2.1.351** are each "Bug fixes and reliability improvements" only, with no tracked feature or security changes [[release-v2-1-350-anthropics-claude-code-6992a219]] [[release-v2-1-351-anthropics-claude-code-5ead5662]].
+
+> Bug fixes and reliability improvements [[release-v2-1-351-anthropics-claude-code-5ead5662]]
+
+**Coverage gaps (found in-window but not ingestable with first-party verbatim this run — source hosts policy-blocked through the proxy, hard 403, do-not-retry; verbatim Claude Code text was obtained from `raw.githubusercontent.com` instead):**
+1. **Codex CLI 0.178.0** (tagged 2026-12-15) — openai/codex release pages and developers.openai.com are policy-blocked (the raw `CHANGELOG.md` carries only an "Unreleased" stub). Third-party trackers report new chats defaulting to GPT-6.3 Astra for eligible accounts, and `/goal` working with a persistent-reasoning mode giving the model up to ~24 hours per turn to use tools, plus several same-day usage/capacity regression reports. Unverified — no page claim asserted.
+2. **Cursor → "Grok Build" rebrand** — cursor.com is policy-blocked; third-party coverage says the rebrand (announced ~2026-11-30 after SpaceX's August acquisition of Cursor) renamed the Cursor desktop app to Grok Build and switched `@Cursor` mentions to `@Build` from 2026-12-07. The wiki already tracks the open-sourced Grok Build harness ([[grok-build-is-now-open-source-9efc9cea]]); the Cursor-product rebrand itself remains unconfirmed against first-party verbatim.
+3. **arXiv:2612.16984 "Can Coding Agents Build Search Engines?"** (submitted 2026-12-10) — arxiv.org remains a hard policy denial; flagged on 2026-12-11/13/16 and still unreachable.
+
+This is an incremental run — no capability-frontier, leader, or best-practice shift — so the Summary view is left untouched.
 
 ### Updates 2026-12-16
 
@@ -3900,6 +3924,9 @@ lint stays quiet until each page actually exists:
 
 ## Open questions
 
+- [ ] Codex 0.178.0's reported persistent-goal mode gives GPT-6.3 Astra up to ~24 hours per turn to use tools and retry approaches — how does an unbounded-duration single turn interact with the dynamic-concurrency cost findings ([[when-sub-agents-work-in-parallel-the-promises-and-pitfalls-of-dynamic-concurrency-in-long-horizon-coding-tasks-4a00350d]]) and with hard-budget-cap governance, and does it ship a per-turn spend ceiling? (unverified; openai/codex release pages policy-blocked this run)
+- [ ] Does Claude Code v2.1.349's MCP server event-subscription beta broaden the runtime tool-output trust surface the page's prompt-injection cluster tracks — can a subscribed MCP event stream inject instructions outside the per-tool-call permission check that auto mode validates? [[release-v2-1-349-anthropics-claude-code-a1e774bd]]
+- [ ] Does the Cursor → Grok Build product rebrand change the sandbox/permission or secret-handling model of the Cursor coding agent the wiki tracks, or is it a brand/UI change only? (unconfirmed against first-party verbatim — cursor.com policy-blocked this run)
 - [ ] Does Claude Code v2.1.329's new Code Mode hook-error default — a PreToolUse hook that errors no longer blocks the script's tool call unless `"onFailure": "block"` is set explicitly [[release-v2-1-329-anthropics-claude-code-f3d370a5]] — open a supervision gap relative to the fail-closed direction of earlier permission/sandbox releases, for operators who relied on an erroring hook to halt a Code Mode script?
 - [ ] Does v2.1.319's removal of the local-classifier fallback behind gateways (auto mode now asks-about-or-denies calls the server cannot verify) [[release-v2-1-319-anthropics-claude-code-7cf21137]] actually close the safety gap raised for the Bedrock/Vertex/Foundry local-classifier default [[release-v2-1-273-anthropics-claude-code-6726c9df]], or does failing closed merely convert the weaker-classifier risk into an availability/usability regression that pressures users toward CLAUDE_CODE_AUTO_MODE_SERVER=0?
 - [ ] What is the prompt-injection / exfiltration blast radius of Cursor's Grok-Voice-backed voice agent that can hand coding work to the chat agent mid-run [[voice-chat-with-agents-cursor-c9e26081]] — does the voice channel inherit the same sandbox/permission tier as the edit-loop agent, and can an instruction routed through spoken input bypass text-layer injection checks?
