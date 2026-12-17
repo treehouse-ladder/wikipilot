@@ -13,6 +13,7 @@ sources:
   - "[[changelog-codex-openai-developers-afbd4293]]"
   - "[[fable-s-judgement-e36be334]]"
   - "[[beyond-resolution-rates-behavioral-drivers-of-coding-agent-success-and-failure-fdcb2bd4]]"
+  - "[[release-v2-1-349-anthropics-claude-code-a1e774bd]]"
   - "[[the-new-gpt-5-6-family-luna-terra-sol-195d8ae2]]"
   - "[[rewriting-bun-in-rust-15a50b3d]]"
   - "[[claude-code-release-notes-98ffc52d]]"
@@ -36,7 +37,7 @@ sources:
   - "[[verifying-coordination-in-parallel-coding-agents-np-bench-and-a-scheduling-planner-d4e3b3d8]]"
   - "[[release-v2-1-326-anthropics-claude-code-4e2b4f15]]"
   - "[[harnesstax-how-much-does-the-harness-matter-for-coding-agents-ab32577a]]"
-last_updated: 2026-12-06
+last_updated: 2026-12-17
 last_verified: 2026-09-04
 freshness_window_days: 30
 ---
@@ -165,12 +166,17 @@ Claude Code v2.1.271 (2026-09-14) adds a subagent context-hygiene control, `omit
 
 > Enabling subagents in Codex increases the cost by 3.0x on Terminal-Bench 2.0 without improving the success rate. [[harnesstax-how-much-does-the-harness-matter-for-coding-agents-ab32577a]]
 
+**Claude Code v2.1.349 raises the concurrent-subagent default from 20 to 64 (December 2026).** The session-wide concurrency cap this page tracks — introduced at a default of 20 in v2.1.217 — is raised to 64 (or 32 on machines with ≤4 GB of memory), still overridable via `CLAUDE_CODE_MAX_CONCURRENT_SUBAGENTS` [[release-v2-1-349-anthropics-claude-code-a1e774bd]]. This 3.2x raise of the fan-out ceiling is a platform-capacity change, not a change to the dynamic-workflow planning guideline (still "aim for fewer than 15 agents" [[claude-code-release-notes-98ffc52d]]): the concurrency cap governs how many spawned agents may execute simultaneously, while the medium-size guideline governs how many a workflow should plan. The same release also fixes two subagent-reliability bugs load-bearing for fan-out — subagents could not previously stop the background agents they started, and could mix up facts between web pages fetched at the same time [[release-v2-1-349-anthropics-claude-code-a1e774bd]].
+
+> Changed the default limit on subagents running at once in a session from 20 to 64, or 32 with 4 GB of memory or less; set `CLAUDE_CODE_MAX_CONCURRENT_SUBAGENTS` to choose another [[release-v2-1-349-anthropics-claude-code-a1e774bd]]
+
 ## Disputes
 
 - [[build-programmatic-agents-with-the-cursor-sdk-fe66773e]] (cited on this page) attributes nested subagent nesting to the **2026-06-04** Cursor SDK release; [[custom-stores-custom-tools-and-auto-review-for-the-cursor-sdk-7da739cc]] (cited on the agentic-coding topic page) attributes the same Cursor SDK nested subagent feature to **2026-06-10**, framing both Claude Code and Cursor SDK as shipping "within 24 hours of each other on 2026-06-10." Status: unresolved — both sources are primary-source Cursor/Anthropic documentation; the date discrepancy is either a staging/preview vs GA distinction, or a documentation error on one source. (Confidence: medium; sweep: 2026-08-16)
 
 ## Open questions
 
+- [ ] Does raising the default concurrent-subagent ceiling to 64 (v2.1.349) risk encouraging over-fan-out on bounded tasks — where [[when-sub-agents-work-in-parallel-the-promises-and-pitfalls-of-dynamic-concurrency-in-long-horizon-coding-tasks-4a00350d]] found dynamic concurrency is flat-to-negative at 1.4–3.3x the token cost — or is the raised ceiling purely long-horizon headroom decoupled from the "fewer than 15 agents" planning default? [[release-v2-1-349-anthropics-claude-code-a1e774bd]]
 - [ ] Does direct KV-cache synthesis (Parallel-Synthesis) hold up when worker branches used different system prompts or models, or does it require homogeneous workers to share a cacheable prefix?
 - [ ] Does a fork-default subagent's inherited prompt cache [[claude-code-v2-1-230-to-v2-1-232-major-updates-sub-agent-fork-defaults-and-cross-session-mentions-2308d6cf]] survive the parent editing a file mid-run, or does fork-by-default simply make the cache-invalidation cliff the default failure mode for delegated work?
 - [ ] Cross-session SendMessage shares only thin text, never context [[message-your-other-claude-code-sessions-90ee76df]] — is there any prompt-cache or context sharing between independent peer sessions, or must each peer re-derive shared context from scratch, setting a coordination-cost floor for multi-session (as opposed to spawn-tree) workflows?
