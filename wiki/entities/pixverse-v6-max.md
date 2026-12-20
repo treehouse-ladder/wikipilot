@@ -20,7 +20,7 @@ arena_rank: []
 arena_rank_source: []
 aliases: ["PixVerse V6 Max", "PixVerse V6", "PixVerse"]
 sources: ["[[pixverse-v6-max-image-to-video-api-on-fal-ea541eaa]]"]
-last_updated: 2026-12-16
+last_updated: 2026-12-20
 last_verified: 2026-12-16
 freshness_window_days: 30
 ---
@@ -42,6 +42,7 @@ On fal the image-to-video endpoint is billed per second of generated video, scal
 ## Disputes
 
 _no contradictions or gaps known yet (last reviewed: 2026-12-16)_
+- [[pixverse-v6-max]] frontmatter claims access includes a direct vendor `api` (`access: ["fal", "api"]`); [[generative-media-models]] claims PixVerse V6 Max is currently fal-only with no direct API confirmed. The only cited source, [[pixverse-v6-max-image-to-video-api-on-fal-ea541eaa]], is a fal page and states no direct API, so `api` looks unsourced. Status: unresolved (confidence: low; sweep: 2026-12-20)
 
 ## Open questions
 

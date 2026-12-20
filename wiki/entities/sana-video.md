@@ -4,7 +4,7 @@ kind: entity
 aliases: ["SANA-Video", "SANA Video 2.5"]
 sources:
   - "[[sana-video-2-5-scaling-hybrid-linear-attention-for-efficient-audio-video-generation-8c0f5e3c]]"
-last_updated: 2026-12-14
+last_updated: 2026-12-20
 last_verified: 2026-12-14
 freshness_window_days: 30
 profile: tool
@@ -51,6 +51,8 @@ For agentic game-dev pipelines, SANA-Video 2.5 is notable as the first clearly A
 ## Disputes
 
 _no contradictions or gaps known yet (last reviewed: 2026-12-14)_
+- [[sana-video]] Summary claims it is "the first clearly Apache-licensed model in this class" with joint video + audio (uncited); [[magi-2-preview-326020b4]] (ingested 2026-12-03) and [[ltx-2-3-open-source-video-generation-by-lightricks-11c20d31]] (ingested 2026-12-08) claim Apache-2.0 models with audio. Status: unresolved (confidence: medium; sweep: 2026-12-20)
+- `commercial_use` claims "Apache 2.0 — commercial use allowed" ([[sana-video-2-5-scaling-hybrid-linear-attention-for-efficient-audio-video-generation-8c0f5e3c]]), but that source limits Apache 2.0 to the SANA weights, says third-party components keep their own licenses, and names the MiniMax-H3 waveform VAE; [[minimaxai-minimax-h3-hugging-face-1f0e60fd]] and [[videorebirthai-hyperflow-h3-flash-hugging-face-0d64e297]] place that VAE under the territory-restricted MiniMax H3 Community License (not licensed in the EU, UK, South Korea or the US without authorization). Status: unresolved (confidence: medium; sweep: 2026-12-20)
 
 ## Open questions
 

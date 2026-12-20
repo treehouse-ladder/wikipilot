@@ -4597,3 +4597,7 @@ All 6 topic PRs merged: game-music (#1115, 0 sources), agentic-coding (#1116, 2 
 ## [2026-12-13] health | weekly sweep — 16 disputes filed
 
 16 disputes filed across 14 pages (3 high, 7 medium, 6 low confidence). Key disputes: HarnessTax vs SWE-Bench Mobile/Claw-SWE-Bench on harness impact; Seedance 2.5 I2V board confusion (with-audio vs silent); Mirelo SFX v1.6 redirect target ambiguity; Hy3D 3.6 existence vs missing open-question; model-version discrepancies (Meshy 7.5, MiMo v2.5-pro AA index, MiniMax H3 Elo). 93 stale pages. 0 lint errors. 6 new tool entities this week. PR #1304.
+
+## [2026-12-20] health | weekly sweep — 18 disputes filed
+
+18 dispute entries across 11 pages (Gemini 4 Neon 61/62, Tripo/Meshy release dates, Kling 4.0 API availability, SANA licensing, stale frontier-models #2). Report: wiki/reports/health-2026-12-20.md.

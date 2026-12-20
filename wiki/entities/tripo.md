@@ -13,7 +13,7 @@ sources:
   - "[[tripo-v3-0-ultra-official-release-a-new-benchmark-in-ai-3d-creation-ebab3953]]"
   - "[[tripo-h3-5-preview-a-new-standard-for-true-fidelity-and-3d-printability-c5bd4825]]"
   - "[[important-notice-changes-to-the-tripo-api-asset-retention-policy-e9a12e55]]"
-last_updated: 2026-12-17
+last_updated: 2026-12-20
 last_verified: 2026-12-17
 freshness_window_days: 30
 profile: tool
@@ -74,6 +74,8 @@ Tripo added **Agentic Canvas** (beta, early November 2026), a node-based workflo
 > v3.0 is priced by output topology: 35 credits for a triangle mesh, and 40 credits for a quad mesh (quad=true). [[changelog-tripo-developers-fe455299]]
 
 > API access is never bundled as an add-on feature to Subscription Plans; it requires a separate commercial contract and account setup. [[3d-assets-license-guide-scale-game-dev-with-tripo-ai-a3638764]]
+- [[tripo-ai-launches-p2-0-model-to-generate-native-quad-meshes-for-production-pipelines-55aa361e]] claims P2.0 is Tripo's current model (entity Summary); [[tripo-v3-0-ultra-official-release-a-new-benchmark-in-ai-3d-creation-ebab3953]] and [[tripo-h3-5-preview-a-new-standard-for-true-fidelity-and-3d-printability-c5bd4825]] claim later H-series models (H3.0, H3.5 Preview) have shipped. Status: unresolved (confidence: medium; sweep: 2026-12-20)
+- `last_release: 2026-12-14` rests on [[tripo-v3-0-ultra-official-release-a-new-benchmark-in-ai-3d-creation-ebab3953]], which states no date; [[tripo-h3-5-preview-a-new-standard-for-true-fidelity-and-3d-printability-c5bd4825]] already calls H3.1 an "earlier" model, so an H3.0 GA dated 2026-12-14 conflicts. Status: unresolved (confidence: medium; sweep: 2026-12-20)
 
 ## Open questions
 
