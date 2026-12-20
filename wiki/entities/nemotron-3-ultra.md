@@ -3,7 +3,7 @@ title: "NVIDIA Nemotron 3 Ultra"
 kind: entity
 aliases: ["Nemotron 3 Ultra", "nemotron-3-ultra", "NVIDIA Nemotron Ultra 550B"]
 sources: ["[[nemotron-3-ultra-announced-high-speed-leading-us-open-weights-intelligence-81a38c83]]", "[[nemotron-3-ultra-launches-june-4-the-first-open-frontier-model-built-for-agents-302459f4]]", "[[thinking-machines-has-released-inkling-the-new-leading-u-s-open-weights-model-4ae0655f]]"]
-last_updated: 2026-09-21
+last_updated: 2026-12-20
 last_verified: 2026-06-04
 freshness_window_days: 30
 aa_intelligence_index: 48
@@ -27,6 +27,8 @@ The GA launch is now confirmed on schedule [[nemotron-3-ultra-launches-june-4-th
 ## Disputes
 
 - Frontmatter `aa_intelligence_index: 48` (sourced from the v4.0 AA Index via [[nemotron-3-ultra-announced-high-speed-leading-us-open-weights-intelligence-81a38c83]]) conflicts with the body's v4.1 figure of 38 [[thinking-machines-has-released-inkling-the-new-leading-u-s-open-weights-model-4ae0655f]]. The v4.0→v4.1 AA Intelligence Index rescale is the known cause, but the frontmatter field is not version-tagged, creating an implicit version mismatch between the structured entity data and the prose. Status: unresolved — a human reviewer should decide whether to update the frontmatter to 38 (v4.1) or add a `aa_intelligence_index_version` annotation.
+- [[glm-5-2-is-the-new-leading-open-weights-model-on-the-artificial-analysis-intelligence-index-ef3ea3a0]] claims GLM-5.2 (51) is the leading open-weights model, which this page presents as the current frontier; [[glm-5-3-max-intelligence-performance-price-analysis-26ed0788]] claims GLM-5.3 (max) scores 60, and [[frontier-models]] reports Kimi K3 (v4.1 = 57) as the open-weights leader. Status: unresolved (confidence: medium; sweep: 2026-12-20)
+- [[thinking-machines-has-released-inkling-the-new-leading-u-s-open-weights-model-4ae0655f]] claims Inkling scores 41 on the AA Intelligence Index; [[upstage-solar-pro-4-benchmarks-and-analysis-9cbec43b]] claims Inkling (xhigh) scores 42. Possibly an effort-level difference or regrade. Status: unresolved (confidence: low; sweep: 2026-12-20)
 
 ## Open questions
 

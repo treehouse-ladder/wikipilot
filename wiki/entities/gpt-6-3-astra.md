@@ -19,7 +19,7 @@ sources:
   - "[[introducing-gpt-6-3-astra-c530ccf1]]"
   - "[[openai-gpt-6-3-astra-is-1-point-behind-claude-fable-5-2-at-4x-lower-cost-per-task-a784a530]]"
   - "[[agents-get-most-of-a-bankers-model-right-but-rarely-everything-that-matters-6173c9d0]]"
-last_updated: 2026-12-16
+last_updated: 2026-12-20
 last_verified: 2026-12-13
 freshness_window_days: 30
 ---
@@ -53,6 +53,7 @@ On Artificial Analysis's **ATLAS-Finance-AA** benchmark (launched 2026-12-14; AA
 ## Disputes
 
 - [[introducing-gpt-6-3-astra-c530ccf1]] claims GPT-6.3 Astra "outperforms both Gemini 4 Neon and Claude Fable 5.2" on Terminal-Bench 4.1; [[openai-gpt-6-3-astra-is-1-point-behind-claude-fable-5-2-at-4x-lower-cost-per-task-a784a530]] places Codex with GPT-6.3 Astra Max at 55 on the AA Coding Agent Index (5th place), behind Claude Code + Fable 5.2 (58). These use different evaluation frameworks (single-call Terminal-Bench vs multi-step coding-agent harness), so they are not directly contradictory, but the Terminal-Bench win does not translate to coding-agent leaderboard leadership. Status: unresolved — benchmark scope is the crux.
+- [[openai-gpt-6-3-astra-is-1-point-behind-claude-fable-5-2-at-4x-lower-cost-per-task-a784a530]] claims Gemini 4 Neon scores 62 (repeated here as "displacing Gemini 4 Neon (62) to #3"); [[google-continues-to-accelerate-its-release-cadence-with-gemini-4-neon-61858885]] claims 61 (xhigh), stored as `aa_intelligence_index: 61` on [[gemini-4-neon]]. Status: unresolved (confidence: medium; sweep: 2026-12-20)
 
 ## Open questions
 

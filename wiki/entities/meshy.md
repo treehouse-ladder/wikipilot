@@ -22,7 +22,7 @@ sources:
   - "[[meshy-api-pricing-9bbe364e]]"
   - "[[tencent-hy3d-3-6-released-2m-faces-8k-pbr-textures-34eb5a15]]"
   - "[[meshy-t3-preview-native-quad-topology-f0412697]]"
-last_updated: 2026-12-17
+last_updated: 2026-12-20
 last_verified: 2026-12-17
 freshness_window_days: 30
 profile: tool
@@ -153,6 +153,7 @@ Meshy expanded beyond mesh generation into motion: a **Video to Motion API** (De
 > Meshy is a hosted AI 3D-generation platform (web app plus API) whose current model line is Meshy 7.1 [[meshy]] (Summary)
 
 > In our comparison against Meshy 7.5 and Tripo H3.5, Hy3D 3.6's hard-surface panel edges and bevels were the crispest of the three, but its UV layout broke into tens of thousands of islands and its real 8K detail was below Meshy 7.5. [[tencent-hy3d-3-6-released-2m-faces-8k-pbr-textures-34eb5a15]]
+- [[meshy]] frontmatter/Summary claims Meshy T3 Preview was released 2026-12-13 (citing [[meshy-t3-preview-native-quad-topology-f0412697]]); [[ai-in-game-dev]] (Updates 2026-12-17 roster sweep) claims the Meshy API changelog lists T3 Preview on 2026-12-07. The trigger source states no date (2026-12-13 is its fetched_at) and no ingested excerpt states either. Status: unresolved (confidence: medium; sweep: 2026-12-20)
 
 ## Open questions
 

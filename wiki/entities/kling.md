@@ -6,7 +6,7 @@ sources:
   - "[[kling-4-0-and-4-0-flash-video-generation-models-launch-b0391b87]]"
   - "[[kling-api-pricing-fba30089]]"
   - "[[kling-4-5-api-mcp-ai-video-generator-1abc2f5d]]"
-last_updated: 2026-12-16
+last_updated: 2026-12-20
 last_verified: 2026-12-16
 freshness_window_days: 30
 profile: tool
@@ -45,6 +45,7 @@ Kling 4.0 (cinematic quality) and Kling 4.0 Flash (speed/cost) were Kuaishou's p
 ## Disputes
 
 _no contradictions or gaps known yet (last reviewed: 2026-10-26)_
+- [[kling-4-0-and-4-0-flash-video-generation-models-launch-b0391b87]] claims Kling 4.0 and 4.0 Flash are available via the Kling API and Replicate (released 2026-10-15); [[kling-api-pricing-fba30089]] claims Kling 4.0 is "Coming Soon" with API access not yet available. The entity Summary and `access: ["api", ...]` appear to rest on the first claim. Status: unresolved (confidence: high; sweep: 2026-12-20)
 
 ## Open questions
 
