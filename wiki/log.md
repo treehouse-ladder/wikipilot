@@ -4601,3 +4601,7 @@ All 6 topic PRs merged: game-music (#1115, 0 sources), agentic-coding (#1116, 2 
 ## [2026-12-20] health | weekly sweep — 18 disputes filed
 
 18 dispute entries across 11 pages (Gemini 4 Neon 61/62, Tripo/Meshy release dates, Kling 4.0 API availability, SANA licensing, stale frontier-models #2). Report: wiki/reports/health-2026-12-20.md.
+
+## [2026-12-27] health | weekly sweep — 2 disputes filed
+
+2 dispute entries across 2 pages (Opus 4.7 CyberGym rank vs cited leaderboard; State of Play June 2 vs 3 date). 105 stale pages, 0 lint errors, no creator tooling changes. Report: wiki/reports/health-2026-12-27.md.
