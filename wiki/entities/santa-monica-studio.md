@@ -1,11 +1,16 @@
 ---
-title: "Santa Monica Studio"
-kind: entity
-aliases: ["SMS", "Sony Santa Monica"]
-sources: ["[[god-of-war-laufey-brings-back-gow-feature-not-seen-in-13-years-06e41341]]", "[[god-of-war-laufey-for-ps5-revealed-and-its-co-star-is-a-cube-played-by-jack-quaid-825effa8]]", "[[state-of-play-june-2026-all-announcements-trailers-7bdb79c1]]"]
-last_updated: 2026-06-04
-last_verified: 2026-06-04
+aliases:
+- SMS
+- Sony Santa Monica
 freshness_window_days: 60
+kind: entity
+last_updated: 2026-12-27
+last_verified: 2026-06-04
+sources:
+- '[[god-of-war-laufey-brings-back-gow-feature-not-seen-in-13-years-06e41341]]'
+- '[[god-of-war-laufey-for-ps5-revealed-and-its-co-star-is-a-cube-played-by-jack-quaid-825effa8]]'
+- '[[state-of-play-june-2026-all-announcements-trailers-7bdb79c1]]'
+title: Santa Monica Studio
 ---
 
 ## Summary
@@ -32,3 +37,7 @@ _no contradictions or gaps known yet (last reviewed: 2026-06-04)_
 ## See also
 
 - [[games-of-note]]
+
+## Disputes
+
+- [[god-of-war-laufey-brings-back-gow-feature-not-seen-in-13-years-06e41341]] claims God of War: Laufey was revealed at the State of Play on June 3, 2026; [[marvel-s-wolverine-new-gameplay-story-details-from-state-of-play-a9880d99]] claims that State of Play aired on June 2, 2026 (possibly a time-zone difference). Status: unresolved (confidence: medium; sweep: 2026-12-27)
